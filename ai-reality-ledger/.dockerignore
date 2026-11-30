@@ -1,0 +1,11 @@
+.git
+.venv
+.vendor
+tmp
+**/__pycache__
+**/node_modules
+**/.next
+**/.npm-cache
+data/market/private
+data/raw
+*.sqlite3

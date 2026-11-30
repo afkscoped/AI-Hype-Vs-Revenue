@@ -1,0 +1,942 @@
+[
+  {
+    "id": "32f6ebac78129cc7",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "today launched Infosys Topaz - an AI-first set of services, solutions and platforms using generative AI technologies.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "c589c85d76c4e972",
+    "dqi": 20,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 0,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: usage. Quantity present: True. Period present: False.",
+      "implementation_maturity": "Modality: unspecified. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: usage. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "12,000+ AI use cases",
+    "missing": [
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "b5ad9bdda47b63d8",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "today launched Canvas.ai, an enterprise-ready generative AI platform",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "6b09b66d142ccc9b",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced the launch of Wipro ai360",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "fd3ff28a186474f2",
+    "dqi": 65,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 4,
+      "implementation_maturity": 1,
+      "commercial_evidence": 0,
+      "commitment_clarity": 4,
+      "verifiability": 4,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: investment. Quantity present: True. Period present: True.",
+      "implementation_maturity": "Modality: committed. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: investment. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 4 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "committed to making a $1 billion investment in advancing AI capabilities over the next three years.",
+    "missing": [],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "a782674a16932c3d",
+    "dqi": 25,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 1,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: planned. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "has launched Coforge Quasar, a Gen AI Platform designed to build Enterprise AI capabilities.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "7433595108e527e6",
+    "dqi": 20,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 0,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: unspecified. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced a collaboration to develop India’s own foundation large language model",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "7bcc7f2a1c2839f1",
+    "dqi": 25,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 1,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: planned. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "The companies will work together to build AI infrastructure",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "9c2265c5f72f728a",
+    "dqi": 25,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 1,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: planned. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "Tata Communications and NVIDIA will develop an AI cloud in India",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "d67052a606636111",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 1,
+      "commercial_evidence": 0,
+      "commitment_clarity": 3,
+      "verifiability": 3,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: training. Quantity present: True. Period present: False.",
+      "implementation_maturity": "Modality: planned. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: training. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 3 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "TCS will upskill its 600,000-strong workforce leveraging the partnership.",
+    "missing": [
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "1e72037db1154db3",
+    "dqi": 30,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 2,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: in_progress. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "Infosys collaborates with Microsoft to accelerate and democratize industry-wide adoption of generative AI",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "b8c2fbfc128d59fe",
+    "dqi": 30,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 2,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: in_progress. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "Infosys Topaz is using Azure OpenAI Service and Azure Cognitive Services",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "a5992cacf8f8109c",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced the launch of Wipro Enterprise Artificial Intelligence (AI)-Ready Platform",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "c13d4d01e089d25a",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "today announced the launch of DeepInsights Doc AI, an intelligent document processing solution, powered by generative AI.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "26fdde465989eb19",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced the launch of HCLTech AI Force, an innovative GenAI platform",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "d08eb52502ffc9ad",
+    "dqi": 10,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 0,
+      "commercial_evidence": 0,
+      "commitment_clarity": 1,
+      "verifiability": 1,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: unspecified. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 1 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "The patented GenAI platform is built on Azure OpenAI",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "f4d5cedcb17a7603",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced the launch of SASVA",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "b33ffec8548678c4",
+    "dqi": 30,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 2,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: in_progress. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced they are collaborating with IBM",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "2108faab55f3013d",
+    "dqi": 10,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 0,
+      "commercial_evidence": 0,
+      "commitment_clarity": 1,
+      "verifiability": 1,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: unspecified. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 1 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "responsibly accelerate the adoption of generative AI (GenAI).",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "51bd901e53c3d9ea",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "is now available on Google Cloud’s Gemini models.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "b5287626e414a886",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "has integrated Google’s multimodal large language model (LLM) Gemini to enable innovation at scale.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "e59ae63164fa0067",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "has launched TCS AI WisdomNext™, a platform that aggregates multiple Generative Artificial Intelligence (GenAI) services into a single interface",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "2e8449099b4559f3",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced the launch of HCLTech Enterprise AI Foundry to simplify and scale enterprise AI journeys.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "092f166d0d68798d",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced the launch of the Lab45 Artificial Intelligence (AI) Platform",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "2e4fcc0f11fe8523",
+    "dqi": 45,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 1,
+      "implementation_maturity": 3,
+      "commercial_evidence": 1,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "the Lab45 AI platform is available to all Wipro employees and clients.",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "700225dcaf6cad5d",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "launched India’s first network-based, AI-powered spam detection solution",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "260df5953454ea32",
+    "dqi": 80,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 4,
+      "implementation_maturity": 4,
+      "commercial_evidence": 0,
+      "commitment_clarity": 4,
+      "verifiability": 4,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: spam_detection. Quantity present: True. Period present: True.",
+      "implementation_maturity": "Modality: reported_outcome. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: spam_detection. Outcome language: True. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 4 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "successfully identify 100 million potential spam calls and 3 million spam SMSes originating every day.",
+    "missing": [],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "bededfe7b2ffc9d8",
+    "dqi": 20,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 0,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: unspecified. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "announced an expansion of its collaboration with Microsoft",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "0d7f80c443e835ad",
+    "dqi": 20,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 2,
+      "commercial_evidence": 0,
+      "commitment_clarity": 1,
+      "verifiability": 1,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: in_progress. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 1 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "Infosys was chosen as a strategic supplier to support Cloud and AI workloads",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "5f728b96bc3c9de0",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "today announced the launch of SASVA 2.0",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "3e4aa2dd578f2f66",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "TCS Launches NVIDIA Business Unit",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "8a52eaacaa695fe9",
+    "dqi": 80,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 4,
+      "implementation_maturity": 4,
+      "commercial_evidence": 0,
+      "commitment_clarity": 4,
+      "verifiability": 4,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: spam_detection. Quantity present: True. Period present: True.",
+      "implementation_maturity": "Modality: reported_outcome. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: spam_detection. Outcome language: True. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 4 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "Within just six months of launch, the system flagged 26.2 billion spam calls and 1.4 billion spam SMSs.",
+    "missing": [],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "c225c19eb94ddb3f",
+    "dqi": 65,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 3,
+      "implementation_maturity": 4,
+      "commercial_evidence": 0,
+      "commitment_clarity": 3,
+      "verifiability": 3,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: revenue_run_rate. Quantity present: True. Period present: False.",
+      "implementation_maturity": "Modality: reported_outcome. Launch or deployment: False. Pilot language: False.",
+      "commercial_evidence": "Metric: revenue_run_rate. Outcome language: True. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 3 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "Annualized AI Services Revenue at $1.8 billion",
+    "missing": [
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  },
+  {
+    "id": "c14bc1c5e86ee7af",
+    "dqi": 35,
+    "pii": 0,
+    "dimensions": {
+      "financial_specificity": 0,
+      "implementation_maturity": 3,
+      "commercial_evidence": 0,
+      "commitment_clarity": 2,
+      "verifiability": 2,
+      "promotional_intensity": 0
+    },
+    "explanations": {
+      "financial_specificity": "Commercial/operational metric: unstated. Quantity present: False. Period present: False.",
+      "implementation_maturity": "Modality: completed. Launch or deployment: True. Pilot language: False.",
+      "commercial_evidence": "Metric: unstated. Outcome language: False. Customer benefit, pilot and realised-value criteria are evaluated separately.",
+      "commitment_clarity": "An action, named initiative, quantity and period each contribute one point when present.",
+      "verifiability": "The source supplies 2 of four checkable fields: initiative, action, quantity and period.",
+      "promotional_intensity": "Matched language: none."
+    },
+    "quote": "today announced the launch of HCLTech AI Force 2.0",
+    "missing": [
+      "quantity",
+      "period"
+    ],
+    "provenance": "machine_generated",
+    "model": "rules-1.1"
+  }
+]

@@ -1,0 +1,29 @@
+model,event,positive,cutoff,reason,rank,results,status
+Unfiltered BM25,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft"", ""ltim-canvas"", ""tatacomm-nvidia"", ""coforge-quasar"", ""wipro-ai360"", ""jio-nvidia"", ""tcs-nvidia""]",evaluated
+Unfiltered BM25,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand"", ""techm-ibm"", ""infy-topaz"", ""hcl-foundry"", ""mphasis-doc"", ""ltim-canvas"", ""jio-nvidia"", ""wipro-lab45""]",evaluated
+Unfiltered BM25,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,7,"[""hcl-foundry"", ""wipro-lab45"", ""wipro-ibm"", ""persistent-sasva"", ""mphasis-doc"", ""wipro-ai360"", ""hcl-gemini"", ""techm-ibm""]",evaluated
+Unfiltered BM25,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,2,"[""wipro-ibm"", ""wipro-lab45"", ""persistent-sasva"", ""persistent-sasva2"", ""hcl-force"", ""hcl-foundry"", ""mphasis-doc"", ""infy-msft-expand""]",evaluated
+Unfiltered BM25,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""jio-nvidia"", ""tatacomm-nvidia"", ""infy-msft-expand"", ""infy-topaz"", ""tcs-wisdomnext"", ""techm-ibm"", ""wipro-ibm""]",evaluated
+Unfiltered BM25,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2"", ""wipro-ai360"", ""wipro-lab45"", ""wipro-ibm"", ""hcl-force"", ""hcl-foundry"", ""mphasis-doc"", ""infy-msft-expand""]",evaluated
+Unfiltered BM25,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report"", ""mphasis-doc"", ""infy-topaz"", ""jio-nvidia"", ""tatacomm-nvidia"", ""hcl-gemini"", ""ltim-canvas"", ""coforge-quasar""]",evaluated
+As-of BM25,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+As-of BM25,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+As-of BM25,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+As-of BM25,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,1,"[""wipro-lab45"", ""wipro-ibm""]",evaluated
+As-of BM25,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+As-of BM25,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+As-of BM25,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+As-of char TF-IDF,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+As-of char TF-IDF,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+As-of char TF-IDF,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+As-of char TF-IDF,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,2,"[""wipro-ibm"", ""wipro-lab45""]",evaluated
+As-of char TF-IDF,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+As-of char TF-IDF,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+As-of char TF-IDF,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+Temporal hybrid,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+Temporal hybrid,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+Temporal hybrid,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+Temporal hybrid,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,1,"[""wipro-lab45"", ""wipro-ibm""]",evaluated
+Temporal hybrid,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+Temporal hybrid,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+Temporal hybrid,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated

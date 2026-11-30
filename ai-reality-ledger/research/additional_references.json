@@ -1,0 +1,59 @@
+[
+  {
+    "key": "mackinlay1997",
+    "title": "Event Studies in Economics and Finance",
+    "authors": "A. Craig MacKinlay",
+    "year": 1997,
+    "venue": "Journal of Economic Literature",
+    "url": "https://www.bu.edu/econ/files/2011/01/MacKinlay-1996-Event-Studies-in-Economics-and-Finance.pdf",
+    "values": [
+      "How should expected and abnormal returns be estimated?",
+      "Conceptual review and illustrative event-study application",
+      "Methodology",
+      "Event-study method and inference review",
+      "Sets out estimation windows, expected return models and aggregation.",
+      "Inference relies on attention to model specifications and event selection.",
+      "Core implementation reference.",
+      "Institutional copy verified",
+      "Open institutional copy"
+    ]
+  },
+  {
+    "key": "araci2019",
+    "title": "FinBERT: Financial Sentiment Analysis with Pre-trained Language Models",
+    "authors": "Dogu Araci",
+    "year": 2019,
+    "venue": "arXiv preprint",
+    "url": "https://arxiv.org/abs/1908.10063",
+    "values": [
+      "Does domain adaptation improve financial sentiment prediction?",
+      "Financial text and sentiment benchmarks",
+      "Financial English",
+      "Pretrained language model fine-tuning",
+      "Evaluates a financial-domain sentiment encoder.",
+      "Sentiment differs from verification and modality.",
+      "Candidate comparative sentiment baseline.",
+      "Author preprint verified",
+      "Open"
+    ]
+  },
+  {
+    "key": "chen2021",
+    "title": "FinQA: A Dataset of Numerical Reasoning over Financial Data",
+    "authors": "Zhiyu Chen and Wenhu Chen and Charese Smiley and Sameena Shah and Iana Borova and Dylan Langdon and Reema Moussa and Matt Beane and Ting-Hao Huang and Bryan Routledge and William Yang Wang",
+    "year": 2021,
+    "venue": "EMNLP",
+    "url": "https://aclanthology.org/2021.emnlp-main.300/",
+    "values": [
+      "How can systems answer numerical questions grounded in financial reports?",
+      "Financial report text, tables and expert-derived reasoning programs",
+      "Financial English",
+      "Numerical question answering benchmark",
+      "Identifies a need for numerical and financial reasoning beyond text matching.",
+      "Does not provide initiative-specific temporal evidence labels.",
+      "Informs unit and metric challenge cases.",
+      "ACL Anthology verified",
+      "Open"
+    ]
+  }
+]

@@ -1,0 +1,1433 @@
+{
+  "snapshot": "pilot-v2",
+  "as_of": "2026-11-29",
+  "companies": 12,
+  "documents": 24,
+  "announcements": 22,
+  "claims": 34,
+  "candidate_evidence": 31,
+  "documented_progress": 7,
+  "states": {
+    "insufficient_follow_up_evidence": 27,
+    "documented_progress": 7
+  },
+  "independent_annotations": 0,
+  "finance": {
+    "market_model": "OLS with intercept",
+    "benchmark": "NIFTY 50",
+    "return_convention": "unadjusted close-to-close simple price returns, action discontinuities excluded",
+    "estimation": [
+      -130,
+      -11
+    ],
+    "windows": {
+      "primary": {
+        "n": 22,
+        "mean": -0.0021167938145664855,
+        "median": -0.005488343470135916,
+        "sd": 0.025811562273199147,
+        "reference_interval": [
+          -0.01356099940443861,
+          0.009327411775305638
+        ],
+        "reference_sign_p": 0.5234670639038086,
+        "wins": 9
+      },
+      "day_zero": {
+        "n": 22,
+        "mean": 0.0010557749612126561,
+        "median": -0.0037173659499463,
+        "sd": 0.023395181781434998,
+        "reference_interval": [
+          -0.009317067538025522,
+          0.011428617460450832
+        ],
+        "reference_sign_p": 0.13380050659179688,
+        "wins": 7
+      },
+      "immediate": {
+        "n": 22,
+        "mean": -0.0013821088001336973,
+        "median": -0.002689646932267066,
+        "sd": 0.025874394663968597,
+        "reference_interval": [
+          -0.012854172711406823,
+          0.010089955111139429
+        ],
+        "reference_sign_p": 0.8318119049072266,
+        "wins": 10
+      },
+      "week": {
+        "n": 22,
+        "mean": 0.009826591334795893,
+        "median": 0.018802105677344975,
+        "sd": 0.0345840900335696,
+        "reference_interval": [
+          -0.005507135167058473,
+          0.025160317836650258
+        ],
+        "reference_sign_p": 0.13380050659179688,
+        "wins": 15
+      },
+      "extended": {
+        "n": 22,
+        "mean": 0.0203881795392858,
+        "median": 0.027436367056087044,
+        "sd": 0.04813237138297648,
+        "reference_interval": [
+          -0.0009525183930826492,
+          0.04172887747165425
+        ],
+        "reference_sign_p": 0.13380050659179688,
+        "wins": 15
+      },
+      "lead": {
+        "n": 22,
+        "mean": 0.01449461313702643,
+        "median": 0.018321092391179863,
+        "sd": 0.042351279009949984,
+        "reference_interval": [
+          -0.004282892031157703,
+          0.03327211830521056
+        ],
+        "reference_sign_p": 0.28627872467041016,
+        "wins": 14
+      },
+      "drift": {
+        "n": 21,
+        "mean": -0.01056438280188037,
+        "median": -0.006492609053801167,
+        "sd": 0.07342605453880621,
+        "reference_interval": [
+          -0.04398752211052096,
+          0.022858756506760218
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 10
+      },
+      "late_drift": {
+        "n": 21,
+        "mean": -0.021534331201633113,
+        "median": 0.0006404508942852564,
+        "sd": 0.10302830946106473,
+        "reference_interval": [
+          -0.06843225539870364,
+          0.025363592995437407
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 11
+      },
+      "path": {
+        "n": 21,
+        "mean": -0.0046684229590871155,
+        "median": 0.038289766559996254,
+        "sd": 0.10388945400219994,
+        "reference_interval": [
+          -0.051958335451647845,
+          0.04262148953347362
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      }
+    },
+    "path": [
+      {
+        "day": -10,
+        "n": 21,
+        "mean": 0.0031363910022768884,
+        "median": 0.001080796016891739,
+        "sd": 0.01520591876987642,
+        "reference_interval": [
+          -0.003785260236560264,
+          0.010058042241114042
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 11
+      },
+      {
+        "day": -9,
+        "n": 21,
+        "mean": 0.003998343225433382,
+        "median": -0.0026416102372320126,
+        "sd": 0.024162205096353067,
+        "reference_interval": [
+          -0.007000160670925968,
+          0.014996847121792731
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 10
+      },
+      {
+        "day": -8,
+        "n": 21,
+        "mean": 0.0037217092628279956,
+        "median": -0.002756593012429037,
+        "sd": 0.0258111722070864,
+        "reference_interval": [
+          -0.008027395463217481,
+          0.015470813988873473
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 10
+      },
+      {
+        "day": -7,
+        "n": 21,
+        "mean": 0.00466321305160718,
+        "median": -0.0028490341990724463,
+        "sd": 0.02615486662289329,
+        "reference_interval": [
+          -0.007242339496825982,
+          0.016568765600040343
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 9
+      },
+      {
+        "day": -6,
+        "n": 21,
+        "mean": 0.00034399196366834535,
+        "median": 0.0007673791265075235,
+        "sd": 0.024045237367931502,
+        "reference_interval": [
+          -0.010601268861056494,
+          0.011289252788393184
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 11
+      },
+      {
+        "day": -5,
+        "n": 21,
+        "mean": 0.0062742224999097025,
+        "median": -5.607648444031898e-05,
+        "sd": 0.02925629197113046,
+        "reference_interval": [
+          -0.007043081941234721,
+          0.019591526941054125
+        ],
+        "reference_sign_p": 1.0,
+        "wins": 10
+      },
+      {
+        "day": -4,
+        "n": 21,
+        "mean": 0.009805004524511721,
+        "median": 0.006836954925375468,
+        "sd": 0.030964421891586574,
+        "reference_interval": [
+          -0.004289831334427851,
+          0.023899840383451294
+        ],
+        "reference_sign_p": 0.02660369873046875,
+        "wins": 16
+      },
+      {
+        "day": -3,
+        "n": 21,
+        "mean": 0.0133087329160025,
+        "median": 0.01444124766876849,
+        "sd": 0.03025466700220037,
+        "reference_interval": [
+          -0.0004630263907248536,
+          0.027080492222729853
+        ],
+        "reference_sign_p": 0.0783538818359375,
+        "wins": 15
+      },
+      {
+        "day": -2,
+        "n": 21,
+        "mean": 0.018575764884201346,
+        "median": 0.020829287287558243,
+        "sd": 0.038711282658798994,
+        "reference_interval": [
+          0.0009546002819634455,
+          0.036196929486439246
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": -1,
+        "n": 21,
+        "mean": 0.017496493487656167,
+        "median": 0.03171624659004649,
+        "sd": 0.03637950338365834,
+        "reference_interval": [
+          0.0009367420859442144,
+          0.03405624488936812
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 0,
+        "n": 21,
+        "mean": 0.01875639661730025,
+        "median": 0.025241558799866923,
+        "sd": 0.04029399503204658,
+        "reference_interval": [
+          0.0004147899802992572,
+          0.037098003254301244
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 1,
+        "n": 21,
+        "mean": 0.016865908242546,
+        "median": 0.007337744058276579,
+        "sd": 0.038170227663146934,
+        "reference_interval": [
+          -0.0005089710784398974,
+          0.034240787563531896
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 2,
+        "n": 21,
+        "mean": 0.013777039974120001,
+        "median": 0.025700432437415054,
+        "sd": 0.04289136219270225,
+        "reference_interval": [
+          -0.0057468740194665455,
+          0.03330095396770655
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 3,
+        "n": 21,
+        "mean": 0.023078689876392337,
+        "median": 0.03187256136965989,
+        "sd": 0.04613234345936933,
+        "reference_interval": [
+          0.0020794988976416476,
+          0.044077880855143026
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 4,
+        "n": 21,
+        "mean": 0.024052210186180686,
+        "median": 0.029230911454535186,
+        "sd": 0.045427092976788826,
+        "reference_interval": [
+          0.003374045378246735,
+          0.04473037499411464
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 5,
+        "n": 21,
+        "mean": 0.024596544401197424,
+        "median": 0.03268984475042333,
+        "sd": 0.052286937251334445,
+        "reference_interval": [
+          0.0007958159165982089,
+          0.048397272885796636
+        ],
+        "reference_sign_p": 0.0783538818359375,
+        "wins": 15
+      },
+      {
+        "day": 6,
+        "n": 21,
+        "mean": 0.0223792018971186,
+        "median": 0.037563461911633025,
+        "sd": 0.05034517587478498,
+        "reference_interval": [
+          -0.000537647405898678,
+          0.04529605120013588
+        ],
+        "reference_sign_p": 0.0783538818359375,
+        "wins": 15
+      },
+      {
+        "day": 7,
+        "n": 21,
+        "mean": 0.018955784573861007,
+        "median": 0.036036166192251834,
+        "sd": 0.05175194441874968,
+        "reference_interval": [
+          -0.004601418093030617,
+          0.04251298724075263
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 8,
+        "n": 21,
+        "mean": 0.01630669098164302,
+        "median": 0.034879051798156264,
+        "sd": 0.05476276131953441,
+        "reference_interval": [
+          -0.008621019107168618,
+          0.04123440107045466
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 9,
+        "n": 21,
+        "mean": 0.016107007109005735,
+        "median": 0.03605024896569995,
+        "sd": 0.05277045075108586,
+        "reference_interval": [
+          -0.007913814081940088,
+          0.040127828299951554
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 10,
+        "n": 21,
+        "mean": 0.011822435804008425,
+        "median": 0.017770713962940284,
+        "sd": 0.049392854599102275,
+        "reference_interval": [
+          -0.010660922051543117,
+          0.03430579365955996
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 11,
+        "n": 21,
+        "mean": 0.009730825552842758,
+        "median": 0.0177167804954596,
+        "sd": 0.04731248495867289,
+        "reference_interval": [
+          -0.011805559395853366,
+          0.031267210501538883
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 12,
+        "n": 21,
+        "mean": 0.005152936164989585,
+        "median": 0.018519676364479584,
+        "sd": 0.05091543907666211,
+        "reference_interval": [
+          -0.018023493835351657,
+          0.028329366165330827
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 13,
+        "n": 21,
+        "mean": 0.0068544844713154,
+        "median": 0.014847341137033704,
+        "sd": 0.056160482242468064,
+        "reference_interval": [
+          -0.01870946055365399,
+          0.03241842949628479
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 14,
+        "n": 21,
+        "mean": 0.00646604231400587,
+        "median": 0.020670206381289708,
+        "sd": 0.06255417173483707,
+        "reference_interval": [
+          -0.022008275274788262,
+          0.034940359902800006
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 15,
+        "n": 21,
+        "mean": 0.005084534327534739,
+        "median": 0.024379143954757734,
+        "sd": 0.06612568808592399,
+        "reference_interval": [
+          -0.02501551801297995,
+          0.035184586668049425
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 16,
+        "n": 21,
+        "mean": 0.005594978491236692,
+        "median": 0.031111916850363738,
+        "sd": 0.0677418620618845,
+        "reference_interval": [
+          -0.025240747422981713,
+          0.036430704405455094
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 17,
+        "n": 21,
+        "mean": 0.0034029472410785086,
+        "median": 0.036477753658807135,
+        "sd": 0.07484587513869993,
+        "reference_interval": [
+          -0.03066648665606466,
+          0.037472381138221676
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 18,
+        "n": 21,
+        "mean": 0.004540276434922684,
+        "median": 0.03607475740041759,
+        "sd": 0.07742005312321243,
+        "reference_interval": [
+          -0.030700909232378934,
+          0.0397814621022243
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 19,
+        "n": 21,
+        "mean": 0.005117540719338955,
+        "median": 0.03839281341747736,
+        "sd": 0.08120799944102487,
+        "reference_interval": [
+          -0.03184789743938566,
+          0.042082978878063566
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 20,
+        "n": 21,
+        "mean": 0.006301525440665628,
+        "median": 0.03600471200040529,
+        "sd": 0.07889127644675886,
+        "reference_interval": [
+          -0.029609353054418603,
+          0.04221240393574986
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 21,
+        "n": 21,
+        "mean": 0.004512784597310909,
+        "median": 0.03148230234841895,
+        "sd": 0.07896192630900449,
+        "reference_interval": [
+          -0.03143025332950097,
+          0.04045582252412279
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 22,
+        "n": 21,
+        "mean": 0.0025798478821170926,
+        "median": 0.025441094276711814,
+        "sd": 0.0835305094967125,
+        "reference_interval": [
+          -0.03544278417902455,
+          0.04060247994325873
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 23,
+        "n": 21,
+        "mean": 0.0011152027647564002,
+        "median": 0.00961119167495619,
+        "sd": 0.08525305415145638,
+        "reference_interval": [
+          -0.0376915222225608,
+          0.0399219277520736
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 24,
+        "n": 21,
+        "mean": 0.005839587834429153,
+        "median": 0.021856252028864605,
+        "sd": 0.08692585461786327,
+        "reference_interval": [
+          -0.03372858679600795,
+          0.045407762464866254
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 25,
+        "n": 21,
+        "mean": 0.0035189833672567153,
+        "median": 0.015737707331040116,
+        "sd": 0.090324889511643,
+        "reference_interval": [
+          -0.03759641339683988,
+          0.04463438013135331
+        ],
+        "reference_sign_p": 0.18924713134765625,
+        "wins": 14
+      },
+      {
+        "day": 26,
+        "n": 21,
+        "mean": 0.0015056683481195052,
+        "median": 0.01701507125216241,
+        "sd": 0.0927141082965071,
+        "reference_interval": [
+          -0.04069728776785715,
+          0.043708624464096166
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      },
+      {
+        "day": 27,
+        "n": 21,
+        "mean": -0.0018252566836176934,
+        "median": 0.03582027181532383,
+        "sd": 0.09102195157687035,
+        "reference_interval": [
+          -0.04325795229563958,
+          0.03960743892840419
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 28,
+        "n": 21,
+        "mean": -0.005018292492681008,
+        "median": 0.04258248534058748,
+        "sd": 0.09686364145199987,
+        "reference_interval": [
+          -0.049110093455258526,
+          0.03907350846989651
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 29,
+        "n": 21,
+        "mean": -0.007626337093489362,
+        "median": 0.03862582147981822,
+        "sd": 0.10165042339363495,
+        "reference_interval": [
+          -0.05389705507238019,
+          0.03864438088540147
+        ],
+        "reference_sign_p": 0.6636238098144531,
+        "wins": 12
+      },
+      {
+        "day": 30,
+        "n": 21,
+        "mean": -0.0046684229590871155,
+        "median": 0.038289766559996254,
+        "sd": 0.10388945400219994,
+        "reference_interval": [
+          -0.051958335451647845,
+          0.04262148953347362
+        ],
+        "reference_sign_p": 0.38331031799316406,
+        "wins": 13
+      }
+    ],
+    "groups": {
+      "category": [
+        {
+          "group": "1",
+          "n": 2,
+          "mean": 0.0016131154752656025,
+          "median": 0.0016131154752656025,
+          "sd": 0.005818992390524132,
+          "reference_interval": [
+            -0.050668456869559814,
+            0.05389468782009102
+          ],
+          "reference_sign_p": 1.0,
+          "wins": 1
+        },
+        {
+          "group": "2",
+          "n": 3,
+          "mean": -0.004413592971552197,
+          "median": -0.00953375603678893,
+          "sd": 0.01555218977555617,
+          "reference_interval": [
+            -0.04304737409330918,
+            0.03422018815020479
+          ],
+          "reference_sign_p": 1.0,
+          "wins": 1
+        },
+        {
+          "group": "3",
+          "n": 15,
+          "mean": -0.002876960537180749,
+          "median": -0.010662474445700424,
+          "sd": 0.0308241302075973,
+          "reference_interval": [
+            -0.019946794880940193,
+            0.014192873806578694
+          ],
+          "reference_sign_p": 0.6072387695312499,
+          "wins": 6
+        },
+        {
+          "group": "4",
+          "n": 1,
+          "mean": 0.00880410078892628,
+          "median": 0.00880410078892628,
+          "sd": null,
+          "reference_interval": null,
+          "reference_sign_p": 1.0,
+          "wins": 1
+        },
+        {
+          "group": "5",
+          "n": 1,
+          "mean": -0.002204608687552328,
+          "median": -0.002204608687552328,
+          "sd": null,
+          "reference_interval": null,
+          "reference_sign_p": 1.0,
+          "wins": 0
+        }
+      ],
+      "sector": [
+        {
+          "group": "Diversified",
+          "n": 1,
+          "mean": -0.00953375603678893,
+          "median": -0.00953375603678893,
+          "sd": null,
+          "reference_interval": null,
+          "reference_sign_p": 1.0,
+          "wins": 0
+        },
+        {
+          "group": "IT services",
+          "n": 19,
+          "mean": -0.0021346770342315557,
+          "median": -0.008475153436524902,
+          "sd": 0.027763294588934753,
+          "reference_interval": [
+            -0.01551615668473667,
+            0.01124680261627356
+          ],
+          "reference_sign_p": 0.6476058959960938,
+          "wins": 8
+        },
+        {
+          "group": "Telecommunications",
+          "n": 2,
+          "mean": 0.001761577883362904,
+          "median": 0.001761577883362904,
+          "sd": 0.005609034839490361,
+          "reference_interval": [
+            -0.04863360070855268,
+            0.05215675647527849
+          ],
+          "reference_sign_p": 1.0,
+          "wins": 1
+        }
+      ]
+    },
+    "sensitivity": {
+      "alternate_paired_base": {
+        "n": 22,
+        "mean": -0.0021167938145664855,
+        "median": -0.005488343470135916,
+        "sd": 0.025811562273199147,
+        "reference_interval": [
+          -0.01356099940443861,
+          0.009327411775305638
+        ],
+        "reference_sign_p": 0.5234670639038086,
+        "wins": 9
+      },
+      "alternate_paired_next_session": {
+        "n": 22,
+        "mean": -0.004761012264450742,
+        "median": -0.007420890635919472,
+        "sd": 0.02756597538830466,
+        "reference_interval": [
+          -0.016983081052463447,
+          0.007461056523561964
+        ],
+        "reference_sign_p": 0.5234670639038086,
+        "wins": 9
+      },
+      "exclude_same_day": {
+        "n": 19,
+        "mean": -0.002119049412326577,
+        "median": -0.008475153436524902,
+        "sd": 0.027763160185070274,
+        "reference_interval": [
+          -0.015500464282242643,
+          0.011262365457589489
+        ],
+        "reference_sign_p": 0.6476058959960938,
+        "wins": 8
+      },
+      "exclude_overlap": {
+        "n": 22,
+        "mean": -0.0021167938145664855,
+        "median": -0.005488343470135916,
+        "sd": 0.025811562273199147,
+        "reference_interval": [
+          -0.01356099940443861,
+          0.009327411775305638
+        ],
+        "reference_sign_p": 0.5234670639038086,
+        "wins": 9
+      },
+      "clean_event": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "sd": null,
+        "reference_interval": null,
+        "reference_sign_p": null,
+        "wins": 0
+      },
+      "leave_one_company_out": [
+        {
+          "ticker": "BHARTIARTL",
+          "n": 21,
+          "mean": -0.0021126121539481123,
+          "median": -0.008475153436524902,
+          "sd": 0.026448973144513638,
+          "reference_interval": [
+            -0.014152040385957616,
+            0.00992681607806139
+          ],
+          "reference_sign_p": 0.6636238098144531,
+          "wins": 9
+        },
+        {
+          "ticker": "COFORGE",
+          "n": 21,
+          "mean": -0.005583239999752405,
+          "median": -0.008475153436524902,
+          "sd": 0.020541986974408052,
+          "reference_interval": [
+            -0.014933840364083018,
+            0.003767360364578206
+          ],
+          "reference_sign_p": 0.38331031799316406,
+          "wins": 8
+        },
+        {
+          "ticker": "HCLTECH",
+          "n": 18,
+          "mean": -0.0036514553229851504,
+          "median": -0.005488343470135916,
+          "sd": 0.027072474059048307,
+          "reference_interval": [
+            -0.017114279943905623,
+            0.00981136929793532
+          ],
+          "reference_sign_p": 0.480682373046875,
+          "wins": 7
+        },
+        {
+          "ticker": "INFY",
+          "n": 19,
+          "mean": -0.0017656155348353135,
+          "median": -0.0025015335037469307,
+          "sd": 0.026831164003283337,
+          "reference_interval": [
+            -0.014697822624277768,
+            0.011166591554607141
+          ],
+          "reference_sign_p": 0.6476058959960938,
+          "wins": 8
+        },
+        {
+          "ticker": "LTIM",
+          "n": 21,
+          "mean": -0.0018140147849494193,
+          "median": -0.0025015335037469307,
+          "sd": 0.026408916838455854,
+          "reference_interval": [
+            -0.013835209605045837,
+            0.010207180035147
+          ],
+          "reference_sign_p": 0.6636238098144531,
+          "wins": 9
+        },
+        {
+          "ticker": "MPHASIS",
+          "n": 21,
+          "mean": -0.0006490042000908863,
+          "median": -0.0025015335037469307,
+          "sd": 0.02549081790749028,
+          "reference_interval": [
+            -0.012252285397270812,
+            0.010954276997089039
+          ],
+          "reference_sign_p": 0.6636238098144531,
+          "wins": 9
+        },
+        {
+          "ticker": "PERSISTENT",
+          "n": 20,
+          "mean": 0.0007914877956409202,
+          "median": -0.0023530710956496293,
+          "sd": 0.02437280775200204,
+          "reference_interval": [
+            -0.010615337357199132,
+            0.012198312948480972
+          ],
+          "reference_sign_p": 0.8238029479980469,
+          "wins": 9
+        },
+        {
+          "ticker": "RELIANCE",
+          "n": 21,
+          "mean": -0.0017636051373177985,
+          "median": -0.0025015335037469307,
+          "sd": 0.0263944509044663,
+          "reference_interval": [
+            -0.013778215143208969,
+            0.01025100486857337
+          ],
+          "reference_sign_p": 0.6636238098144531,
+          "wins": 9
+        },
+        {
+          "ticker": "TATACOMM",
+          "n": 21,
+          "mean": -0.0024903442083209918,
+          "median": -0.008475153436524902,
+          "sd": 0.026387974774870968,
+          "reference_interval": [
+            -0.014502006315363379,
+            0.009521317898721394
+          ],
+          "reference_sign_p": 0.38331031799316406,
+          "wins": 8
+        },
+        {
+          "ticker": "TCS",
+          "n": 19,
+          "mean": -0.003622007130774958,
+          "median": -0.00953375603678893,
+          "sd": 0.027401378950175803,
+          "reference_interval": [
+            -0.016829049027153348,
+            0.009585034765603432
+          ],
+          "reference_sign_p": 0.359283447265625,
+          "wins": 7
+        },
+        {
+          "ticker": "TECHM",
+          "n": 21,
+          "mean": -0.0028391720901711445,
+          "median": -0.008475153436524902,
+          "sd": 0.026220112561058634,
+          "reference_interval": [
+            -0.014774424233582143,
+            0.009096080053239855
+          ],
+          "reference_sign_p": 0.38331031799316406,
+          "wins": 8
+        },
+        {
+          "ticker": "WIPRO",
+          "n": 19,
+          "mean": 0.00012047428884136108,
+          "median": -0.0025015335037469307,
+          "sd": 0.02585053514647927,
+          "reference_interval": [
+            -0.012339084821090345,
+            0.012580033398773068
+          ],
+          "reference_sign_p": 0.6476058959960938,
+          "wins": 8
+        }
+      ]
+    },
+    "eligible_n": 22,
+    "firms": 12,
+    "dates": 20,
+    "clean_n": 0,
+    "estimand": "descriptive average over eligible convenience-sampled events",
+    "inference": "independence-reference summaries only; repeated firms and dates limit interpretation",
+    "regression": {
+      "status": "not_run",
+      "reason": "Protocol gate: 50 eligible events and 15 firms, then dependence diagnostics."
+    }
+  },
+  "benchmark": {
+    "status": "provisional case study",
+    "independent_annotations": 0,
+    "limitations": "Hand-selected source-link probes overlap the corpus curation and initiative mappings. Metrics diagnose this implementation on these probes only.",
+    "results": [
+      {
+        "model": "Unfiltered BM25",
+        "n": 7,
+        "recall_at_1": 0.7142857142857143,
+        "recall_at_3": 0.8571428571428571,
+        "mrr_at_8": 0.8061224489795918
+      },
+      {
+        "model": "As-of BM25",
+        "n": 7,
+        "recall_at_1": 0.8571428571428571,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.9285714285714286
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "n": 7,
+        "recall_at_1": 0.7142857142857143,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.8571428571428571
+      },
+      {
+        "model": "Temporal hybrid",
+        "n": 7,
+        "recall_at_1": 0.8571428571428571,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.9285714285714286
+      }
+    ],
+    "cases": [
+      {
+        "model": "Unfiltered BM25",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft",
+          "ltim-canvas",
+          "tatacomm-nvidia",
+          "coforge-quasar",
+          "wipro-ai360",
+          "jio-nvidia",
+          "tcs-nvidia"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand",
+          "techm-ibm",
+          "infy-topaz",
+          "hcl-foundry",
+          "mphasis-doc",
+          "ltim-canvas",
+          "jio-nvidia",
+          "wipro-lab45"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 7,
+        "results": [
+          "hcl-foundry",
+          "wipro-lab45",
+          "wipro-ibm",
+          "persistent-sasva",
+          "mphasis-doc",
+          "wipro-ai360",
+          "hcl-gemini",
+          "techm-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 2,
+        "results": [
+          "wipro-ibm",
+          "wipro-lab45",
+          "persistent-sasva",
+          "persistent-sasva2",
+          "hcl-force",
+          "hcl-foundry",
+          "mphasis-doc",
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "jio-nvidia",
+          "tatacomm-nvidia",
+          "infy-msft-expand",
+          "infy-topaz",
+          "tcs-wisdomnext",
+          "techm-ibm",
+          "wipro-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2",
+          "wipro-ai360",
+          "wipro-lab45",
+          "wipro-ibm",
+          "hcl-force",
+          "hcl-foundry",
+          "mphasis-doc",
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report",
+          "mphasis-doc",
+          "infy-topaz",
+          "jio-nvidia",
+          "tatacomm-nvidia",
+          "hcl-gemini",
+          "ltim-canvas",
+          "coforge-quasar"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 1,
+        "results": [
+          "wipro-lab45",
+          "wipro-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 2,
+        "results": [
+          "wipro-ibm",
+          "wipro-lab45"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 1,
+        "results": [
+          "wipro-lab45",
+          "wipro-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      }
+    ],
+    "skipped": {
+      "supervised": "No independent labels or adequate group holdouts",
+      "encoder": "No frozen transformer model evaluation",
+      "standard_rag": "No independently annotated verification corpus"
+    }
+  },
+  "synthetic_in_empirical_corpus": 0
+}

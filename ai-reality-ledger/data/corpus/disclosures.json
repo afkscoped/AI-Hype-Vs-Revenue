@@ -1,0 +1,452 @@
+[
+  {
+    "id": "infy-topaz",
+    "ticker": "INFY",
+    "company": "Infosys",
+    "sector": "IT services",
+    "date": "2023-05-23",
+    "title": "Infosys launches Topaz",
+    "initiative": "Infosys Topaz",
+    "url": "https://www.infosys.com/newsroom/press-releases/2023/enterprises-generative-ai.html",
+    "excerpts": [
+      "today launched Infosys Topaz - an AI-first set of services, solutions and platforms using generative AI technologies.",
+      "12,000+ AI use cases"
+    ],
+    "role": "announcement",
+    "source_org": "Infosys",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "ltim-canvas",
+    "ticker": "LTIM",
+    "company": "LTIMindtree",
+    "sector": "IT services",
+    "date": "2023-06-21",
+    "title": "LTIMindtree launches Canvas.ai",
+    "initiative": "LTIMindtree Canvas.ai",
+    "url": "https://www.ltm.com/news-events/press-releases/2023/ltimindtree-launches-generative-ai-platform",
+    "excerpts": [
+      "today launched Canvas.ai, an enterprise-ready generative AI platform"
+    ],
+    "role": "announcement",
+    "source_org": "LTIMindtree",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "wipro-ai360",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2023-07-12",
+    "title": "Wipro launches ai360 and commits $1 billion",
+    "initiative": "Wipro ai360",
+    "url": "https://www.wipro.com/newsroom/press-releases/2023/wipro-launches-wipro-ai360-commits-to-investing-1-billion-in-ai-over-the-next-three-years/",
+    "excerpts": [
+      "announced the launch of Wipro ai360",
+      "committed to making a $1 billion investment in advancing AI capabilities over the next three years."
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "coforge-quasar",
+    "ticker": "COFORGE",
+    "company": "Coforge",
+    "sector": "IT services",
+    "date": "2023-08-24",
+    "title": "Coforge launches Quasar",
+    "initiative": "Coforge Quasar",
+    "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-quasar.-now-enterprises-can-develop-and-build-their-own-gen-ai-powered-applications-at-scale",
+    "excerpts": [
+      "has launched Coforge Quasar, a Gen AI Platform designed to build Enterprise AI capabilities."
+    ],
+    "role": "announcement",
+    "source_org": "Coforge",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "jio-nvidia",
+    "ticker": "RELIANCE",
+    "company": "Reliance Industries",
+    "sector": "Diversified",
+    "date": "2023-09-08",
+    "title": "Reliance and NVIDIA announce AI collaboration",
+    "initiative": "Reliance Jio and NVIDIA",
+    "url": "https://nvidianews.nvidia.com/news/reliance-and-nvidia-partner-to-advance-ai-in-india-for-india",
+    "excerpts": [
+      "announced a collaboration to develop India’s own foundation large language model",
+      "The companies will work together to build AI infrastructure"
+    ],
+    "role": "announcement",
+    "source_org": "NVIDIA",
+    "source_type": "counterparty release",
+    "ai_context": true,
+    "partner": "NVIDIA",
+    "scope": "Reliance Industries and Jio"
+  },
+  {
+    "id": "tatacomm-nvidia",
+    "ticker": "TATACOMM",
+    "company": "Tata Communications",
+    "sector": "Telecommunications",
+    "date": "2023-09-08",
+    "title": "Tata Communications plans an NVIDIA AI cloud",
+    "initiative": "Tata Communications and NVIDIA",
+    "url": "https://nvidianews.nvidia.com/news/tata-partners-with-nvidia-to-build-large-scale-ai-infrastructure",
+    "excerpts": [
+      "Tata Communications and NVIDIA will develop an AI cloud in India"
+    ],
+    "role": "announcement",
+    "source_org": "NVIDIA",
+    "source_type": "counterparty release",
+    "ai_context": true,
+    "partner": "NVIDIA"
+  },
+  {
+    "id": "tcs-nvidia",
+    "ticker": "TCS",
+    "company": "Tata Consultancy Services",
+    "sector": "IT services",
+    "date": "2023-09-08",
+    "title": "TCS plans workforce upskilling within Tata–NVIDIA collaboration",
+    "initiative": "TCS and NVIDIA",
+    "url": "https://nvidianews.nvidia.com/news/tata-partners-with-nvidia-to-build-large-scale-ai-infrastructure",
+    "excerpts": [
+      "TCS will upskill its 600,000-strong workforce leveraging the partnership."
+    ],
+    "role": "announcement",
+    "source_org": "NVIDIA",
+    "source_type": "counterparty release",
+    "ai_context": true,
+    "partner": "NVIDIA"
+  },
+  {
+    "id": "infy-msft",
+    "ticker": "INFY",
+    "company": "Infosys",
+    "sector": "IT services",
+    "date": "2023-09-26",
+    "title": "Infosys and Microsoft announce generative AI collaboration",
+    "initiative": "Infosys and Microsoft",
+    "url": "https://www.infosys.com/newsroom/press-releases/2023/collaborates-accelerate-democratize-generative-ai.html",
+    "excerpts": [
+      "Infosys collaborates with Microsoft to accelerate and democratize industry-wide adoption of generative AI",
+      "Infosys Topaz is using Azure OpenAI Service and Azure Cognitive Services"
+    ],
+    "role": "announcement",
+    "source_org": "Infosys",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Microsoft",
+    "related": [
+      "Infosys Topaz"
+    ]
+  },
+  {
+    "id": "wipro-ibm",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2024-02-20",
+    "title": "Wipro launches an IBM-powered enterprise AI platform",
+    "initiative": "Wipro and IBM",
+    "url": "https://www.wipro.com/newsroom/press-releases/2024/wipro-and-ibm-expand-partnership-to-offer-new-ai-services-and-support-to-clients/",
+    "excerpts": [
+      "announced the launch of Wipro Enterprise Artificial Intelligence (AI)-Ready Platform"
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "IBM"
+  },
+  {
+    "id": "mphasis-doc",
+    "ticker": "MPHASIS",
+    "company": "Mphasis",
+    "sector": "IT services",
+    "date": "2024-02-29",
+    "title": "Mphasis launches DeepInsights Doc AI",
+    "initiative": "DeepInsights Doc AI",
+    "url": "https://www.mphasis.com/content/dam/mphasis-com/global/en/investors/governance/intimation-of-press-release-29-february-2024.pdf",
+    "excerpts": [
+      "today announced the launch of DeepInsights Doc AI, an intelligent document processing solution, powered by generative AI."
+    ],
+    "role": "announcement",
+    "source_org": "Mphasis",
+    "source_type": "issuer filing PDF",
+    "ai_context": true
+  },
+  {
+    "id": "hcl-force",
+    "ticker": "HCLTECH",
+    "company": "HCLTech",
+    "sector": "IT services",
+    "date": "2024-03-05",
+    "title": "HCLTech launches AI Force",
+    "initiative": "HCLTech AI Force",
+    "url": "https://www.hcltech.com/press-releases/hcltech-launches-hcltech-ai-force-accelerate-time-value-software-development-and-engineering",
+    "excerpts": [
+      "announced the launch of HCLTech AI Force, an innovative GenAI platform",
+      "The patented GenAI platform is built on Azure OpenAI"
+    ],
+    "role": "announcement",
+    "source_org": "HCLTech",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Microsoft",
+    "filing": "https://nsearchives.nseindia.com/corporate/HCLTECH_05032024100142_Release05March2024.pdf"
+  },
+  {
+    "id": "persistent-sasva",
+    "ticker": "PERSISTENT",
+    "company": "Persistent Systems",
+    "sector": "IT services",
+    "date": "2024-03-07",
+    "title": "Persistent launches SASVA",
+    "initiative": "Persistent SASVA",
+    "url": "https://www.persistent.com/media/press-releases/persistent-accelerates-digital-engineering-with-ai-powered-sasva-platform/",
+    "excerpts": [
+      "announced the launch of SASVA",
+      "In initial engagements, SASVA has reduced release times by an impressive 25% to 35%"
+    ],
+    "role": "announcement",
+    "source_org": "Persistent Systems",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "techm-ibm",
+    "ticker": "TECHM",
+    "company": "Tech Mahindra",
+    "sector": "IT services",
+    "date": "2024-05-16",
+    "title": "Tech Mahindra and IBM announce watsonx collaboration",
+    "initiative": "Tech Mahindra and IBM",
+    "url": "https://www.techmahindra.com/insights/press-releases/tech-mahindra-and-ibm-help-enterprises-accelerate-adoption-trustworthy-generative-ai-using/",
+    "excerpts": [
+      "announced they are collaborating with IBM",
+      "responsibly accelerate the adoption of generative AI (GenAI)."
+    ],
+    "role": "announcement",
+    "source_org": "Tech Mahindra",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "IBM"
+  },
+  {
+    "id": "hcl-gemini",
+    "ticker": "HCLTECH",
+    "company": "HCLTech",
+    "sector": "IT services",
+    "date": "2024-05-30",
+    "title": "HCLTech integrates Gemini with AI Force",
+    "initiative": "HCLTech AI Force",
+    "url": "https://www.hcltech.com/press-releases/hcltech-integrates-its-genai-platform-hcltech-ai-force-google-gemini",
+    "excerpts": [
+      "is now available on Google Cloud’s Gemini models.",
+      "has integrated Google’s multimodal large language model (LLM) Gemini to enable innovation at scale."
+    ],
+    "role": "announcement",
+    "source_org": "HCLTech",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Google"
+  },
+  {
+    "id": "tcs-wisdomnext",
+    "ticker": "TCS",
+    "company": "Tata Consultancy Services",
+    "sector": "IT services",
+    "date": "2024-06-07",
+    "title": "TCS launches WisdomNext",
+    "initiative": "TCS AI WisdomNext",
+    "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-launches-wisdomnext-an-industry-first-genai-aggregation-platform",
+    "excerpts": [
+      "has launched TCS AI WisdomNext™, a platform that aggregates multiple Generative Artificial Intelligence (GenAI) services into a single interface"
+    ],
+    "role": "announcement",
+    "source_org": "Tata Consultancy Services",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "hcl-foundry",
+    "ticker": "HCLTECH",
+    "company": "HCLTech",
+    "sector": "IT services",
+    "date": "2024-06-10",
+    "title": "HCLTech launches Enterprise AI Foundry",
+    "initiative": "HCLTech Enterprise AI Foundry",
+    "url": "https://www.hcltech.com/sites/default/files/document/Release10June2024.pdf",
+    "excerpts": [
+      "announced the launch of HCLTech Enterprise AI Foundry to simplify and scale enterprise AI journeys."
+    ],
+    "role": "announcement",
+    "source_org": "HCLTech",
+    "source_type": "issuer PDF release",
+    "ai_context": true,
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "wipro-lab45",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2024-06-11",
+    "title": "Wipro launches the Lab45 AI Platform",
+    "initiative": "Wipro Lab45",
+    "url": "https://www.wipro.com/newsroom/press-releases/2024/wipro-introduces-the-lab45-ai-platform-designed-to-increase-efficiencies-and-transform-business-functions/",
+    "excerpts": [
+      "announced the launch of the Lab45 Artificial Intelligence (AI) Platform",
+      "the Lab45 AI platform is available to all Wipro employees and clients."
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "related": [
+      "Wipro ai360"
+    ]
+  },
+  {
+    "id": "airtel-spam",
+    "ticker": "BHARTIARTL",
+    "company": "Bharti Airtel",
+    "sector": "Telecommunications",
+    "date": "2024-09-25",
+    "title": "Bharti Airtel launches AI spam detection",
+    "initiative": "Airtel AI spam detection",
+    "url": "https://www.airtel.in/press-release/09-2024/airtel-cracks-down-on-spam-launches-indias-first-ai-powered-network-solution-for-spam-detection",
+    "excerpts": [
+      "launched India’s first network-based, AI-powered spam detection solution",
+      "successfully identify 100 million potential spam calls and 3 million spam SMSes originating every day."
+    ],
+    "role": "announcement",
+    "source_org": "Bharti Airtel",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "infy-msft-expand",
+    "ticker": "INFY",
+    "company": "Infosys",
+    "sector": "IT services",
+    "date": "2024-10-09",
+    "title": "Infosys expands Microsoft AI collaboration",
+    "initiative": "Infosys and Microsoft",
+    "url": "https://www.infosys.com/newsroom/press-releases/2024/collaboration-accelerate-customer-adoption.html",
+    "excerpts": [
+      "announced an expansion of its collaboration with Microsoft",
+      "Infosys was chosen as a strategic supplier to support Cloud and AI workloads"
+    ],
+    "role": "announcement",
+    "source_org": "Infosys",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Microsoft",
+    "related": [
+      "Infosys Topaz"
+    ]
+  },
+  {
+    "id": "persistent-sasva2",
+    "ticker": "PERSISTENT",
+    "company": "Persistent Systems",
+    "sector": "IT services",
+    "date": "2024-10-18",
+    "title": "Persistent announces SASVA 2.0",
+    "initiative": "Persistent SASVA",
+    "url": "https://www.persistent.com/wp-content/uploads/2024/11/Press-Release-titled-Persistent-Unveils-SASVA-2.0-Revolutionizing-AI-Driven-Software-Development-and-Business-Acceleration.pdf",
+    "excerpts": [
+      "today announced the launch of SASVA 2.0"
+    ],
+    "role": "announcement",
+    "source_org": "Persistent Systems",
+    "source_type": "issuer filing PDF",
+    "ai_context": true,
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "tcs-nvidia-unit",
+    "ticker": "TCS",
+    "company": "Tata Consultancy Services",
+    "sector": "IT services",
+    "date": "2024-10-24",
+    "title": "TCS announces a dedicated NVIDIA business unit",
+    "initiative": "TCS and NVIDIA",
+    "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-launches-nvidia-business-unit-accelerate-ai-adoption-customers-across-industries",
+    "excerpts": [
+      "TCS Launches NVIDIA Business Unit",
+      "will be delivered through TCS’ new business unit focused on NVIDIA"
+    ],
+    "role": "announcement",
+    "source_org": "Tata Consultancy Services",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "NVIDIA",
+    "filing": "https://nsearchives.nseindia.com/corporate/TCS_24102024110020_PR_24Oct24_signed.pdf"
+  },
+  {
+    "id": "airtel-report",
+    "ticker": "BHARTIARTL",
+    "company": "Bharti Airtel",
+    "sector": "Telecommunications",
+    "date": "2025-07-16",
+    "title": "Airtel FY25 annual report details spam detections",
+    "initiative": "Airtel AI spam detection",
+    "url": "https://assets.airtel.in/static-assets/cms/investor/docs/annual_results_2024_25/Integrated_Report_and_Annual_Financial_Statements.pdf",
+    "excerpts": [
+      "Within just six months of launch, the system flagged 26.2 billion spam calls and 1.4 billion spam SMSs."
+    ],
+    "role": "follow_up",
+    "source_org": "Bharti Airtel",
+    "source_type": "issuer annual report",
+    "ai_context": true,
+    "filing": "https://nsearchives.nseindia.com/corporate/BHARTIARTL_16072025224751_AirtelAnnualReportandNotice2025.pdf"
+  },
+  {
+    "id": "tcs-q3-fy26",
+    "ticker": "TCS",
+    "company": "Tata Consultancy Services",
+    "sector": "IT services",
+    "date": "2026-01-12",
+    "title": "TCS reports annualized AI services revenue",
+    "initiative": "TCS AI services revenue",
+    "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q3-fy-2026",
+    "excerpts": [
+      "Annualized AI Services Revenue at $1.8 billion"
+    ],
+    "role": "context",
+    "source_org": "Tata Consultancy Services",
+    "source_type": "issuer earnings release",
+    "ai_context": true,
+    "confound_review": "earnings_release"
+  },
+  {
+    "id": "hcl-force2",
+    "ticker": "HCLTECH",
+    "company": "HCLTech",
+    "sector": "IT services",
+    "date": "2026-04-01",
+    "title": "HCLTech launches AI Force 2.0",
+    "initiative": "HCLTech AI Force",
+    "url": "https://www.hcltech.com/en-us/press-releases/hcltech-launches-hcltech-ai-force-20-deliver-enterprise-grade-agentic-ai",
+    "excerpts": [
+      "today announced the launch of HCLTech AI Force 2.0"
+    ],
+    "role": "announcement",
+    "source_org": "HCLTech",
+    "source_type": "issuer release",
+    "ai_context": true
+  }
+]

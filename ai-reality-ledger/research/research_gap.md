@@ -1,0 +1,7 @@
+# Candidate research contribution
+
+Prior work already studies market reactions to AI implementation, announcement detail, substantive and rhetorical signals, alliances, AI disclosure quality and Indian equity markets. The direct Indian overlap is the 2025 WorldSUAS article. Its full design and empirical results remain to be inspected. [Indian event study](https://doi.org/10.1109/WorldSUAS66815.2025.11198944) · [Substantive and rhetorical signals](https://doi.org/10.1080/0960085X.2023.2243892)
+
+The candidate contribution is a single reproducible research design linking atomic corporate AI claims, announcement-time disclosure scores, dated scope-aware evidence, and market reactions at the correct announcement level. The combination makes it possible to compare information available at disclosure with progress documented later. Financial claim verification and temporal retrieval already have research benchmarks. [FinDVer](https://aclanthology.org/2024.emnlp-main.818/) · [MRAG](https://aclanthology.org/2025.findings-emnlp.167/)
+
+The pilot demonstrates source-to-market linkage, provenance and the feasibility of contrasting different follow-up signals. A generalisable contribution requires systematic event sampling, independent annotation, harder out-of-issuer evidence tests, a stronger retrieval baseline and a larger timestamped sample. The seven provisional cases use initiative links chosen by the same curation process. The hybrid tied as-of BM25 on those cases.

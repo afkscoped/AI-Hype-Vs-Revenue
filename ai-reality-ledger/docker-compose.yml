@@ -1,0 +1,21 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      LEDGER_SNAPSHOT: pilot-v2
+      LEDGER_REVIEW_DB: /ledger/reviews/reviews.sqlite3
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - reviews:/ledger/reviews
+  frontend:
+    build:
+      context: frontend
+    depends_on:
+      - api
+    ports:
+      - "127.0.0.1:3000:3000"
+volumes:
+  reviews:

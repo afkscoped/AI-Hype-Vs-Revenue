@@ -1,0 +1,56 @@
+from fastapi.testclient import TestClient
+
+from backend.api import app
+
+
+client = TestClient(app)
+
+
+def test_snapshot_routes_and_filters():
+    assert client.get("/health").json()["ready"]
+    assert client.get("/api/overview").json()["companies"] > 0
+    events = client.get("/api/announcements", params={"ticker": "WIPRO", "query": "ai360"}).json()
+    assert len(events) == 1
+    detail = client.get("/api/announcements/" + events[0]["id"]).json()
+    assert detail["claims"]
+    assert detail["market"]["windows"]["primary"] is not None
+    claim = detail["claims"][0]
+    route = "/api/claims/" + claim["id"] + "/evidence"
+    assert client.get(route, params={"as_of": "2099-01-01"}).status_code == 422
+    assert client.get(route, params={"mode": "ex_ante"}).json()["evidence"] == []
+    assert client.get("/api/announcements/missing").status_code == 404
+    assert client.get("/api/graph", params={"ticker": "WIPRO"}).json()["edges"]
+    observed = client.get("/api/observatory").json()
+    assert len(observed) == client.get("/api/overview").json()["announcements"]
+    assert any(item["progress_count"] > 0 for item in observed)
+    assert client.get("/api/exports/announcements.csv").status_code == 200
+    assert client.get("/api/exports/nifty50.csv").status_code == 404
+
+
+def test_document_upload_and_empty_states():
+    form = {"publication": "2026-01-01", "issuer": "Private Example", "ticker": "TEST",
+            "initiative": "AI analytics"}
+    response = client.post("/api/analyze", data=form, files={
+        "file": ("disclosure.html", b"<article>We launched an AI product.</article>", "text/html")})
+    assert response.status_code == 200
+    claim = response.json()["claims"][0]
+    assert claim["quote"] == "We launched an AI product."
+    assert response.json()["text"][claim["start"]:claim["end"]] == claim["quote"]
+    assert "session only" in response.json()["provenance"]
+    response = client.post("/api/analyze", data=form | {"excerpt": "Quarterly meeting adjourned."})
+    assert response.status_code == 200
+    assert response.json()["claims"] == []
+    assert client.post("/api/analyze", data=form).status_code == 422
+
+
+def test_annotations_are_private_and_replace_same_reviewer(monkeypatch, tmp_path):
+    monkeypatch.setenv("LEDGER_REVIEW_DB", str(tmp_path / "annotations.sqlite3"))
+    claim_id = client.get("/api/claims").json()[0]["id"]
+    body = {"claim_id": claim_id, "reviewer": "QA", "label": "needs_revision", "note": "Review version 1"}
+    assert client.post("/api/annotations", json=body).status_code == 201
+    assert client.post("/api/annotations", json=body | {"note": "Review version 2"}).status_code == 201
+    saved = client.get("/api/annotations").json()
+    assert len(saved) == 1
+    assert saved[0]["note"] == "Review version 2"
+    assert saved[0]["provenance"] == "user_submitted_unadjudicated"
+    assert client.get("/api/overview").json()["independent_annotations"] == 0

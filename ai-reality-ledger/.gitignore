@@ -1,0 +1,13 @@
+.venv/
+.vendor/
+tmp/
+__pycache__/
+.pytest_cache/
+.env
+data/raw/
+data/market/private/
+*.sqlite3*
+node_modules/
+.npm-cache/
+.next/
+*.tsbuildinfo

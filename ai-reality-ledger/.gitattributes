@@ -1,0 +1,5 @@
+# Preserve byte-level snapshot and input hashes across operating systems.
+* -text whitespace=cr-at-eol
+*.png binary
+*.parquet binary
+*.svg binary

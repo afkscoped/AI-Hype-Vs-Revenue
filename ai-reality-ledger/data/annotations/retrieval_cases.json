@@ -1,0 +1,44 @@
+[
+  {
+    "event": "infy-topaz",
+    "positive": "infy-msft",
+    "cutoff": "2023-12-31",
+    "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services."
+  },
+  {
+    "event": "infy-msft",
+    "positive": "infy-msft-expand",
+    "cutoff": "2024-12-31",
+    "reason": "Issuer identifies a later expansion and a supplier role."
+  },
+  {
+    "event": "hcl-force",
+    "positive": "hcl-gemini",
+    "cutoff": "2024-12-31",
+    "reason": "Issuer identifies AI Force integration with Gemini."
+  },
+  {
+    "event": "wipro-ai360",
+    "positive": "wipro-lab45",
+    "cutoff": "2024-12-31",
+    "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch."
+  },
+  {
+    "event": "tcs-nvidia",
+    "positive": "tcs-nvidia-unit",
+    "cutoff": "2024-12-31",
+    "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target."
+  },
+  {
+    "event": "persistent-sasva",
+    "positive": "persistent-sasva2",
+    "cutoff": "2024-12-31",
+    "reason": "The issuer reports the named platform version 2.0."
+  },
+  {
+    "event": "airtel-spam",
+    "positive": "airtel-report",
+    "cutoff": "2025-08-01",
+    "reason": "The annual report supplies an elapsed-period count for the named spam detection system."
+  }
+]
