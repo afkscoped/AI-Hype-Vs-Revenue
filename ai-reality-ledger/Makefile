@@ -6,7 +6,7 @@ setup:
 	npm --prefix frontend ci
 
 market-data:
-	$(PYTHON) scripts/acquire_market.py INFY WIPRO TCS RELIANCE TATACOMM HCLTECH TECHM BHARTIARTL LTIM COFORGE PERSISTENT MPHASIS
+	$(PYTHON) scripts/acquire_market.py INFY WIPRO TCS RELIANCE TATACOMM HCLTECH TECHM BHARTIARTL LTIM COFORGE PERSISTENT MPHASIS OFSS
 
 pipeline:
 	$(PYTHON) scripts/run_research_pipeline.py

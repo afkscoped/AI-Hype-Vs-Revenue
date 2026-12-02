@@ -10,6 +10,8 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
+from .inference import power, window_tests
+
 
 def calendar_day(sessions, publication, published_at=None, next_day=False, close="15:30:00"):
     if published_at:
@@ -25,16 +27,24 @@ def calendar_day(sessions, publication, published_at=None, next_day=False, close
     return pos if pos < len(sessions) else None
 
 
-def market_model(stock, benchmark, minimum):
+def market_model(stock, benchmark, minimum, factor=None):
+    """OLS market model; ``factor`` adds a second regressor (for example a sector peer index)."""
     stock, benchmark = np.asarray(stock, dtype=float), np.asarray(benchmark, dtype=float)
     mask = np.isfinite(stock) & np.isfinite(benchmark)
+    if factor is not None:
+        factor = np.asarray(factor, dtype=float)
+        mask &= np.isfinite(factor)
     if mask.sum() < minimum or np.std(benchmark[mask]) < 1e-12:
         return None
-    design = np.column_stack([np.ones(mask.sum()), benchmark[mask]])
-    alpha, beta = np.linalg.lstsq(design, stock[mask], rcond=None)[0]
-    residuals = stock[mask] - (alpha + beta * benchmark[mask])
-    return {"alpha": float(alpha), "beta": float(beta), "estimation_n": int(mask.sum()),
-            "residual_sigma": float(np.std(residuals, ddof=2)),
+    columns = [np.ones(mask.sum()), benchmark[mask]] + ([factor[mask]] if factor is not None else [])
+    coefficients = np.linalg.lstsq(np.column_stack(columns), stock[mask], rcond=None)[0]
+    alpha, beta = coefficients[0], coefficients[1]
+    fitted = np.column_stack(columns) @ coefficients
+    residuals = stock[mask] - fitted
+    extra = {"beta_peer": float(coefficients[2])} if factor is not None else {}
+    return {"alpha": float(alpha), "beta": float(beta), **extra, "estimation_n": int(mask.sum()),
+            "_mask": mask, "_residuals": residuals,
+            "residual_sigma": float(np.std(residuals, ddof=len(columns))),
             "stock_volatility": float(np.std(stock[mask], ddof=1)),
             "zero_return_fraction": float(np.mean(stock[mask] == 0))}
 
@@ -72,15 +82,19 @@ def paired_prices(frame, benchmark, actions, sessions):
     return stock.to_numpy(), index.to_numpy(), volume.to_numpy(), flagged
 
 
-def event_fit(event, event_pos, sessions, stock, index, volume, config, flags):
+def event_fit(event, event_pos, sessions, stock, index, volume, config, flags, peer=None):
     start, end = config["estimation"]
     left, right = max(0, event_pos + start), event_pos + end + 1
     if right <= left:
         return None
-    model = market_model(stock[left:right], index[left:right], config["min_estimation"])
+    model = market_model(stock[left:right], index[left:right], config["min_estimation"],
+                         None if peer is None else peer[left:right])
     if model is None:
         return None
+    mask, residuals = model.pop("_mask"), model.pop("_residuals")
     expected = model["alpha"] + model["beta"] * index
+    if peer is not None:
+        expected = expected + model["beta_peer"] * peer
     abnormal = stock - expected
     vols = volume[left:right]
     valid_volumes = vols[np.isfinite(vols)]
@@ -103,7 +117,13 @@ def event_fit(event, event_pos, sessions, stock, index, volume, config, flags):
                    "relative_volume": value(volume[i] / vol_mean) if vol_mean else None}
             path.append(row)
     near = sessions[max(0, event_pos - 5):event_pos + 6]
-    return {"event_date": sessions[event_pos], **model, "windows": windows, "path": path,
+    estimation_dates = [sessions[left + i] for i in np.flatnonzero(mask)]
+    series = [{"offset": i - event_pos, "date": sessions[i], "ar": value(abnormal[i]), "rm": value(index[i])}
+              for i in range(left, min(len(sessions), event_pos + path_last + 1))]
+    inference = {"event_date": sessions[event_pos], "sigma": model["residual_sigma"], "series": series,
+                 "estimation": {"dates": estimation_dates, "residuals": residuals.tolist(),
+                                "rm": index[left:right][mask].tolist()}}
+    return {"event_date": sessions[event_pos], **model, "windows": windows, "path": path, "_inference": inference,
             "corporate_flags": [{"date": day, "types": sorted(flags[day])} for day in near if day in flags],
             "volume_ratio_day_zero": value(volume[event_pos] / vol_mean) if vol_mean else None}
 
@@ -141,13 +161,26 @@ def load_prices(path: Path, selected=None):
 
 def analyze(events, prices, config):
     selected = {event["ticker"] for event in events}
-    benchmark, equities, actions, exclusions = load_prices(prices, selected)
+    peer_groups = config.get("sector_peers", {})
+    peer_tickers = {t for group in peer_groups.values() for t in group}
+    benchmark, equities, actions, exclusions = load_prices(prices, selected | peer_tickers)
     if benchmark is None:
         return [], [{"id": event["id"], "reason": "market_data_unavailable"} for event in events]
     days = {day for symbol, frame in equities.items() if symbol in selected for day in frame["date"]}
     sessions = sorted(day for day in days.union(benchmark.index) if day <= config["as_of"])
     prepared = {symbol: paired_prices(rows, benchmark, actions.get(symbol, []), sessions)
-                for symbol, rows in equities.items() if symbol in selected}
+                for symbol, rows in equities.items() if symbol in selected | peer_tickers}
+
+    def peer_index(sector, symbol):
+        """Equal-weighted leave-one-out return of the issuer's sector peers."""
+        members = [t for t in peer_groups.get(sector, []) if t != symbol and t in prepared]
+        if len(members) < 3:
+            return None, []
+        matrix = np.vstack([prepared[t][0] for t in members])
+        counts = np.isfinite(matrix).sum(axis=0)
+        with np.errstate(invalid="ignore"):
+            mean = np.where(counts >= 3, np.nansum(matrix, axis=0) / np.maximum(counts, 1), np.nan)
+        return mean, members
     missing_benchmark = sorted(days - set(benchmark.index))
     if missing_benchmark:
         exclusions.append({"id": "NIFTY 50", "reason": "benchmark_missing_on_stock_session",
@@ -170,6 +203,8 @@ def analyze(events, prices, config):
         alt_position = calendar_day(sessions, event["date"], next_day=True)
         alternate = (event_fit(event, alt_position, sessions, stock, index, volume, config, flags)
                      if not event.get("published_at") and alt_position is not None else None)
+        peer, members = peer_index(event["sector"], symbol)
+        peer_fit = event_fit(event, position, sessions, stock, index, volume, config, flags, peer)             if peer is not None else None
         missing = [key for key, val in base["windows"].items() if val is None]
         if missing:
             exclusions.append({"id": event["id"], "reason": "incomplete_return_windows", "windows": missing})
@@ -180,7 +215,12 @@ def analyze(events, prices, config):
                         "confounds": event["confound_review"],
                         "corporate_action_feed": "available" if symbol in actions else "unavailable",
                         "alternate_date": alternate["event_date"] if alternate else None,
-                        "alternate_primary": alternate["windows"]["primary"] if alternate else None})
+                        "alternate_primary": alternate["windows"]["primary"] if alternate else None,
+                        "_alternate_inference": alternate["_inference"] if alternate else None,
+                        "peer_model": None if peer_fit is None else {
+                            "peers": members, "beta_market": peer_fit["beta"], "beta_peer": peer_fit["beta_peer"],
+                            "residual_sigma": peer_fit["residual_sigma"], "windows": peer_fit["windows"]},
+                        "_peer_inference": peer_fit["_inference"] if peer_fit else None})
     shared = Counter(row["event_date"] for row in results)
     for row in results:
         position = row["_position"]
@@ -233,7 +273,23 @@ def summarize(results, config):
             [r["windows"]["primary"] for r in primary_rows if r["ticker"] != ticker])}
             for ticker in sorted({r["ticker"] for r in primary_rows})],
     }
-    return {"market_model": "OLS with intercept", "benchmark": config["benchmark"],
+    robust_windows = config.get("robust_windows", ["primary"])
+    base_inference = [r["_inference"] for r in primary_rows]
+    peer_inference = [r["_peer_inference"] for r in primary_rows if r.get("_peer_inference")]
+    next_inference = [r["_alternate_inference"] for r in primary_rows if r.get("_alternate_inference")]
+    robust = {
+        "market_model": {key: window_tests(base_inference, *config["windows"][key]) for key in robust_windows},
+        "next_session_mapping": {key: window_tests(next_inference, *config["windows"][key]) for key in robust_windows},
+        "sector_peer_model": {key: window_tests(peer_inference, *config["windows"][key]) for key in robust_windows},
+        "sector_peer_descriptive": {key: distribution([r["peer_model"]["windows"][key] for r in primary_rows
+                                                       if r.get("peer_model")]) for key in robust_windows},
+        "power_primary": power(windows["primary"]["sd"], windows["primary"]["n"]),
+        "notes": "BMP with Patell prediction-error standardisation; adjusted BMP uses the Kolari-Pynnonen mean "
+                 "residual correlation on shared estimation dates; Corrado multi-day rank test; Cowan generalised "
+                 "sign test; date-clustered SE with G-1 df and a cluster sign-flip randomisation p-value. Sector "
+                 "peer model adds an equal-weighted leave-one-out NIFTY IT constituent return as a second factor.",
+    }
+    return {"market_model": "OLS with intercept", "benchmark": config["benchmark"], "robust": robust,
             "return_convention": "unadjusted close-to-close simple price returns, action discontinuities excluded",
             "estimation": config["estimation"], "windows": windows, "path": path,
             "groups": group_rows, "sensitivity": sensitivity, "eligible_n": len(primary_rows), "firms": firms,

@@ -39,7 +39,11 @@ def main():
     parser.add_argument("--from-date", default="2022-10-01")
     parser.add_argument("--to-date", default="2026-11-27")
     parser.add_argument("symbols", nargs="*", default=["INFY", "WIPRO", "TCS", "RELIANCE", "TATACOMM", "HCLTECH", "TECHM", "BHARTIARTL", "LTIM", "PERSISTENT", "MPHASIS", "COFORGE", "HDFCBANK"])
+    parser.add_argument("--from-corpus", type=Path, help="add every announcement ticker in this disclosures.json")
     args = parser.parse_args()
+    if args.from_corpus:
+        rows = json.loads(args.from_corpus.read_text(encoding="utf-8"))
+        args.symbols = sorted(set(args.symbols) | {r["ticker"] for r in rows if r.get("role") == "announcement"})
     CACHE.mkdir(parents=True, exist_ok=True)
     records, failures = [], []
     session = requests.Session()

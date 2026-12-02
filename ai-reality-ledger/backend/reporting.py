@@ -79,4 +79,28 @@ def summary_text(summary):
     rows += [f"| {r['model']} | {r['n']} | {r['recall_at_1']:.3f} | {r['recall_at_3']:.3f} | {r['mrr_at_8']:.3f} |"
              for r in benchmark["results"]]
     rows += ["", benchmark["limitations"], ""]
+    robust = finance.get("robust")
+    if robust:
+        def f(value, digits=3):
+            return "–" if value is None else f"{value:.{digits}f}"
+        rows += ["## Robust event-study tests", "",
+                 "Two-sided p-values. BMP = Boehmer-Musumeci-Poulsen; adj. BMP = Kolari-Pynnönen correction; "
+                 "rank = Corrado; g-sign = Cowan generalised sign; cluster = date-clustered t and sign-flip "
+                 "randomisation.", "",
+                 "| Model | Window | N | Mean SCAR | BMP p | adj. BMP p | r̄ | Rank p | g-sign p | Cluster p | Rand. p |",
+                 "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+        labels = {"market_model": "Market (NIFTY 50)", "next_session_mapping": "Market, next-session day 0",
+                  "sector_peer_model": "Market + IT peer factor"}
+        for model, label in labels.items():
+            for window, test in robust[model].items():
+                b, d = test["bmp"], test["date_clustered"]
+                rows.append(f"| {label} | {window} {test['window']} | {test['n']} | "
+                            f"{f(b.get('mean_scar'), 2)} | {f(b['p'])} | {f(b.get('adjusted_p'))} | "
+                            f"{f(b.get('mean_residual_correlation'), 2)} | {f(test['corrado_rank']['p'])} | "
+                            f"{f(test['generalized_sign']['p'])} | {f(d['p'])} | {f(d['randomization_p'])} |")
+        power = robust["power_primary"]
+        rows += ["", f"Power (two-sided α = 0.05, 80%): with SD {power['sd'] * 100:.2f}% and N = {power['n']}, the "
+                 f"minimum detectable mean CAR[-1,+1] is {power['minimum_detectable_mean_car'] * 100:.2f}%. "
+                 "Required N: " + ", ".join(f"{float(k) * 100:.2f}% → {v}" for k, v in power["required_n"].items())
+                 + ".", ""]
     return "\n".join(rows)
