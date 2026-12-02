@@ -152,8 +152,9 @@ def test_corporate_action_does_not_become_abnormal_return():
     assert "split" in flags[days[1]]
 
 
-def test_sealed_outputs_and_aggregate():
-    root = snapshot_path("pilot-v2")
+@pytest.mark.parametrize("snapshot", ["pilot-v2", "pilot-v3"])
+def test_sealed_outputs_and_aggregate(snapshot):
+    root = snapshot_path(snapshot)
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
     summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
     assert summary["synthetic_in_empirical_corpus"] == 0

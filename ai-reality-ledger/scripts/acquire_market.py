@@ -45,7 +45,11 @@ def main():
     parser.add_argument("--refresh", action="store_true", help="Re-download every source instead of accepting a matching local cache entry.")
     parser.add_argument("--repair-manifest", action="store_true", help="Rebuild manifest.csv from retained metadata sidecars without downloading data.")
     parser.add_argument("symbols", nargs="*", default=["INFY", "WIPRO", "TCS", "RELIANCE", "TATACOMM", "HCLTECH", "TECHM", "BHARTIARTL", "LTIM", "PERSISTENT", "MPHASIS", "COFORGE", "HDFCBANK"])
+    parser.add_argument("--from-corpus", type=Path, help="add every announcement ticker in this disclosures.json")
     args = parser.parse_args()
+    if args.from_corpus:
+        rows = json.loads(args.from_corpus.read_text(encoding="utf-8"))
+        args.symbols = sorted(set(args.symbols) | {r["ticker"] for r in rows if r.get("role") == "announcement"})
     CACHE.mkdir(parents=True, exist_ok=True)
     if args.repair_manifest:
         records = []

@@ -1,0 +1,169 @@
+{
+  "snapshot": "pilot-v3",
+  "as_of": "2026-11-29",
+  "model": "rules-1.1",
+  "study_settings": {
+    "study_start": "2022-01-01",
+    "study_end": "2026-09-30",
+    "as_of": "2026-11-29",
+    "snapshot": "pilot-v3",
+    "timezone": "Asia/Kolkata",
+    "regular_close": "15:30:00",
+    "benchmark": "NIFTY 50",
+    "estimation": [
+      -130,
+      -11
+    ],
+    "min_estimation": 100,
+    "windows": {
+      "primary": [
+        -1,
+        1
+      ],
+      "day_zero": [
+        0,
+        0
+      ],
+      "immediate": [
+        0,
+        1
+      ],
+      "week": [
+        -3,
+        3
+      ],
+      "extended": [
+        -5,
+        5
+      ],
+      "lead": [
+        -10,
+        -2
+      ],
+      "drift": [
+        2,
+        20
+      ],
+      "late_drift": [
+        2,
+        30
+      ],
+      "path": [
+        -10,
+        30
+      ]
+    },
+    "regression_min_events": 50,
+    "regression_min_firms": 15,
+    "seed": 271828,
+    "robust_windows": [
+      "primary",
+      "day_zero",
+      "immediate",
+      "extended",
+      "drift"
+    ],
+    "sector_peers": {
+      "IT services": [
+        "TCS",
+        "INFY",
+        "HCLTECH",
+        "WIPRO",
+        "TECHM",
+        "LTIM",
+        "PERSISTENT",
+        "COFORGE",
+        "MPHASIS",
+        "OFSS"
+      ]
+    }
+  },
+  "input_sha256": {
+    "research.yaml": "ac89e9c9a6a72627aff3efd11136165bcc26ef4dcfbea28d2cf8003be97bbbe1",
+    "disclosures.json": "2b083d375029abe0f11af98f04c92c34117047459f8d634a3c9311c76b251cbb",
+    "retrieval_cases.json": "edb54638fbc0ae2d1dffc9c9637e97dadbcb1df30de310bf268751b243e4b4f6",
+    "corpus.py": "8e6c4f87e7297cfa433fd846f4f17e4c56bddf708a8c265ef0133fe098243045",
+    "nlp.py": "186f5647283c2f77fec02b5c5f4befe68cb8f9dd8b763de623d9a5ce2362c528",
+    "verification.py": "63ca595876dfe2a25faeda834fa85497899efcff2cad7b321093a742df36ee5c",
+    "finance.py": "3a0fecd9919b790d828e0948605b00c29ac4175c73954372d616690d9ee0db90",
+    "inference.py": "6857f7c61b3d9eeadbaa8c3f9030cff0dec1758a3c2144f550e069008bd0b2fc",
+    "evaluation.py": "c5acfbcc4a32636374b4828100f3d5c4e4c07c27efadb78259a8805f7a7d89b5",
+    "reporting.py": "3bd96dfa15c2130013131baa8ff4fd996af13746c50e858ba6aa994ac97e8394",
+    "pipeline.py": "961cd1203bffc65d2e5e099f3924b2e7f5b1f4521f4f12ef9c4b498616db61ae",
+    "BHARTIARTL.actions.json": "4fa2b8b05f0a2ff64392d94a177fec191f60c7e85eccd946550421bafd25ad49",
+    "BHARTIARTL.ohlcv.json": "68c35ff91600207df8eba7145bc9cbb3a447415ec63fd41ac5fc468284c04352",
+    "COFORGE.actions.json": "0b850e68673251eeb6b4186abcec4bcded567f438cd2cade1b822488e376c9cd",
+    "COFORGE.ohlcv.json": "4db9856a06aa8e91b2010371083f3960acb23991eaa3d2bd87e529f86dba1a99",
+    "HCLTECH.actions.json": "d2fbb2a1d8b91db4415c525077b9a4ecfddbb8abb6599e377e1a30b64a9082a9",
+    "HCLTECH.ohlcv.json": "3621cffba52ba57755493c8d8a22d9ea9c05c265ee80f509b60e6445489702f4",
+    "INFY.actions.json": "cb67b797d53100f862f4971a866345b74414b5d975f9fb4db7c39b84d7b92aee",
+    "INFY.ohlcv.json": "6b9f55b8f7e73dadf8a6fd2467d700f3abd37a26ea703d585951694c6b0b1167",
+    "LTIM.actions.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "LTIM.ohlcv.json": "443feddfc1467e10c782af60ddc6d3850f52e923daf03bf17e3e6025ee78fe24",
+    "MPHASIS.actions.json": "f4230621ad3d242791d55a3197d6135153fd7e04bc1f08c323a8e81503a87684",
+    "MPHASIS.ohlcv.json": "ad1b0cfddb311ba3dcc5408ee4ea49be4bbbe455d66d23830fa7b7ed15551ee3",
+    "nifty50.csv": "160e41818dec5955e51cd45fd230b23a6b4b404cd24c319b5f9c65403bfe09be",
+    "OFSS.actions.json": "e3827948d05036815ca085e4a236005ca8058c5b40a4eb6c1b43f7829dba4d75",
+    "OFSS.ohlcv.json": "d92a2c6ca5952b4443cb17512d9e13f2b4844ee5bd1b5eff435fca8fa7cbb0cf",
+    "PERSISTENT.actions.json": "964916841af40f63fa17b8ec96e8535a258678f91913a47e94741afd8b405761",
+    "PERSISTENT.ohlcv.json": "761b8ff7978034dc5ea4b2fd2f7dd4b553c1496a0ee9ede400e48a08fc2fe437",
+    "RELIANCE.actions.json": "933406a02261854d91d9e6bb43d291c183a39e34dabcfca8571bc6d34d7d6370",
+    "RELIANCE.ohlcv.json": "1a7b6abf830ffb8be008a488491230a3a347f255bd7dddc6b3ed90492e2ae70a",
+    "TATACOMM.actions.json": "f2318054367bf2fdd4f12868f79a079f31a7e9aa0fe07fc18a524a9409266dd4",
+    "TATACOMM.ohlcv.json": "326e627cb9d1add2369c88b8dd13694a98e872aa43d2f88c2ccde5e6db5a491c",
+    "TCS.actions.json": "7da4b0551e067995989dcde880730a2b971fcfc7803b51cb1e611cad172b51d5",
+    "TCS.ohlcv.json": "233b3cbf057e45d7d84f1d1b0910e193f67eea77bc9fb24ed8bacd9665f53294",
+    "TECHM.actions.json": "7b24797fa754239463a3500619a6da6498c43be24d1e0a49b6bed81159fe41dd",
+    "TECHM.ohlcv.json": "0b580b3c7d483bc9961949c2c2a3259f77f6116ad0c6b866ea70242dd3ff950b",
+    "WIPRO.actions.json": "71e9c6d23e43e9539a1c877568f98e6fdbb29b4080f6c02bd5749ba4706c8e33",
+    "WIPRO.ohlcv.json": "f7f394d5900e1ba552938d9aa2349bf9258bbb048147af1e8218ea88b3d9b75b"
+  },
+  "output_sha256": {
+    "announcements.csv": "de78a85828a5d36cb7bde352da4115b34fa7880b57bff781c9f8d1b526adc8d2",
+    "announcements.json": "6f9dd974341e68b5d216cb4020b3dd87f5722a2cc46f3395e29841bb8d47aa36",
+    "announcements.parquet": "82b5bbb8e5b87773c4020e4bb2e58bff894f0bc5ae1db0ef2ed209629e3c8853",
+    "benchmark_cases.csv": "463b558259926f9ebdd28959d9620f9f4feef32820275df27935bc4f3e197273",
+    "benchmark_cases.parquet": "49065a086b5e1ffb5eaf315fac0b8c2166906ad812129a50c6c2186d5efc01ca",
+    "benchmark_results.csv": "6fec52f05695f14be80eef14a0e8a877093c04bc07c88f1c58cbe8d565f0fa47",
+    "benchmark_results.parquet": "1712272f6c2ad94ece30d9ce2a25e2080042e0a200854653a9d95d365d2bbbdb",
+    "claims.csv": "059159391ee13fafdacee2a55214e61f0ad4d45bc5c02db8db5acd0907641243",
+    "claims.json": "c5a529fcff1e33f64848ebaa95762e8358f3128995542ebad48bfcb399bb0082",
+    "claims.parquet": "db8e2f58a9443eacc94f4b4c93d69e9eeaa0eb00326a0d3840373e83a4a197bd",
+    "disclosure_scores.png": "fd27e784dd63b6444c1a163ba8c07dda8b6e6ad843feb7e091cefca248cb6fd3",
+    "disclosure_scores.svg": "0559177cb42e8385c88510e331779325c6d83f8bd915bc8cea30f9bbfbc3bcb7",
+    "document_provenance.csv": "57c05e616652a5a1c7a235d34dc645ca05bac64db53f4bd35f540595179a0dc4",
+    "document_provenance.json": "a27d816ef6b2ef90d914fdfbfa57643f03ecf3a8eb0d769e6f967266a9cc8cf1",
+    "document_provenance.parquet": "a4fcac70947f0f6266288fcbf0593e44352199eb776ed4da08e4ebf2dce9baa1",
+    "documents.json": "c55d95f5caa77588c583136282a2859dc7ff7098ca7085b785530fa34789e389",
+    "event_cars.csv": "e587d654b9331a30cbfe2024c7efd13c665745168855ccac464a4af4a56411ea",
+    "event_cars.parquet": "30cc692f846729760c89b012d058df4355c4397a13e2830ce23a7ac0d65f57d6",
+    "event_returns.csv": "19893563148adbe6bb68717dd305a0022ae98d85e41dd6c1efd3bf38c972c7ab",
+    "event_returns.parquet": "63a16b2541b3c298bdea7ced1c4ff71267c6e6301e9bfa2818eaaf1627558ac0",
+    "evidence.csv": "9e22db0e2d520918d56bf80c9ddf41f2c0029f6b1fafdef5140faa561d08433a",
+    "evidence.json": "89b8d11f8b213a6179c2527d1508ea094ac51e6f1d6e3290b56c0338770d258d",
+    "evidence.parquet": "401653d9bb21796c10e68934e34e08252d3ebb35c75f23e00861ead8a405b70f",
+    "exclusions.csv": "741cbce02effcceb4729fa229fd7e075ec65a9d536179b62d75c59c0e351ca4f",
+    "exclusions.json": "ba74fee3d6cae57b78762f1f17bfba5d637e90cb242e12dd264ab63fe9995ffa",
+    "exclusions.parquet": "fc5e0a95b67f5a604e86554a245c985c8fe1671b69b7c2ae9319b2ccfcdcc101",
+    "financial_events.json": "7adc59f43a0b3fc87c6866df4aaf1115615a70c6ad5afb51e4a2e1f9a37f3922",
+    "graph.json": "0c72d9fada18a1bab1ed4bf92168d0b582ed0fd1a404f09fadb85f2ff4402153",
+    "lifecycles.csv": "cad3522d46d25a4251f2b28de2258a81126d0502ab49feac625674c5cca88968",
+    "lifecycles.json": "3ea3b39809817b2ff563ec9a061e885c7a828777d7e78b2d89cc15b00b98cfe0",
+    "lifecycles.parquet": "c3395083297d7f365bb64d2c0f78954b97fbf5478b80b47c3bd6c29315a1b6d8",
+    "market_path.png": "80bc9c3b707f410d0a1d79ee9da01cd17f8052aa895d5c4d64a7cbfecc472431",
+    "market_path.svg": "ee43fe58f1d3d35d9c389677c31de0ef3243a9e3680d7f6ef119c159fdbe4a8f",
+    "market_provenance.csv": "fb1f7cd60732ca2782d485610acc2a7313338d065d1fcf9c3db106fa74ca8457",
+    "market_provenance.json": "8bc2dc08ea2730a19953693c9d0e74d09cbfff3e26cb74168338c72766e5473c",
+    "market_provenance.parquet": "ac4a008013c136d01ceb33ee454e2dd8d50efa7e375512e246256c37d85a8b2e",
+    "primary_event_cars.png": "c64325c9e19603e978f9d21d97a52db6d9b14937989727b783d22283c28530d9",
+    "primary_event_cars.svg": "2572a6f81f57b53e659885001e9c97889b43b9075d9e2b16e8392b4f729071a9",
+    "RESULTS.md": "f622badf1184be535c457cf5ef848ef5858ac33901000c0756bf53f480f532d2",
+    "retrieval_probe.png": "ff560b384bdb082f43da58774686dd8f99b4035071e74bff2ac15403ec30251d",
+    "retrieval_probe.svg": "1ba64d3465c41dd378592c2c904b1f5aea51adde55f64e1620f6012a6ca8342b",
+    "scores.csv": "3a8dc9f6aec82f3225096d831b9b2d85867b5c6a7966aaa6475e42894a9d95de",
+    "scores.json": "54821bb8dcbb21f11a2dfde68e99488e2535ab4c82acf12458a5bf66ff3ab833",
+    "scores.parquet": "da6b68f1fdef1e0dcf7d07ebb9e8356e23b2cf6f5edd574331a84621ddf71528",
+    "summary.json": "16b77943c6a05bf10123a5290f9381a46eb2e919e799d0b07c01d6783eedbfb1"
+  },
+  "raw_prices": "External local-use data. Reproduction links in market_provenance.csv."
+}

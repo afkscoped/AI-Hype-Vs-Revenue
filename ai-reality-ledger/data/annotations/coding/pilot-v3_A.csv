@@ -1,0 +1,57 @@
+﻿claim_id,document_id,company,date,claim_text,document_text,is_ai_claim,category,type,modality,metric,financial_specificity,implementation_maturity,commercial_evidence,commitment_clarity,verifiability,promotional_intensity,notes,coder
+fd3ff28a186474f2,wipro-ai360,Wipro,2023-07-12,committed to making a $1 billion investment in advancing AI capabilities over the next three years.,"announced the launch of Wipro ai360
+committed to making a $1 billion investment in advancing AI capabilities over the next three years.",,,,,,,,,,,,,A
+51bd901e53c3d9ea,hcl-gemini,HCLTech,2024-05-30,is now available on Google Cloud’s Gemini models.,"is now available on Google Cloud’s Gemini models.
+has integrated Google’s multimodal large language model (LLM) Gemini to enable innovation at scale.",,,,,,,,,,,,,A
+7bcc7f2a1c2839f1,jio-nvidia,Reliance Industries,2023-09-08,The companies will work together to build AI infrastructure,"announced a collaboration to develop India’s own foundation large language model
+The companies will work together to build AI infrastructure",,,,,,,,,,,,,A
+a5992cacf8f8109c,wipro-ibm,Wipro,2024-02-20,announced the launch of Wipro Enterprise Artificial Intelligence (AI)-Ready Platform,announced the launch of Wipro Enterprise Artificial Intelligence (AI)-Ready Platform,,,,,,,,,,,,,A
+2e8449099b4559f3,hcl-foundry,HCLTech,2024-06-10,announced the launch of HCLTech Enterprise AI Foundry to simplify and scale enterprise AI journeys.,announced the launch of HCLTech Enterprise AI Foundry to simplify and scale enterprise AI journeys.,,,,,,,,,,,,,A
+c225c19eb94ddb3f,tcs-q3-fy26,Tata Consultancy Services,2026-01-12,Annualized AI Services Revenue at $1.8 billion,Annualized AI Services Revenue at $1.8 billion,,,,,,,,,,,,,A
+bededfe7b2ffc9d8,infy-msft-expand,Infosys,2024-10-09,announced an expansion of its collaboration with Microsoft,"announced an expansion of its collaboration with Microsoft
+Infosys was chosen as a strategic supplier to support Cloud and AI workloads",,,,,,,,,,,,,A
+c589c85d76c4e972,infy-topaz,Infosys,2023-05-23,"12,000+ AI use cases","today launched Infosys Topaz - an AI-first set of services, solutions and platforms using generative AI technologies.
+12,000+ AI use cases",,,,,,,,,,,,,A
+f4d5cedcb17a7603,persistent-sasva,Persistent Systems,2024-03-07,announced the launch of SASVA,"announced the launch of SASVA
+In initial engagements, SASVA has reduced release times by an impressive 25% to 35%",,,,,,,,,,,,,A
+b5287626e414a886,hcl-gemini,HCLTech,2024-05-30,has integrated Google’s multimodal large language model (LLM) Gemini to enable innovation at scale.,"is now available on Google Cloud’s Gemini models.
+has integrated Google’s multimodal large language model (LLM) Gemini to enable innovation at scale.",,,,,,,,,,,,,A
+6b09b66d142ccc9b,wipro-ai360,Wipro,2023-07-12,announced the launch of Wipro ai360,"announced the launch of Wipro ai360
+committed to making a $1 billion investment in advancing AI capabilities over the next three years.",,,,,,,,,,,,,A
+e59ae63164fa0067,tcs-wisdomnext,Tata Consultancy Services,2024-06-07,"has launched TCS AI WisdomNext™, a platform that aggregates multiple Generative Artificial Intelligence (GenAI) services into a single interface","has launched TCS AI WisdomNext™, a platform that aggregates multiple Generative Artificial Intelligence (GenAI) services into a single interface",,,,,,,,,,,,,A
+3e4aa2dd578f2f66,tcs-nvidia-unit,Tata Consultancy Services,2024-10-24,TCS Launches NVIDIA Business Unit,"TCS Launches NVIDIA Business Unit
+will be delivered through TCS’ new business unit focused on NVIDIA",,,,,,,,,,,,,A
+b8c2fbfc128d59fe,infy-msft,Infosys,2023-09-26,Infosys Topaz is using Azure OpenAI Service and Azure Cognitive Services,"Infosys collaborates with Microsoft to accelerate and democratize industry-wide adoption of generative AI
+Infosys Topaz is using Azure OpenAI Service and Azure Cognitive Services",,,,,,,,,,,,,A
+c13d4d01e089d25a,mphasis-doc,Mphasis,2024-02-29,"today announced the launch of DeepInsights Doc AI, an intelligent document processing solution, powered by generative AI.","today announced the launch of DeepInsights Doc AI, an intelligent document processing solution, powered by generative AI.",,,,,,,,,,,,,A
+7433595108e527e6,jio-nvidia,Reliance Industries,2023-09-08,announced a collaboration to develop India’s own foundation large language model,"announced a collaboration to develop India’s own foundation large language model
+The companies will work together to build AI infrastructure",,,,,,,,,,,,,A
+26fdde465989eb19,hcl-force,HCLTech,2024-03-05,"announced the launch of HCLTech AI Force, an innovative GenAI platform","announced the launch of HCLTech AI Force, an innovative GenAI platform
+The patented GenAI platform is built on Azure OpenAI",,,,,,,,,,,,,A
+b33ffec8548678c4,techm-ibm,Tech Mahindra,2024-05-16,announced they are collaborating with IBM,"announced they are collaborating with IBM
+responsibly accelerate the adoption of generative AI (GenAI).",,,,,,,,,,,,,A
+260df5953454ea32,airtel-spam,Bharti Airtel,2024-09-25,successfully identify 100 million potential spam calls and 3 million spam SMSes originating every day.,"launched India’s first network-based, AI-powered spam detection solution
+successfully identify 100 million potential spam calls and 3 million spam SMSes originating every day.",,,,,,,,,,,,,A
+2108faab55f3013d,techm-ibm,Tech Mahindra,2024-05-16,responsibly accelerate the adoption of generative AI (GenAI).,"announced they are collaborating with IBM
+responsibly accelerate the adoption of generative AI (GenAI).",,,,,,,,,,,,,A
+9c2265c5f72f728a,tatacomm-nvidia,Tata Communications,2023-09-08,Tata Communications and NVIDIA will develop an AI cloud in India,Tata Communications and NVIDIA will develop an AI cloud in India,,,,,,,,,,,,,A
+5f728b96bc3c9de0,persistent-sasva2,Persistent Systems,2024-10-18,today announced the launch of SASVA 2.0,today announced the launch of SASVA 2.0,,,,,,,,,,,,,A
+0d7f80c443e835ad,infy-msft-expand,Infosys,2024-10-09,Infosys was chosen as a strategic supplier to support Cloud and AI workloads,"announced an expansion of its collaboration with Microsoft
+Infosys was chosen as a strategic supplier to support Cloud and AI workloads",,,,,,,,,,,,,A
+8a52eaacaa695fe9,airtel-report,Bharti Airtel,2025-07-16,"Within just six months of launch, the system flagged 26.2 billion spam calls and 1.4 billion spam SMSs.","Within just six months of launch, the system flagged 26.2 billion spam calls and 1.4 billion spam SMSs.",,,,,,,,,,,,,A
+092f166d0d68798d,wipro-lab45,Wipro,2024-06-11,announced the launch of the Lab45 Artificial Intelligence (AI) Platform,"announced the launch of the Lab45 Artificial Intelligence (AI) Platform
+the Lab45 AI platform is available to all Wipro employees and clients.",,,,,,,,,,,,,A
+1e72037db1154db3,infy-msft,Infosys,2023-09-26,Infosys collaborates with Microsoft to accelerate and democratize industry-wide adoption of generative AI,"Infosys collaborates with Microsoft to accelerate and democratize industry-wide adoption of generative AI
+Infosys Topaz is using Azure OpenAI Service and Azure Cognitive Services",,,,,,,,,,,,,A
+c14bc1c5e86ee7af,hcl-force2,HCLTech,2026-04-01,today announced the launch of HCLTech AI Force 2.0,today announced the launch of HCLTech AI Force 2.0,,,,,,,,,,,,,A
+700225dcaf6cad5d,airtel-spam,Bharti Airtel,2024-09-25,"launched India’s first network-based, AI-powered spam detection solution","launched India’s first network-based, AI-powered spam detection solution
+successfully identify 100 million potential spam calls and 3 million spam SMSes originating every day.",,,,,,,,,,,,,A
+32f6ebac78129cc7,infy-topaz,Infosys,2023-05-23,"today launched Infosys Topaz - an AI-first set of services, solutions and platforms using generative AI technologies.","today launched Infosys Topaz - an AI-first set of services, solutions and platforms using generative AI technologies.
+12,000+ AI use cases",,,,,,,,,,,,,A
+a782674a16932c3d,coforge-quasar,Coforge,2023-08-24,"has launched Coforge Quasar, a Gen AI Platform designed to build Enterprise AI capabilities.","has launched Coforge Quasar, a Gen AI Platform designed to build Enterprise AI capabilities.",,,,,,,,,,,,,A
+d08eb52502ffc9ad,hcl-force,HCLTech,2024-03-05,The patented GenAI platform is built on Azure OpenAI,"announced the launch of HCLTech AI Force, an innovative GenAI platform
+The patented GenAI platform is built on Azure OpenAI",,,,,,,,,,,,,A
+2e4fcc0f11fe8523,wipro-lab45,Wipro,2024-06-11,the Lab45 AI platform is available to all Wipro employees and clients.,"announced the launch of the Lab45 Artificial Intelligence (AI) Platform
+the Lab45 AI platform is available to all Wipro employees and clients.",,,,,,,,,,,,,A
+d67052a606636111,tcs-nvidia,Tata Consultancy Services,2023-09-08,"TCS will upskill its 600,000-strong workforce leveraging the partnership.","TCS will upskill its 600,000-strong workforce leveraging the partnership.",,,,,,,,,,,,,A
+b5ad9bdda47b63d8,ltim-canvas,LTIMindtree,2023-06-21,"today launched Canvas.ai, an enterprise-ready generative AI platform","today launched Canvas.ai, an enterprise-ready generative AI platform",,,,,,,,,,,,,A
