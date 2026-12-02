@@ -17,7 +17,8 @@ def test_snapshot_routes_and_filters():
     claim = detail["claims"][0]
     route = "/api/claims/" + claim["id"] + "/evidence"
     assert client.get(route, params={"as_of": "2099-01-01"}).status_code == 422
-    assert client.get(route, params={"mode": "ex_ante"}).json()["evidence"] == []
+    # Ex-ante evidence may exist in a larger corpus, but it must all predate the claim (no look-ahead).
+    assert all(row["date"] < claim["date"] for row in client.get(route, params={"mode": "ex_ante"}).json()["evidence"])
     assert client.get("/api/announcements/missing").status_code == 404
     assert client.get("/api/graph", params={"ticker": "WIPRO"}).json()["edges"]
     observed = client.get("/api/observatory").json()
@@ -69,3 +70,25 @@ def test_extended_research_routes_and_toggles():
     ev_resp = client.get(f"/api/claims/{claim_id}/evidence", params={"ranker": "rrf", "use_dense": "false"})
     assert ev_resp.status_code == 200
     assert ev_resp.json()["ranker"] == "rrf"
+
+
+def test_spec_aliases_verification_compare_and_event_windows(monkeypatch, tmp_path):
+    monkeypatch.setenv("LEDGER_REVIEW_DB", str(tmp_path / "reviews.sqlite3"))
+    claims = client.get("/api/claims").json()
+    claim_id = next(c["id"] for c in claims if c["ticker"] == "HCLTECH")
+    run = client.post("/api/verification/run", json={"claim_id": claim_id}).json()
+    assert run["evidence"] == client.get(f"/api/claims/{claim_id}/evidence").json()["evidence"]
+    assert client.post("/api/verification/run", json={"claim_id": claim_id, "toggles": {"bogus": False}}).status_code == 422
+    compare = client.post("/api/verification/compare", json={"claim_id": claim_id}).json()
+    assert len(compare["ablations"]) == 8
+    no_time = next(v for v in compare["ablations"] if v["disabled"] == "use_temporal_filter")
+    assert set(no_time["documents"]) >= set(compare["full"]["documents"]) - set(no_time["removed"])
+    events = client.get("/api/event-study/results").json()["events"]
+    event = next(e for e in events if e["windows"]["primary"] is not None)
+    assert client.get("/api/event-study/results/" + event["id"]).json()["id"] == event["id"]
+    window = client.post("/api/event-study/run", json={"event_id": event["id"], "start": -1, "end": 1}).json()
+    assert abs(window["car"] - event["windows"]["primary"]) < 1e-12
+    assert client.post("/api/event-study/run", json={"event_id": event["id"], "start": 2, "end": 1}).status_code == 422
+    queue = client.get("/api/annotations/review-queue", params={"limit": 5}).json()
+    assert queue["pending"] == len(claims) and len(queue["items"]) == 5
+    assert client.get("/api/experiments/results").json()["results"]

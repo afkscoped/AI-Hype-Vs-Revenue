@@ -77,3 +77,16 @@ def test_market_fingerprint_ignores_rows_after_as_of(tmp_path):
     second.write_text('{"data":[%s,%s]}' % (str(later).replace("'", '"'), str(dict(row, trades=7)).replace("'", '"')),
                       encoding="utf-8")
     assert market_fingerprint(first, "2026-11-29") == market_fingerprint(second, "2026-11-29")
+
+
+def test_same_firm_pairs_do_not_inflate_residual_correlation():
+    from backend.inference import average_residual_correlation
+    rng = np.random.default_rng(7)
+    dates = [f"d{i:03d}" for i in range(60)]
+    common, own = rng.normal(size=60), rng.normal(size=60)
+    event = lambda firm, resid: {"firm": firm, "estimation": {"dates": dates, "residuals": list(resid)}}
+    same = [event("A", own), event("A", own + 1e-3 * rng.normal(size=60))]
+    assert average_residual_correlation(same) == (0.0, 0)
+    mixed = same + [event("B", common)]
+    rbar, pairs = average_residual_correlation(mixed)
+    assert pairs == 2 and abs(rbar) < 0.5

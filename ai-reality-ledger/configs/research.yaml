@@ -1,7 +1,8 @@
 study_start: '2022-01-01'
 study_end: '2026-09-30'
 as_of: '2026-12-01'
-snapshot: pilot-v7
+snapshot: pilot-v8
+corpus: data/corpus/disclosures_screened.json
 timezone: Asia/Kolkata
 regular_close: '15:30:00'
 benchmark: NIFTY 50
@@ -23,3 +24,5 @@ seed: 271828
 robust_windows: [primary, day_zero, immediate, extended, drift]
 sector_peers:
   IT services: [TCS, INFY, HCLTECH, WIPRO, TECHM, LTIM, PERSISTENT, COFORGE, MPHASIS, OFSS]
+symbol_successors:
+  LTIM: LTM

@@ -1,0 +1,27 @@
+{
+  "sitemap_candidates": 2823,
+  "press_release_urls": 219,
+  "reasons": {
+    "all_rules_passed": 150,
+    "non_material_type": 10,
+    "outside_study_window": 21,
+    "undated_or_date_conflict": 3,
+    "no_company_action_in_title": 21,
+    "already_in_corpus": 12,
+    "same_issuer_same_day": 2
+  },
+  "included": 150,
+  "by_issuer": {
+    "HCLTECH": 64,
+    "TATACOMM": 11,
+    "TECHM": 46,
+    "WIPRO": 29
+  },
+  "by_year": {
+    "2022": 5,
+    "2023": 10,
+    "2024": 41,
+    "2025": 45,
+    "2026": 49
+  }
+}

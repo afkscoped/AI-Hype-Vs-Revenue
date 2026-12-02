@@ -1,0 +1,14 @@
+ticker,as_of,assessable_claims,progress_count,contradiction_count,revision_count,shrunk_credibility_score,status
+BHARTIARTL,2026-12-01,3,2,0,0,0.5,sufficient_history_exploratory
+COFORGE,2026-12-01,4,0,0,0,0.1429,sufficient_history_exploratory
+HCLTECH,2026-12-01,199,4,0,0,0.0248,sufficient_history_exploratory
+HDFCBANK,2026-12-01,2,0,0,0,0.2,sufficient_history_exploratory
+INFY,2026-12-01,6,1,0,0,0.2222,sufficient_history_exploratory
+LTIM,2026-12-01,1,0,0,0,,insufficient_prior_history
+MPHASIS,2026-12-01,1,0,0,0,,insufficient_prior_history
+PERSISTENT,2026-12-01,2,1,0,0,0.4,sufficient_history_exploratory
+RELIANCE,2026-12-01,2,0,0,0,0.2,sufficient_history_exploratory
+TATACOMM,2026-12-01,35,0,0,0,0.0263,sufficient_history_exploratory
+TCS,2026-12-01,4,0,0,0,0.1429,sufficient_history_exploratory
+TECHM,2026-12-01,142,2,0,0,0.0207,sufficient_history_exploratory
+WIPRO,2026-12-01,99,0,0,0,0.0098,sufficient_history_exploratory

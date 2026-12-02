@@ -152,7 +152,7 @@ def test_corporate_action_does_not_become_abnormal_return():
     assert "split" in flags[days[1]]
 
 
-@pytest.mark.parametrize("snapshot", ["pilot-v2", "pilot-v3", "pilot-v7"])
+@pytest.mark.parametrize("snapshot", ["pilot-v2", "pilot-v3", "pilot-v7", "pilot-v8"])
 def test_sealed_outputs_and_aggregate(snapshot):
     root = snapshot_path(snapshot)
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
@@ -220,3 +220,36 @@ def test_pilot_v6_full_pipeline_artifacts_and_integrity():
             assert db.execute("SELECT COUNT(*) FROM claims").fetchone()[0] == summary["claims"]
     assert document_text(b'{"a": "AI platform"}', "sample.json") == [(None, '{"a": "AI platform"}')]
     assert document_text(b"col1,col2\nAI,launch\n", "sample.csv") == [(None, "col1 col2 AI launch")]
+
+
+def test_renamed_listing_is_stitched_only_when_prices_chain(tmp_path):
+    from backend.finance import stitch_successors
+    old = pd.DataFrame({"date": ["2026-02-25", "2026-02-26"], "close": [4500.0, 4504.0],
+                        "prev_close": [4490.0, 4500.0], "volume": [1, 1]})
+    good = {"data": [{"date": "2026-02-26", "close": 1, "prev_close": 1, "volume": 1},
+                     {"date": "2026-02-27", "close": 4462.0, "prev_close": 4504.0, "volume": 1}]}
+    (tmp_path / "LTM.ohlcv.json").write_text(json.dumps(good), encoding="utf-8")
+    equities, _, issues = stitch_successors(tmp_path, {"LTIM": old}, {}, [], {"LTIM": "LTM"})
+    assert equities["LTIM"]["date"].tolist() == ["2026-02-25", "2026-02-26", "2026-02-27"] and not issues
+    good["data"][1]["prev_close"] = 3000.0
+    (tmp_path / "LTM.ohlcv.json").write_text(json.dumps(good), encoding="utf-8")
+    equities, _, issues = stitch_successors(tmp_path, {"LTIM": old}, {}, [], {"LTIM": "LTM"})
+    assert len(equities["LTIM"]) == 2 and issues[0]["reason"] == "successor_LTM_does_not_chain"
+
+
+def test_pilot_v8_rule_screened_corpus_and_inference():
+    root = snapshot_path("pilot-v8")
+    summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
+    documents = json.loads((root / "documents.json").read_text(encoding="utf-8"))
+    screened = [d for d in documents if d.get("curation") == "rule_screened"]
+    assert len(screened) >= 100 and summary["synthetic_in_empirical_corpus"] == 0
+    for doc in screened:
+        assert doc["url"].startswith("https://") and doc["date_source"] and len(doc["raw_sha256"]) == 64
+        assert summary["as_of"] >= doc["date"] >= "2022-01-01"
+    by_day = {(d["ticker"], d["date"]) for d in documents if d["role"] == "announcement"}
+    assert len(by_day) == summary["announcements"]  # one announcement per issuer per day
+    finance = summary["finance"]
+    assert 0 < finance["robust"]["mean_residual_correlation"] < 0.5  # cross-firm pairs only
+    assert finance["robust"]["power_primary"]["n"] == finance["eligible_n"] > 100
+    for test in finance["robust"]["sector_peer_model"].values():
+        assert test["bmp"]["adjusted_p"] is not None

@@ -121,7 +121,7 @@ def event_fit(event, event_pos, sessions, stock, index, volume, config, flags, e
     estimation_dates = [sessions[left + i] for i in np.flatnonzero(est_mask)]
     series = [{"offset": i - event_pos, "date": sessions[i], "ar": value(abnormal[i]), "rm": value(index[i])}
               for i in range(left, min(len(sessions), event_pos + path_last + 1))]
-    inference = {"event_date": sessions[event_pos], "sigma": model["residual_sigma"], "series": series,
+    inference = {"firm": event.get("ticker"), "event_date": sessions[event_pos], "sigma": model["residual_sigma"], "series": series,
                  "estimation": {"dates": estimation_dates, "residuals": est_residuals.tolist(),
                                 "rm": index[left:right][est_mask].tolist()}}
     scar = {key: standardized_car(inference, a, b) if windows[key] is not None and model["residual_sigma"] > 1e-12
@@ -178,11 +178,42 @@ def load_prices(path: Path, selected=None):
     return index, equities, actions, issues
 
 
+def stitch_successors(path: Path, equities, actions, issues, successors):
+    """Append a renamed listing's prices to its predecessor (e.g. LTIM -> LTM on 27 Feb 2026).
+
+    The join is accepted only when the successor's first prev_close matches the predecessor's last
+    close within 1%, so a genuine price discontinuity is never hidden.
+    """
+    for old, new in (successors or {}).items():
+        file = path / f"{new}.ohlcv.json"
+        if old not in equities or not file.exists():
+            continue
+        later = pd.DataFrame(json.loads(file.read_bytes())["data"])
+        if later.empty:
+            continue
+        later["date"] = pd.to_datetime(later["date"], format="%Y-%m-%d", errors="raise").dt.strftime("%Y-%m-%d")
+        base = equities[old]
+        later = later[later["date"] > base["date"].max()].sort_values("date")
+        if later.empty:
+            continue
+        if abs(later["prev_close"].iloc[0] / base.sort_values("date")["close"].iloc[-1] - 1) > 0.01:
+            issues.append({"id": old, "reason": f"successor_{new}_does_not_chain"})
+            continue
+        equities[old] = pd.concat([base, later], ignore_index=True)
+        action_file = path / f"{new}.actions.json"
+        if action_file.exists():
+            actions[old] = actions.get(old, []) + json.loads(action_file.read_bytes())["data"]
+    return equities, actions, issues
+
+
 def analyze(events, prices, config):
     selected = {event["ticker"] for event in events}
     peer_groups = config.get("sector_peers", {})
     peer_tickers = {t for group in peer_groups.values() for t in group}
     benchmark, equities, actions, exclusions = load_prices(prices, selected | peer_tickers)
+    if benchmark is not None:
+        equities, actions, exclusions = stitch_successors(prices, equities, actions, exclusions,
+                                                          config.get("symbol_successors"))
     if benchmark is None:
         return [], [{"id": event["id"], "reason": "market_data_unavailable"} for event in events]
     days = {day for symbol, frame in equities.items() if symbol in selected for day in frame["date"]}
@@ -366,9 +397,9 @@ def summarize(results, config):
                 # Kolari-Pynnonen (2010): r_bar is the measured mean pairwise correlation of
                 # estimation-period residuals on shared calendar dates.
                 n_s = len(scars)
-                if 1 + (n_s - 1) * rbar > 0 and rbar < 1:
-                    kp_z = bmp_z * np.sqrt((1 - rbar) / (1 + (n_s - 1) * rbar))
-                    result["kp_adjusted_p"] = float(2 * stats.t.sf(abs(kp_z), df=n_s - 1))
+                r_kp = min(max(rbar, 0.0), 0.999)  # no KP deflation for non-positive dependence
+                kp_z = bmp_z * np.sqrt((1 - r_kp) / (1 + (n_s - 1) * r_kp))
+                result["kp_adjusted_p"] = float(2 * stats.t.sf(abs(kp_z), df=n_s - 1))
         n_signed = sum(value != 0 for value in values)
         if n_signed:
             result["reference_sign_p"] = float(stats.binomtest(result["wins"], n_signed).pvalue)

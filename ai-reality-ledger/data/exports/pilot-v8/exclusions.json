@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hcltech-hcltech-partners-neste-long-term-ai-led-efficien:hcltech-western-union-forms-strategic-partnership-hcltec",
+    "reason": "near_duplicate_detected",
+    "similarity": 0.868
+  },
+  {
+    "id": "persistent-sasva",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "drift",
+      "late_drift",
+      "path"
+    ]
+  },
+  {
+    "id": "hdfc-microsoft",
+    "reason": "insufficient_estimation_observations"
+  },
+  {
+    "id": "wipro-servicenow-2026",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "extended",
+      "drift",
+      "late_drift",
+      "path"
+    ]
+  },
+  {
+    "id": "techm-tech-mahindra-launches-techm-amplifai0-democrati",
+    "reason": "insufficient_estimation_observations"
+  },
+  {
+    "id": "techm-tech-mahindra-partners-mahindra-university-resea",
+    "reason": "insufficient_estimation_observations"
+  },
+  {
+    "id": "techm-tech-mahindra-partners-yellowai-transform-enterp",
+    "reason": "insufficient_estimation_observations"
+  },
+  {
+    "id": "wipro-eros-investments-partners-with-wipro-to-scale-ai",
+    "reason": "insufficient_estimation_observations"
+  },
+  {
+    "id": "wipro-wipro-and-pandorum-partner-to-accelerate-regener",
+    "reason": "insufficient_estimation_observations"
+  },
+  {
+    "id": "wipro-wipro-expands-google-cloud-partnership-to-advanc",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "drift",
+      "late_drift",
+      "path"
+    ]
+  },
+  {
+    "id": "wipro-wipro-and-siamai-build-ai-assistant-for-tourism-",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "week",
+      "extended",
+      "lead",
+      "path"
+    ]
+  },
+  {
+    "id": "wipro-wipro-empowers-enterprises-with-ai-solutions-pow",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "late_drift",
+      "path"
+    ]
+  },
+  {
+    "id": "wipro-metro-ag-achieves-major-milestone-in-partnership",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "lead",
+      "path"
+    ]
+  },
+  {
+    "id": "wipro-wipro-advances-enterprise-ai-leadership-with-an-",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "lead",
+      "path"
+    ]
+  },
+  {
+    "id": "wipro-wipro-partners-with-kongsberg-digital-to-transfo",
+    "reason": "incomplete_return_windows",
+    "windows": [
+      "late_drift",
+      "path"
+    ]
+  }
+]

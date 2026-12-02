@@ -1,0 +1,326 @@
+{
+  "cache": "data\\market\\private",
+  "benchmark": {
+    "first": "2022-10-03",
+    "last": "2026-12-01",
+    "sessions": 1032,
+    "duplicates": 0,
+    "missing_close": 0,
+    "missing_close_dates": [],
+    "non_positive": 0,
+    "largest_abs_return": 0.05929358362097503
+  },
+  "equities": {
+    "BHARTIARTL": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 19
+    },
+    "COFORGE": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2025-06-04"
+      ],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 0,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 35
+    },
+    "HCLTECH": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 74
+    },
+    "HDFCBANK": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2025-08-26"
+      ],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 21
+    },
+    "INFY": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 40
+    },
+    "LTIM+LTM": {
+      "first": "2022-12-05",
+      "last": "2026-11-30",
+      "rows": 989,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 22
+    },
+    "MPHASIS": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 20
+    },
+    "OFSS": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2024-01-18"
+      ],
+      "unexplained_discontinuities": [
+        "2024-01-18"
+      ],
+      "longest_unchanged_close_run": 0,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 25
+    },
+    "PERSISTENT": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2024-03-28"
+      ],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 38
+    },
+    "RELIANCE": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2024-10-28"
+      ],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 21
+    },
+    "TATACOMM": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 19
+    },
+    "TCS": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 0,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 75
+    },
+    "TECHM": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2026-11-30"
+      ],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 28
+    },
+    "WIPRO": {
+      "first": "2022-10-03",
+      "last": "2026-11-30",
+      "rows": 1031,
+      "sessions_behind_benchmark": 1,
+      "stale": false,
+      "duplicates": 0,
+      "non_positive_close": 0,
+      "missing_sessions": 1,
+      "missing_session_dates": [
+        "2026-12-01"
+      ],
+      "extra_sessions_not_in_benchmark": 0,
+      "prev_close_breaks": [],
+      "moves_over_threshold": [
+        "2024-12-03"
+      ],
+      "unexplained_discontinuities": [],
+      "longest_unchanged_close_run": 1,
+      "unchanged_run_flag": false,
+      "zero_volume_days": 0,
+      "corporate_actions_nse": 45
+    }
+  },
+  "blocking": []
+}

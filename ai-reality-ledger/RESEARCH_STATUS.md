@@ -1,57 +1,57 @@
 # AI Reality Ledger research status
 
-**2 December 2026 · Sealed `pilot-v6`**
+**2 December 2026 · Sealed `pilot-v8`** (previous: `pilot-v7`, 31 events; kept unchanged for the current manuscript)
 
-AI Reality Ledger is a complete, end-to-end local computational finance and temporal NLP research platform. Market data was refreshed live through **1 December 2026** (`2022-10-03` to `2026-12-01`) across NIFTY 50 and 13 NSE equities, and the curated official corporate corpus was expanded with 10 newly fetched and verified official press releases (`HDFCBANK`, `TECHM`, `WIPRO`, `COFORGE`), reaching **53 atomic claims** (within the 40–80 pilot target).
+## What changed in pilot-v8
 
-## Dataset and experiments (`pilot-v6`)
+- **Corpus built by rule, not by hand.** `scripts/discover_corporate_sources.py` listed 2,823 AI-keyword URLs in the issuers' official sitemaps; 219 are press releases. `scripts/screen_press_releases.py` fetched each one, read its publication date from page metadata (cross-checked against the printed dateline) and applied fixed inclusion rules. 150 releases passed and were added to the 34 curated records. Every decision and reason is in `data/corpus/screening/press_release_screen.csv`; counts are in `flow.json`. Added records carry `curation: rule_screened` (machine-screened, not human-reviewed).
+- **Market data refreshed** on 2 December 2026: NIFTY 50 through 1 December, all 15 equities through 30 November (the provider runs one session behind). `scripts/audit_market_data.py` reports no duplicates, gaps, stale series or broken price chains.
+- **LTIMindtree symbol change.** NSE renamed LTIM to LTM on 27 February 2026. The two series chain exactly (LTM's first prev_close equals LTIM's last close) and are joined through `symbol_successors` in `configs/research.yaml`; a join that does not chain is refused.
+- **Residual correlation fix.** The Kolari–Pynnönen r̄ now uses pairs of *different* firms only. Same-firm pairs share one stock's residuals and correlate almost perfectly by construction, which overstated dependence (0.54 → 0.38 on pilot-v8). r̄ ≤ 0 now leaves the BMP statistic unadjusted instead of producing an undefined value.
+- **API** gained the spec's remaining routes: `/api/retrieval/search`, `/api/verification/run`, `/api/verification/compare`, `/api/event-study/results[/{id}]`, `/api/event-study/run`, `/api/experiments/results`, `/api/annotations/review-queue`, `/api/documents/upload`, `/api/announcements/analyze`.
+
+## Dataset (`pilot-v8`)
 
 | Metric | Result |
 |---|---:|
-| Indian listed issuers | 13 |
-| Official disclosure records | 34 |
-| Announcements in study window | 32 |
-| Eligible primary-window market events | 31 |
-| Distinct primary-window trading dates | 29 |
-| Machine-extracted atomic claims | 53 |
-| Ranked evidence candidates | 79 |
-| Claims with source-reported follow-up progress | 10 |
-| Claims with insufficient follow-up evidence | 43 |
-| Synthetic challenge cases (isolated) | 8 (100% pass) |
-| Independently annotated human examples | 0 |
-| Synthetic records in empirical corpus | 0 |
+| Indian listed issuers in corpus | 13 |
+| Official disclosure records | 184 (34 curated + 150 rule-screened) |
+| Announcements | 182 |
+| Announcements by year | 2022: 5 · 2023: 19 · 2024: 54 · 2025: 52 · 2026: 52 |
+| Eligible primary-window events | 176 (12 issuers, 154 trading dates) |
+| Machine-extracted claims | 500 |
+| Claims with documented follow-up progress | 10 (follow-up links exist only for the curated records) |
+| Independent human annotations | 0 |
+| Strict clean events | 0 |
 
-- **Event Study (`N = 31`)**: Primary `[-1, +1]` mean CAR = **+0.026%**, median = **−0.220%**, 15/31 positive, 95% reference interval = `[-1.052%, +1.103%]`, bootstrap 95% CI = `[-0.959%, +1.078%]`, BMP $p = 0.994$, Kolari–Pynnönen $p = 0.996$, Corrado rank $p = 0.592$, Holm-adjusted $p = 1.000$. Next-session sensitivity mean = **−0.215%**. Post-announcement drift `[+2, +20]` (`N = 29`) = **−2.019%**.
-- **Econometrics**: Nested HC3 OLS Models 1–5 (`N = 31`) and Welch/Mann–Whitney subgroup comparisons ran and exported; all remain explicitly flagged `exploratory_underpowered` below the 50-event / 15-issuer protocol gate.
-- **Retrieval & Ablations (`10` curated probes)**: As-of RRF fusion achieved **1.000 MRR@8**, Temporal hybrid + rerank achieved **0.950 MRR@8**, As-of BM25 / Char TF–IDF / Dense LSA RAG achieved **0.900 MRR@8**, and Unfiltered BM25 achieved **0.717 MRR@8**. A 9-variant ablation suite and leakage-resistant `GroupKFold` / chronological TF–IDF+LogReg supervised baselines (`0.434` / `0.400` accuracy) are exported.
+## Event study (`pilot-v8`, N = 176)
 
-## Remaining external / non-automatable limitations
+- Primary [−1, +1] mean CAR **+0.165%**, median +0.191%, 95/176 positive; bootstrap 95% CI [−0.21%, +0.54%].
+- No window is significant under any test. Primary window: BMP p = 0.484, Kolari–Pynnönen p = 0.946 (r̄ = 0.38, 2,457 cross-firm pairs), Corrado p = 0.216, generalized sign p = 0.135, date-cluster randomization p = 0.440. Next-session mapping and the market + IT-peer model (r̄ = −0.05, so no KP deflation) agree.
+- With 154 mostly distinct event dates, the KP correction (designed for clustered event dates) is very conservative; the date-clustered randomization test is the most appropriate primary test here.
+- Power: SD 2.56%; minimum detectable mean CAR at N = 176 is **0.54%** (was 1.48% at N = 31). Required N: 0.25% → 822, 0.5% → 206, 1% → 52.
+- Regressions (Models 1–5, HC3) ran on N = 176 but remain flagged `exploratory_underpowered` because only 12 issuers have market events (protocol gate: 15). All F-test p > 0.89.
 
-- **Independent human annotation & adjudication**: Requires human domain reviewers (currently `0` independent labels).
-- **Intraday exchange receipt timestamps & comprehensive news-confound screening**: Public press releases provide dates without exchange receipt times, leaving `clean_events = 0` under strict criteria.
-- **Optional GPU/API model weights**: FinBERT/NLI checkpoints and paid LLM API keys are not bundled so the platform runs 100% offline on CPU; CPU-native TruncatedSVD LSA dense vectors and deterministic linguistic/numerical guards are active instead.
+## Remaining limitations
 
-## Verification
+- **No human annotation.** Extraction, scoring, verification and the screening rules themselves need a reviewed sample before accuracy can be claimed.
+- **Follow-up evidence** is curated only for the original 34 records, so documented-progress counts did not scale with the corpus.
+- **Issuer concentration.** 150 of the new records come from four IT/telecom issuers (HCLTech, Tech Mahindra, Wipro, Tata Communications); Infosys and TCS block sitemap access (HTTP 403) and Persistent has none (404).
+- **Timing.** Dates only; no exchange receipt times. Same-issuer events overlap in 44 cases.
+- **Optional model weights.** FinBERT/NLI and LLM baselines are not run (offline CPU mode).
 
-- `tests/test_research.py` and `tests/test_api.py` (covering arithmetic, schema, `pilot-v2`, `pilot-v5`, `pilot-v6` SQLite/JSON/Parquet outputs, API endpoints, and ablation toggles).
-- `npm --prefix frontend run check` (`tsc --noEmit`) and `npm --prefix frontend run build` (`next build`).
-- 11 publication figure sets generated in SVG, PNG, and PDF in `data/exports/pilot-v6/`.
-
-## Reproduction and startup
+## Reproduction
 
 ```powershell
-.\.venv\Scripts\python scripts/acquire_market.py --refresh
+.\.venv\Scripts\python scripts/acquire_market.py --refresh --from-corpus data/corpus/disclosures_screened.json
+.\.venv\Scripts\python scripts/audit_market_data.py
+.\.venv\Scripts\python scripts/discover_corporate_sources.py
+.\.venv\Scripts\python scripts/screen_press_releases.py
 .\.venv\Scripts\python scripts/run_research_pipeline.py
-.\.venv\Scripts\python -m pytest tests/test_research.py --basetemp=tmp/pytest -q
+.\.venv\Scripts\python -m pytest tests --basetemp=tmp/pytest -q
 .\.venv\Scripts\python -m uvicorn backend.api:app --host 127.0.0.1 --port 8000
 ```
 
-In a second terminal:
+Frontend: `npm --prefix frontend run build` then `npm --prefix frontend run start -- --hostname 127.0.0.1 --port 3000`.
 
-```powershell
-cd frontend
-npm run build
-npm run start -- --hostname 127.0.0.1 --port 3000
-```
-
-Frontend: [http://127.0.0.1:3000/](http://127.0.0.1:3000/) · API docs: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+Verified on 2 December 2026: 39 Python tests pass; frontend production build succeeds.

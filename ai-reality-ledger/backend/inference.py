@@ -47,10 +47,17 @@ def standardized_car(event, a, b):
 
 
 def average_residual_correlation(events, minimum_overlap=30):
-    """Mean pairwise correlation of estimation-period residuals on shared calendar dates."""
-    series = [dict(zip(e["estimation"]["dates"], e["estimation"]["residuals"])) for e in events]
+    """Mean pairwise correlation of estimation-period residuals on shared calendar dates.
+
+    Pairs of events from the same firm are skipped: their estimation windows hold the same stock's
+    residuals, so they correlate almost perfectly by construction even when the event windows fall on
+    different dates, which would overstate cross-sectional dependence.
+    """
+    series = [(e.get("firm"), dict(zip(e["estimation"]["dates"], e["estimation"]["residuals"]))) for e in events]
     values = []
-    for left, right in combinations(series, 2):
+    for (left_firm, left), (right_firm, right) in combinations(series, 2):
+        if left_firm is not None and left_firm == right_firm:
+            continue
         shared = sorted(set(left) & set(right))
         if len(shared) >= minimum_overlap:
             x = np.array([left[d] for d in shared])
@@ -67,7 +74,9 @@ def bmp(events, a, b):
         return {"n": n, "t": None, "p": None}
     t = float(scars.mean() / (scars.std(ddof=1) / np.sqrt(n)))
     rbar, pairs = average_residual_correlation(events)
-    adjusted = t * np.sqrt((1 - rbar) / (1 + (n - 1) * rbar)) if 1 + (n - 1) * rbar > 0 else None
+    # Kolari-Pynnonen deflates t only for positive dependence; r <= 0 leaves the BMP statistic unchanged.
+    r = min(max(rbar, 0.0), 0.999)
+    adjusted = t * np.sqrt((1 - r) / (1 + (n - 1) * r))
     return {"n": n, "mean_scar": float(scars.mean()), "t": t, "p": _p(t, n - 1),
             "mean_residual_correlation": rbar, "correlation_pairs": pairs,
             "adjusted_t": None if adjusted is None else float(adjusted),

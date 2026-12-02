@@ -1,0 +1,132 @@
+[
+  {
+    "ticker": "BHARTIARTL",
+    "as_of": "2026-12-01",
+    "assessable_claims": 3,
+    "progress_count": 2,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.5,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "COFORGE",
+    "as_of": "2026-12-01",
+    "assessable_claims": 4,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.1429,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "HCLTECH",
+    "as_of": "2026-12-01",
+    "assessable_claims": 199,
+    "progress_count": 4,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.0248,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "HDFCBANK",
+    "as_of": "2026-12-01",
+    "assessable_claims": 2,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.2,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "INFY",
+    "as_of": "2026-12-01",
+    "assessable_claims": 6,
+    "progress_count": 1,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.2222,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "LTIM",
+    "as_of": "2026-12-01",
+    "assessable_claims": 1,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": null,
+    "status": "insufficient_prior_history"
+  },
+  {
+    "ticker": "MPHASIS",
+    "as_of": "2026-12-01",
+    "assessable_claims": 1,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": null,
+    "status": "insufficient_prior_history"
+  },
+  {
+    "ticker": "PERSISTENT",
+    "as_of": "2026-12-01",
+    "assessable_claims": 2,
+    "progress_count": 1,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.4,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "RELIANCE",
+    "as_of": "2026-12-01",
+    "assessable_claims": 2,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.2,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "TATACOMM",
+    "as_of": "2026-12-01",
+    "assessable_claims": 35,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.0263,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "TCS",
+    "as_of": "2026-12-01",
+    "assessable_claims": 4,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.1429,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "TECHM",
+    "as_of": "2026-12-01",
+    "assessable_claims": 142,
+    "progress_count": 2,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.0207,
+    "status": "sufficient_history_exploratory"
+  },
+  {
+    "ticker": "WIPRO",
+    "as_of": "2026-12-01",
+    "assessable_claims": 99,
+    "progress_count": 0,
+    "contradiction_count": 0,
+    "revision_count": 0,
+    "shrunk_credibility_score": 0.0098,
+    "status": "sufficient_history_exploratory"
+  }
+]

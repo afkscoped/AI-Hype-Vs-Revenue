@@ -55,7 +55,7 @@ MAX_UPLOAD = 5 * 1024 * 1024
 
 
 def active_snapshot() -> str:
-    return os.environ.get("LEDGER_SNAPSHOT", "pilot-v7")
+    return os.environ.get("LEDGER_SNAPSHOT", "pilot-v8")
 
 
 @lru_cache
@@ -191,6 +191,50 @@ def claim_evidence(
             "evidence": rows, "lifecycle": lifecycle(claim, rows, selected) if mode == "ex_post" else None}
 
 
+TOGGLES = ("use_temporal_filter", "use_entity_match", "use_numerical_check", "use_metric_check",
+           "use_dense", "use_bm25", "use_reranker", "use_abstention")
+
+
+class VerificationRequest(BaseModel):
+    claim_id: str
+    as_of: date | None = None
+    mode: Literal["ex_ante", "ex_post"] = "ex_post"
+    ranker: Literal["hybrid", "bm25", "tfidf", "dense", "rrf"] = "hybrid"
+    toggles: dict[str, bool] = Field(default_factory=dict)
+
+
+def run_verification(request: VerificationRequest, **overrides):
+    unknown = set(request.toggles) - set(TOGGLES)
+    if unknown:
+        raise HTTPException(422, f"Unknown toggles: {sorted(unknown)}")
+    options = {name: request.toggles.get(name, True) for name in TOGGLES} | overrides
+    return claim_evidence(request.claim_id, as_of=request.as_of, mode=request.mode, ranker=request.ranker, **options)
+
+
+@app.post("/api/retrieval/search")
+@app.post("/api/verification/run")
+def verification_run(request: VerificationRequest):
+    return run_verification(request)
+
+
+@app.post("/api/verification/compare")
+def verification_compare(request: VerificationRequest):
+    """Run the full pipeline and each single-component ablation on one claim, and report what changes."""
+    def outcome(result):
+        rows = result["evidence"]
+        return {"documents": [row["document_id"] for row in rows],
+                "decisions": {row["document_id"]: row["checks"]["decision"] for row in rows},
+                "state": (result["lifecycle"] or {}).get("state")}
+    full = outcome(run_verification(request))
+    variants = []
+    for name in TOGGLES:
+        result = outcome(run_verification(request, **{name: False}))
+        variants.append({"disabled": name, **result,
+                         "added": sorted(set(result["documents"]) - set(full["documents"])),
+                         "removed": sorted(set(full["documents"]) - set(result["documents"])),
+                         "state_changed": result["state"] != full["state"]})
+    return {"claim_id": request.claim_id, "full": full, "ablations": variants}
+
 @app.get("/api/disclosure-scores")
 def disclosure_scores():
     return read("scores")
@@ -230,9 +274,36 @@ def graph_neighborhood(node_id: str, depth: int = Query(1, ge=1, le=3), as_of: d
 
 @app.get("/api/finance")
 @app.get("/api/statistics/descriptive")
+@app.get("/api/event-study/results")
 def finance():
     return {"summary": read("summary")["finance"], "events": read("financial_events")}
 
+
+@app.get("/api/event-study/results/{event_id}")
+def event_study_result(event_id: str):
+    return find(read("financial_events"), event_id)
+
+
+class EventStudyRequest(BaseModel):
+    event_id: str
+    start: int = Field(ge=-10, le=30)
+    end: int = Field(ge=-10, le=30)
+
+
+@app.post("/api/event-study/run")
+def event_study_run(request: EventStudyRequest):
+    """CAR over any window inside the sealed [-10, +30] path, from the stored daily abnormal returns."""
+    if request.start > request.end:
+        raise HTTPException(422, "start must not exceed end.")
+    event = find(read("financial_events"), request.event_id)
+    days = {row["day"]: row for row in event["path"]}
+    window = [days.get(day) for day in range(request.start, request.end + 1)]
+    if any(row is None or row["ar"] is None for row in window):
+        return {"event_id": event["id"], "window": [request.start, request.end], "car": None,
+                "reason": "incomplete_window"}
+    return {"event_id": event["id"], "window": [request.start, request.end],
+            "car": sum(row["ar"] for row in window), "daily": window,
+            "model": {"alpha": event["alpha"], "beta": event["beta"], "estimation_n": event["estimation_n"]}}
 
 @app.get("/api/statistics/regression")
 def regressions():
@@ -263,6 +334,7 @@ def observatory():
 
 
 @app.get("/api/benchmarks")
+@app.get("/api/experiments/results")
 def benchmarks():
     return read("summary")["benchmark"]
 
@@ -274,6 +346,8 @@ def data_quality():
 
 
 @app.post("/api/analyze")
+@app.post("/api/documents/upload")
+@app.post("/api/announcements/analyze")
 def analyze_upload(
     publication: date = Form(...), issuer: str = Form(...), initiative: str = Form("Imported disclosure"),
     ticker: str = Form("LOCAL"), excerpt: str = Form(""), file: UploadFile | None = File(None),
@@ -345,6 +419,15 @@ def annotations():
             "SELECT * FROM annotation WHERE snapshot = ? ORDER BY submitted_at DESC", (active_snapshot(),)
         )]
 
+
+@app.get("/api/annotations/review-queue")
+def review_queue(limit: int = Query(50, ge=1, le=500)):
+    """Claims without any reviewer label in the active snapshot, least confident extractions first."""
+    with closing(review_db()) as db:
+        done = {row[0] for row in db.execute("SELECT claim_id FROM annotation WHERE snapshot = ?", (active_snapshot(),))}
+    pending = [c for c in read("claims") if c["id"] not in done]
+    pending.sort(key=lambda c: (c.get("extraction_confidence") or c.get("confidence") or 0, c["id"]))
+    return {"pending": len(pending), "items": pending[:limit]}
 
 @app.post("/api/annotations", status_code=201)
 def add_annotation(item: Annotation):

@@ -161,6 +161,7 @@ def run(path=DEFAULT_CONFIG, market=DEFAULT_MARKET, snapshot=None):
     source_rows = json.loads(corpus_path.read_text(encoding="utf-8-sig"))
     tickers = {row["ticker"] for row in source_rows if row["role"] == "announcement"}
     tickers |= {t for group in config.get("sector_peers", {}).values() for t in group}
+    tickers |= {new for old, new in config.get("symbol_successors", {}).items() if old in tickers}
     market_manifest = market / "manifest.csv"
     raw_files = sorted(p for p in market.glob("*") if p.name == "nifty50.csv" or
                        (p.name.split(".")[0] in tickers and p.name.endswith((".ohlcv.json", ".actions.json"))))
