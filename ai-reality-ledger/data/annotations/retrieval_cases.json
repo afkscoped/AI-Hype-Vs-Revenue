@@ -40,5 +40,23 @@
     "positive": "airtel-report",
     "cutoff": "2025-08-01",
     "reason": "The annual report supplies an elapsed-period count for the named spam detection system."
+  },
+  {
+    "event": "techm-orion",
+    "positive": "techm-orion-marketplace",
+    "cutoff": "2025-12-31",
+    "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion."
+  },
+  {
+    "event": "coforge-quasar",
+    "positive": "coforge-quasar-2025",
+    "cutoff": "2025-12-31",
+    "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch."
+  },
+  {
+    "event": "wipro-gcloud-2025",
+    "positive": "wipro-gcloud-2026",
+    "cutoff": "2026-09-30",
+    "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling."
   }
 ]

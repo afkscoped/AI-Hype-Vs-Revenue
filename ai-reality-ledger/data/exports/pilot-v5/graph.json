@@ -1,0 +1,1405 @@
+{
+  "nodes": [
+    {
+      "id": "INFY",
+      "label": "Infosys",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "infy-topaz",
+      "label": "Infosys launches Topaz",
+      "kind": "document",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "initiative:INFY:Infosys Topaz",
+      "label": "Infosys Topaz",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "LTIM",
+      "label": "LTIMindtree",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "ltim-canvas",
+      "label": "LTIMindtree launches Canvas.ai",
+      "kind": "document",
+      "date": "2023-06-21"
+    },
+    {
+      "id": "initiative:LTIM:LTIMindtree Canvas.ai",
+      "label": "LTIMindtree Canvas.ai",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "WIPRO",
+      "label": "Wipro",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "wipro-ai360",
+      "label": "Wipro launches ai360 and commits $1 billion",
+      "kind": "document",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "initiative:WIPRO:Wipro ai360",
+      "label": "Wipro ai360",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "COFORGE",
+      "label": "Coforge",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "coforge-quasar",
+      "label": "Coforge launches Quasar",
+      "kind": "document",
+      "date": "2023-08-24"
+    },
+    {
+      "id": "initiative:COFORGE:Coforge Quasar",
+      "label": "Coforge Quasar",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "RELIANCE",
+      "label": "Reliance Industries",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "jio-nvidia",
+      "label": "Reliance and NVIDIA announce AI collaboration",
+      "kind": "document",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "initiative:RELIANCE:Reliance Jio and NVIDIA",
+      "label": "Reliance Jio and NVIDIA",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "partner:NVIDIA",
+      "label": "NVIDIA",
+      "kind": "partner",
+      "date": null
+    },
+    {
+      "id": "TATACOMM",
+      "label": "Tata Communications",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "tatacomm-nvidia",
+      "label": "Tata Communications plans an NVIDIA AI cloud",
+      "kind": "document",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "initiative:TATACOMM:Tata Communications and NVIDIA",
+      "label": "Tata Communications and NVIDIA",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "TCS",
+      "label": "Tata Consultancy Services",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "tcs-nvidia",
+      "label": "TCS plans workforce upskilling within Tata–NVIDIA collaboration",
+      "kind": "document",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "initiative:TCS:TCS and NVIDIA",
+      "label": "TCS and NVIDIA",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "infy-msft",
+      "label": "Infosys and Microsoft announce generative AI collaboration",
+      "kind": "document",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "initiative:INFY:Infosys and Microsoft",
+      "label": "Infosys and Microsoft",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "partner:Microsoft",
+      "label": "Microsoft",
+      "kind": "partner",
+      "date": null
+    },
+    {
+      "id": "wipro-ibm",
+      "label": "Wipro launches an IBM-powered enterprise AI platform",
+      "kind": "document",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "initiative:WIPRO:Wipro and IBM",
+      "label": "Wipro and IBM",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "partner:IBM",
+      "label": "IBM",
+      "kind": "partner",
+      "date": null
+    },
+    {
+      "id": "MPHASIS",
+      "label": "Mphasis",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "mphasis-doc",
+      "label": "Mphasis launches DeepInsights Doc AI",
+      "kind": "document",
+      "date": "2024-02-29"
+    },
+    {
+      "id": "initiative:MPHASIS:DeepInsights Doc AI",
+      "label": "DeepInsights Doc AI",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "HCLTECH",
+      "label": "HCLTech",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "hcl-force",
+      "label": "HCLTech launches AI Force",
+      "kind": "document",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "initiative:HCLTECH:HCLTech AI Force",
+      "label": "HCLTech AI Force",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "PERSISTENT",
+      "label": "Persistent Systems",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "persistent-sasva",
+      "label": "Persistent launches SASVA",
+      "kind": "document",
+      "date": "2024-03-07"
+    },
+    {
+      "id": "initiative:PERSISTENT:Persistent SASVA",
+      "label": "Persistent SASVA",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "TECHM",
+      "label": "Tech Mahindra",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "techm-ibm",
+      "label": "Tech Mahindra and IBM announce watsonx collaboration",
+      "kind": "document",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "initiative:TECHM:Tech Mahindra and IBM",
+      "label": "Tech Mahindra and IBM",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "hcl-gemini",
+      "label": "HCLTech integrates Gemini with AI Force",
+      "kind": "document",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "partner:Google",
+      "label": "Google",
+      "kind": "partner",
+      "date": null
+    },
+    {
+      "id": "tcs-wisdomnext",
+      "label": "TCS launches WisdomNext",
+      "kind": "document",
+      "date": "2024-06-07"
+    },
+    {
+      "id": "initiative:TCS:TCS AI WisdomNext",
+      "label": "TCS AI WisdomNext",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "hcl-foundry",
+      "label": "HCLTech launches Enterprise AI Foundry",
+      "kind": "document",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "initiative:HCLTECH:HCLTech Enterprise AI Foundry",
+      "label": "HCLTech Enterprise AI Foundry",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "wipro-lab45",
+      "label": "Wipro launches the Lab45 AI Platform",
+      "kind": "document",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "initiative:WIPRO:Wipro Lab45",
+      "label": "Wipro Lab45",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "BHARTIARTL",
+      "label": "Bharti Airtel",
+      "kind": "company",
+      "date": null
+    },
+    {
+      "id": "airtel-spam",
+      "label": "Bharti Airtel launches AI spam detection",
+      "kind": "document",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "initiative:BHARTIARTL:Airtel AI spam detection",
+      "label": "Airtel AI spam detection",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "infy-msft-expand",
+      "label": "Infosys expands Microsoft AI collaboration",
+      "kind": "document",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "persistent-sasva2",
+      "label": "Persistent announces SASVA 2.0",
+      "kind": "document",
+      "date": "2024-10-18"
+    },
+    {
+      "id": "tcs-nvidia-unit",
+      "label": "TCS announces a dedicated NVIDIA business unit",
+      "kind": "document",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "airtel-report",
+      "label": "Airtel FY25 annual report details spam detections",
+      "kind": "document",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "tcs-q3-fy26",
+      "label": "TCS reports annualized AI services revenue",
+      "kind": "document",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "initiative:TCS:TCS AI services revenue",
+      "label": "TCS AI services revenue",
+      "kind": "initiative",
+      "date": null
+    },
+    {
+      "id": "hcl-force2",
+      "label": "HCLTech launches AI Force 2.0",
+      "kind": "document",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "32f6ebac78129cc7",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "c589c85d76c4e972",
+      "label": "strategic intent",
+      "kind": "claim",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "b5ad9bdda47b63d8",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2023-06-21"
+    },
+    {
+      "id": "6b09b66d142ccc9b",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "fd3ff28a186474f2",
+      "label": "investment",
+      "kind": "claim",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "a782674a16932c3d",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2023-08-24"
+    },
+    {
+      "id": "7433595108e527e6",
+      "label": "partnership",
+      "kind": "claim",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "7bcc7f2a1c2839f1",
+      "label": "infrastructure",
+      "kind": "claim",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "9c2265c5f72f728a",
+      "label": "infrastructure",
+      "kind": "claim",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "d67052a606636111",
+      "label": "training",
+      "kind": "claim",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "1e72037db1154db3",
+      "label": "partnership",
+      "kind": "claim",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "b8c2fbfc128d59fe",
+      "label": "deployment",
+      "kind": "claim",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "a5992cacf8f8109c",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "c13d4d01e089d25a",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-02-29"
+    },
+    {
+      "id": "26fdde465989eb19",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "d08eb52502ffc9ad",
+      "label": "strategic intent",
+      "kind": "claim",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "f4d5cedcb17a7603",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-03-07"
+    },
+    {
+      "id": "b33ffec8548678c4",
+      "label": "partnership",
+      "kind": "claim",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "2108faab55f3013d",
+      "label": "strategic intent",
+      "kind": "claim",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "51bd901e53c3d9ea",
+      "label": "deployment",
+      "kind": "claim",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "b5287626e414a886",
+      "label": "deployment",
+      "kind": "claim",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "e59ae63164fa0067",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-06-07"
+    },
+    {
+      "id": "2e8449099b4559f3",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "092f166d0d68798d",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "2e4fcc0f11fe8523",
+      "label": "deployment",
+      "kind": "claim",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "700225dcaf6cad5d",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "260df5953454ea32",
+      "label": "commercial results",
+      "kind": "claim",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "bededfe7b2ffc9d8",
+      "label": "partnership",
+      "kind": "claim",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "0d7f80c443e835ad",
+      "label": "strategic intent",
+      "kind": "claim",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "5f728b96bc3c9de0",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-10-18"
+    },
+    {
+      "id": "3e4aa2dd578f2f66",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "8a52eaacaa695fe9",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "c225c19eb94ddb3f",
+      "label": "commercial results",
+      "kind": "claim",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "c14bc1c5e86ee7af",
+      "label": "product launch",
+      "kind": "claim",
+      "date": "2026-04-01"
+    }
+  ],
+  "edges": [
+    {
+      "id": "INFY|disclosed|infy-topaz",
+      "source": "INFY",
+      "target": "infy-topaz",
+      "relation": "disclosed",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "infy-topaz|describes|initiative:INFY:Infosys Topaz",
+      "source": "infy-topaz",
+      "target": "initiative:INFY:Infosys Topaz",
+      "relation": "describes",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "LTIM|disclosed|ltim-canvas",
+      "source": "LTIM",
+      "target": "ltim-canvas",
+      "relation": "disclosed",
+      "date": "2023-06-21"
+    },
+    {
+      "id": "ltim-canvas|describes|initiative:LTIM:LTIMindtree Canvas.ai",
+      "source": "ltim-canvas",
+      "target": "initiative:LTIM:LTIMindtree Canvas.ai",
+      "relation": "describes",
+      "date": "2023-06-21"
+    },
+    {
+      "id": "WIPRO|disclosed|wipro-ai360",
+      "source": "WIPRO",
+      "target": "wipro-ai360",
+      "relation": "disclosed",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "wipro-ai360|describes|initiative:WIPRO:Wipro ai360",
+      "source": "wipro-ai360",
+      "target": "initiative:WIPRO:Wipro ai360",
+      "relation": "describes",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "COFORGE|disclosed|coforge-quasar",
+      "source": "COFORGE",
+      "target": "coforge-quasar",
+      "relation": "disclosed",
+      "date": "2023-08-24"
+    },
+    {
+      "id": "coforge-quasar|describes|initiative:COFORGE:Coforge Quasar",
+      "source": "coforge-quasar",
+      "target": "initiative:COFORGE:Coforge Quasar",
+      "relation": "describes",
+      "date": "2023-08-24"
+    },
+    {
+      "id": "RELIANCE|disclosed|jio-nvidia",
+      "source": "RELIANCE",
+      "target": "jio-nvidia",
+      "relation": "disclosed",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "jio-nvidia|describes|initiative:RELIANCE:Reliance Jio and NVIDIA",
+      "source": "jio-nvidia",
+      "target": "initiative:RELIANCE:Reliance Jio and NVIDIA",
+      "relation": "describes",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "initiative:RELIANCE:Reliance Jio and NVIDIA|names_partner|partner:NVIDIA",
+      "source": "initiative:RELIANCE:Reliance Jio and NVIDIA",
+      "target": "partner:NVIDIA",
+      "relation": "names_partner",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "TATACOMM|disclosed|tatacomm-nvidia",
+      "source": "TATACOMM",
+      "target": "tatacomm-nvidia",
+      "relation": "disclosed",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "tatacomm-nvidia|describes|initiative:TATACOMM:Tata Communications and NVIDIA",
+      "source": "tatacomm-nvidia",
+      "target": "initiative:TATACOMM:Tata Communications and NVIDIA",
+      "relation": "describes",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "initiative:TATACOMM:Tata Communications and NVIDIA|names_partner|partner:NVIDIA",
+      "source": "initiative:TATACOMM:Tata Communications and NVIDIA",
+      "target": "partner:NVIDIA",
+      "relation": "names_partner",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "TCS|disclosed|tcs-nvidia",
+      "source": "TCS",
+      "target": "tcs-nvidia",
+      "relation": "disclosed",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "tcs-nvidia|describes|initiative:TCS:TCS and NVIDIA",
+      "source": "tcs-nvidia",
+      "target": "initiative:TCS:TCS and NVIDIA",
+      "relation": "describes",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "initiative:TCS:TCS and NVIDIA|names_partner|partner:NVIDIA",
+      "source": "initiative:TCS:TCS and NVIDIA",
+      "target": "partner:NVIDIA",
+      "relation": "names_partner",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "INFY|disclosed|infy-msft",
+      "source": "INFY",
+      "target": "infy-msft",
+      "relation": "disclosed",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "infy-msft|describes|initiative:INFY:Infosys and Microsoft",
+      "source": "infy-msft",
+      "target": "initiative:INFY:Infosys and Microsoft",
+      "relation": "describes",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "initiative:INFY:Infosys and Microsoft|names_partner|partner:Microsoft",
+      "source": "initiative:INFY:Infosys and Microsoft",
+      "target": "partner:Microsoft",
+      "relation": "names_partner",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "WIPRO|disclosed|wipro-ibm",
+      "source": "WIPRO",
+      "target": "wipro-ibm",
+      "relation": "disclosed",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "wipro-ibm|describes|initiative:WIPRO:Wipro and IBM",
+      "source": "wipro-ibm",
+      "target": "initiative:WIPRO:Wipro and IBM",
+      "relation": "describes",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "initiative:WIPRO:Wipro and IBM|names_partner|partner:IBM",
+      "source": "initiative:WIPRO:Wipro and IBM",
+      "target": "partner:IBM",
+      "relation": "names_partner",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "MPHASIS|disclosed|mphasis-doc",
+      "source": "MPHASIS",
+      "target": "mphasis-doc",
+      "relation": "disclosed",
+      "date": "2024-02-29"
+    },
+    {
+      "id": "mphasis-doc|describes|initiative:MPHASIS:DeepInsights Doc AI",
+      "source": "mphasis-doc",
+      "target": "initiative:MPHASIS:DeepInsights Doc AI",
+      "relation": "describes",
+      "date": "2024-02-29"
+    },
+    {
+      "id": "HCLTECH|disclosed|hcl-force",
+      "source": "HCLTECH",
+      "target": "hcl-force",
+      "relation": "disclosed",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "hcl-force|describes|initiative:HCLTECH:HCLTech AI Force",
+      "source": "hcl-force",
+      "target": "initiative:HCLTECH:HCLTech AI Force",
+      "relation": "describes",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "initiative:HCLTECH:HCLTech AI Force|names_partner|partner:Microsoft",
+      "source": "initiative:HCLTECH:HCLTech AI Force",
+      "target": "partner:Microsoft",
+      "relation": "names_partner",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "PERSISTENT|disclosed|persistent-sasva",
+      "source": "PERSISTENT",
+      "target": "persistent-sasva",
+      "relation": "disclosed",
+      "date": "2024-03-07"
+    },
+    {
+      "id": "persistent-sasva|describes|initiative:PERSISTENT:Persistent SASVA",
+      "source": "persistent-sasva",
+      "target": "initiative:PERSISTENT:Persistent SASVA",
+      "relation": "describes",
+      "date": "2024-03-07"
+    },
+    {
+      "id": "TECHM|disclosed|techm-ibm",
+      "source": "TECHM",
+      "target": "techm-ibm",
+      "relation": "disclosed",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "techm-ibm|describes|initiative:TECHM:Tech Mahindra and IBM",
+      "source": "techm-ibm",
+      "target": "initiative:TECHM:Tech Mahindra and IBM",
+      "relation": "describes",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "initiative:TECHM:Tech Mahindra and IBM|names_partner|partner:IBM",
+      "source": "initiative:TECHM:Tech Mahindra and IBM",
+      "target": "partner:IBM",
+      "relation": "names_partner",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "HCLTECH|disclosed|hcl-gemini",
+      "source": "HCLTECH",
+      "target": "hcl-gemini",
+      "relation": "disclosed",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "hcl-gemini|describes|initiative:HCLTECH:HCLTech AI Force",
+      "source": "hcl-gemini",
+      "target": "initiative:HCLTECH:HCLTech AI Force",
+      "relation": "describes",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "initiative:HCLTECH:HCLTech AI Force|names_partner|partner:Google",
+      "source": "initiative:HCLTECH:HCLTech AI Force",
+      "target": "partner:Google",
+      "relation": "names_partner",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "TCS|disclosed|tcs-wisdomnext",
+      "source": "TCS",
+      "target": "tcs-wisdomnext",
+      "relation": "disclosed",
+      "date": "2024-06-07"
+    },
+    {
+      "id": "tcs-wisdomnext|describes|initiative:TCS:TCS AI WisdomNext",
+      "source": "tcs-wisdomnext",
+      "target": "initiative:TCS:TCS AI WisdomNext",
+      "relation": "describes",
+      "date": "2024-06-07"
+    },
+    {
+      "id": "HCLTECH|disclosed|hcl-foundry",
+      "source": "HCLTECH",
+      "target": "hcl-foundry",
+      "relation": "disclosed",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "hcl-foundry|describes|initiative:HCLTECH:HCLTech Enterprise AI Foundry",
+      "source": "hcl-foundry",
+      "target": "initiative:HCLTECH:HCLTech Enterprise AI Foundry",
+      "relation": "describes",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "WIPRO|disclosed|wipro-lab45",
+      "source": "WIPRO",
+      "target": "wipro-lab45",
+      "relation": "disclosed",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "wipro-lab45|describes|initiative:WIPRO:Wipro Lab45",
+      "source": "wipro-lab45",
+      "target": "initiative:WIPRO:Wipro Lab45",
+      "relation": "describes",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "BHARTIARTL|disclosed|airtel-spam",
+      "source": "BHARTIARTL",
+      "target": "airtel-spam",
+      "relation": "disclosed",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "airtel-spam|describes|initiative:BHARTIARTL:Airtel AI spam detection",
+      "source": "airtel-spam",
+      "target": "initiative:BHARTIARTL:Airtel AI spam detection",
+      "relation": "describes",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "INFY|disclosed|infy-msft-expand",
+      "source": "INFY",
+      "target": "infy-msft-expand",
+      "relation": "disclosed",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "infy-msft-expand|describes|initiative:INFY:Infosys and Microsoft",
+      "source": "infy-msft-expand",
+      "target": "initiative:INFY:Infosys and Microsoft",
+      "relation": "describes",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "PERSISTENT|disclosed|persistent-sasva2",
+      "source": "PERSISTENT",
+      "target": "persistent-sasva2",
+      "relation": "disclosed",
+      "date": "2024-10-18"
+    },
+    {
+      "id": "persistent-sasva2|describes|initiative:PERSISTENT:Persistent SASVA",
+      "source": "persistent-sasva2",
+      "target": "initiative:PERSISTENT:Persistent SASVA",
+      "relation": "describes",
+      "date": "2024-10-18"
+    },
+    {
+      "id": "TCS|disclosed|tcs-nvidia-unit",
+      "source": "TCS",
+      "target": "tcs-nvidia-unit",
+      "relation": "disclosed",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "tcs-nvidia-unit|describes|initiative:TCS:TCS and NVIDIA",
+      "source": "tcs-nvidia-unit",
+      "target": "initiative:TCS:TCS and NVIDIA",
+      "relation": "describes",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "BHARTIARTL|disclosed|airtel-report",
+      "source": "BHARTIARTL",
+      "target": "airtel-report",
+      "relation": "disclosed",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "airtel-report|describes|initiative:BHARTIARTL:Airtel AI spam detection",
+      "source": "airtel-report",
+      "target": "initiative:BHARTIARTL:Airtel AI spam detection",
+      "relation": "describes",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "TCS|disclosed|tcs-q3-fy26",
+      "source": "TCS",
+      "target": "tcs-q3-fy26",
+      "relation": "disclosed",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "tcs-q3-fy26|describes|initiative:TCS:TCS AI services revenue",
+      "source": "tcs-q3-fy26",
+      "target": "initiative:TCS:TCS AI services revenue",
+      "relation": "describes",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "HCLTECH|disclosed|hcl-force2",
+      "source": "HCLTECH",
+      "target": "hcl-force2",
+      "relation": "disclosed",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "hcl-force2|describes|initiative:HCLTECH:HCLTech AI Force",
+      "source": "hcl-force2",
+      "target": "initiative:HCLTECH:HCLTech AI Force",
+      "relation": "describes",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "infy-topaz|states|32f6ebac78129cc7",
+      "source": "infy-topaz",
+      "target": "32f6ebac78129cc7",
+      "relation": "states",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "infy-topaz|states|c589c85d76c4e972",
+      "source": "infy-topaz",
+      "target": "c589c85d76c4e972",
+      "relation": "states",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "ltim-canvas|states|b5ad9bdda47b63d8",
+      "source": "ltim-canvas",
+      "target": "b5ad9bdda47b63d8",
+      "relation": "states",
+      "date": "2023-06-21"
+    },
+    {
+      "id": "wipro-ai360|states|6b09b66d142ccc9b",
+      "source": "wipro-ai360",
+      "target": "6b09b66d142ccc9b",
+      "relation": "states",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "wipro-ai360|states|fd3ff28a186474f2",
+      "source": "wipro-ai360",
+      "target": "fd3ff28a186474f2",
+      "relation": "states",
+      "date": "2023-07-12"
+    },
+    {
+      "id": "coforge-quasar|states|a782674a16932c3d",
+      "source": "coforge-quasar",
+      "target": "a782674a16932c3d",
+      "relation": "states",
+      "date": "2023-08-24"
+    },
+    {
+      "id": "jio-nvidia|states|7433595108e527e6",
+      "source": "jio-nvidia",
+      "target": "7433595108e527e6",
+      "relation": "states",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "jio-nvidia|states|7bcc7f2a1c2839f1",
+      "source": "jio-nvidia",
+      "target": "7bcc7f2a1c2839f1",
+      "relation": "states",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "tatacomm-nvidia|states|9c2265c5f72f728a",
+      "source": "tatacomm-nvidia",
+      "target": "9c2265c5f72f728a",
+      "relation": "states",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "tcs-nvidia|states|d67052a606636111",
+      "source": "tcs-nvidia",
+      "target": "d67052a606636111",
+      "relation": "states",
+      "date": "2023-09-08"
+    },
+    {
+      "id": "infy-msft|states|1e72037db1154db3",
+      "source": "infy-msft",
+      "target": "1e72037db1154db3",
+      "relation": "states",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "infy-msft|states|b8c2fbfc128d59fe",
+      "source": "infy-msft",
+      "target": "b8c2fbfc128d59fe",
+      "relation": "states",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "wipro-ibm|states|a5992cacf8f8109c",
+      "source": "wipro-ibm",
+      "target": "a5992cacf8f8109c",
+      "relation": "states",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "mphasis-doc|states|c13d4d01e089d25a",
+      "source": "mphasis-doc",
+      "target": "c13d4d01e089d25a",
+      "relation": "states",
+      "date": "2024-02-29"
+    },
+    {
+      "id": "hcl-force|states|26fdde465989eb19",
+      "source": "hcl-force",
+      "target": "26fdde465989eb19",
+      "relation": "states",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "hcl-force|states|d08eb52502ffc9ad",
+      "source": "hcl-force",
+      "target": "d08eb52502ffc9ad",
+      "relation": "states",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "persistent-sasva|states|f4d5cedcb17a7603",
+      "source": "persistent-sasva",
+      "target": "f4d5cedcb17a7603",
+      "relation": "states",
+      "date": "2024-03-07"
+    },
+    {
+      "id": "techm-ibm|states|b33ffec8548678c4",
+      "source": "techm-ibm",
+      "target": "b33ffec8548678c4",
+      "relation": "states",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "techm-ibm|states|2108faab55f3013d",
+      "source": "techm-ibm",
+      "target": "2108faab55f3013d",
+      "relation": "states",
+      "date": "2024-05-16"
+    },
+    {
+      "id": "hcl-gemini|states|51bd901e53c3d9ea",
+      "source": "hcl-gemini",
+      "target": "51bd901e53c3d9ea",
+      "relation": "states",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "hcl-gemini|states|b5287626e414a886",
+      "source": "hcl-gemini",
+      "target": "b5287626e414a886",
+      "relation": "states",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "tcs-wisdomnext|states|e59ae63164fa0067",
+      "source": "tcs-wisdomnext",
+      "target": "e59ae63164fa0067",
+      "relation": "states",
+      "date": "2024-06-07"
+    },
+    {
+      "id": "hcl-foundry|states|2e8449099b4559f3",
+      "source": "hcl-foundry",
+      "target": "2e8449099b4559f3",
+      "relation": "states",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "wipro-lab45|states|092f166d0d68798d",
+      "source": "wipro-lab45",
+      "target": "092f166d0d68798d",
+      "relation": "states",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "wipro-lab45|states|2e4fcc0f11fe8523",
+      "source": "wipro-lab45",
+      "target": "2e4fcc0f11fe8523",
+      "relation": "states",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "airtel-spam|states|700225dcaf6cad5d",
+      "source": "airtel-spam",
+      "target": "700225dcaf6cad5d",
+      "relation": "states",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "airtel-spam|states|260df5953454ea32",
+      "source": "airtel-spam",
+      "target": "260df5953454ea32",
+      "relation": "states",
+      "date": "2024-09-25"
+    },
+    {
+      "id": "infy-msft-expand|states|bededfe7b2ffc9d8",
+      "source": "infy-msft-expand",
+      "target": "bededfe7b2ffc9d8",
+      "relation": "states",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "infy-msft-expand|states|0d7f80c443e835ad",
+      "source": "infy-msft-expand",
+      "target": "0d7f80c443e835ad",
+      "relation": "states",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "persistent-sasva2|states|5f728b96bc3c9de0",
+      "source": "persistent-sasva2",
+      "target": "5f728b96bc3c9de0",
+      "relation": "states",
+      "date": "2024-10-18"
+    },
+    {
+      "id": "tcs-nvidia-unit|states|3e4aa2dd578f2f66",
+      "source": "tcs-nvidia-unit",
+      "target": "3e4aa2dd578f2f66",
+      "relation": "states",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "airtel-report|states|8a52eaacaa695fe9",
+      "source": "airtel-report",
+      "target": "8a52eaacaa695fe9",
+      "relation": "states",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "tcs-q3-fy26|states|c225c19eb94ddb3f",
+      "source": "tcs-q3-fy26",
+      "target": "c225c19eb94ddb3f",
+      "relation": "states",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "hcl-force2|states|c14bc1c5e86ee7af",
+      "source": "hcl-force2",
+      "target": "c14bc1c5e86ee7af",
+      "relation": "states",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "infy-msft|related_activity|32f6ebac78129cc7",
+      "source": "infy-msft",
+      "target": "32f6ebac78129cc7",
+      "relation": "related_activity",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "infy-msft-expand|insufficient_evidence|32f6ebac78129cc7",
+      "source": "infy-msft-expand",
+      "target": "32f6ebac78129cc7",
+      "relation": "insufficient_evidence",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "infy-msft|insufficient_evidence|c589c85d76c4e972",
+      "source": "infy-msft",
+      "target": "c589c85d76c4e972",
+      "relation": "insufficient_evidence",
+      "date": "2023-09-26"
+    },
+    {
+      "id": "infy-msft-expand|insufficient_evidence|c589c85d76c4e972",
+      "source": "infy-msft-expand",
+      "target": "c589c85d76c4e972",
+      "relation": "insufficient_evidence",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "wipro-lab45|related_activity|6b09b66d142ccc9b",
+      "source": "wipro-lab45",
+      "target": "6b09b66d142ccc9b",
+      "relation": "related_activity",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "wipro-ibm|insufficient_evidence|6b09b66d142ccc9b",
+      "source": "wipro-ibm",
+      "target": "6b09b66d142ccc9b",
+      "relation": "insufficient_evidence",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "wipro-lab45|related_activity|fd3ff28a186474f2",
+      "source": "wipro-lab45",
+      "target": "fd3ff28a186474f2",
+      "relation": "related_activity",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "wipro-ibm|insufficient_evidence|fd3ff28a186474f2",
+      "source": "wipro-ibm",
+      "target": "fd3ff28a186474f2",
+      "relation": "insufficient_evidence",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "tcs-nvidia-unit|insufficient_evidence|d67052a606636111",
+      "source": "tcs-nvidia-unit",
+      "target": "d67052a606636111",
+      "relation": "insufficient_evidence",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "tcs-wisdomnext|insufficient_evidence|d67052a606636111",
+      "source": "tcs-wisdomnext",
+      "target": "d67052a606636111",
+      "relation": "insufficient_evidence",
+      "date": "2024-06-07"
+    },
+    {
+      "id": "tcs-q3-fy26|insufficient_evidence|d67052a606636111",
+      "source": "tcs-q3-fy26",
+      "target": "d67052a606636111",
+      "relation": "insufficient_evidence",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "infy-msft-expand|insufficient_evidence|1e72037db1154db3",
+      "source": "infy-msft-expand",
+      "target": "1e72037db1154db3",
+      "relation": "insufficient_evidence",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "infy-msft-expand|insufficient_evidence|b8c2fbfc128d59fe",
+      "source": "infy-msft-expand",
+      "target": "b8c2fbfc128d59fe",
+      "relation": "insufficient_evidence",
+      "date": "2024-10-09"
+    },
+    {
+      "id": "wipro-lab45|insufficient_evidence|a5992cacf8f8109c",
+      "source": "wipro-lab45",
+      "target": "a5992cacf8f8109c",
+      "relation": "insufficient_evidence",
+      "date": "2024-06-11"
+    },
+    {
+      "id": "hcl-force2|documented_progress|26fdde465989eb19",
+      "source": "hcl-force2",
+      "target": "26fdde465989eb19",
+      "relation": "documented_progress",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "hcl-gemini|documented_progress|26fdde465989eb19",
+      "source": "hcl-gemini",
+      "target": "26fdde465989eb19",
+      "relation": "documented_progress",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "hcl-foundry|insufficient_evidence|26fdde465989eb19",
+      "source": "hcl-foundry",
+      "target": "26fdde465989eb19",
+      "relation": "insufficient_evidence",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "hcl-gemini|documented_progress|d08eb52502ffc9ad",
+      "source": "hcl-gemini",
+      "target": "d08eb52502ffc9ad",
+      "relation": "documented_progress",
+      "date": "2024-05-30"
+    },
+    {
+      "id": "hcl-force2|documented_progress|d08eb52502ffc9ad",
+      "source": "hcl-force2",
+      "target": "d08eb52502ffc9ad",
+      "relation": "documented_progress",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "hcl-foundry|insufficient_evidence|d08eb52502ffc9ad",
+      "source": "hcl-foundry",
+      "target": "d08eb52502ffc9ad",
+      "relation": "insufficient_evidence",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "persistent-sasva2|documented_progress|f4d5cedcb17a7603",
+      "source": "persistent-sasva2",
+      "target": "f4d5cedcb17a7603",
+      "relation": "documented_progress",
+      "date": "2024-10-18"
+    },
+    {
+      "id": "hcl-force2|documented_progress|51bd901e53c3d9ea",
+      "source": "hcl-force2",
+      "target": "51bd901e53c3d9ea",
+      "relation": "documented_progress",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "hcl-foundry|insufficient_evidence|51bd901e53c3d9ea",
+      "source": "hcl-foundry",
+      "target": "51bd901e53c3d9ea",
+      "relation": "insufficient_evidence",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "hcl-force2|documented_progress|b5287626e414a886",
+      "source": "hcl-force2",
+      "target": "b5287626e414a886",
+      "relation": "documented_progress",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "hcl-foundry|insufficient_evidence|b5287626e414a886",
+      "source": "hcl-foundry",
+      "target": "b5287626e414a886",
+      "relation": "insufficient_evidence",
+      "date": "2024-06-10"
+    },
+    {
+      "id": "tcs-q3-fy26|insufficient_evidence|e59ae63164fa0067",
+      "source": "tcs-q3-fy26",
+      "target": "e59ae63164fa0067",
+      "relation": "insufficient_evidence",
+      "date": "2026-01-12"
+    },
+    {
+      "id": "tcs-nvidia-unit|insufficient_evidence|e59ae63164fa0067",
+      "source": "tcs-nvidia-unit",
+      "target": "e59ae63164fa0067",
+      "relation": "insufficient_evidence",
+      "date": "2024-10-24"
+    },
+    {
+      "id": "hcl-force2|insufficient_evidence|2e8449099b4559f3",
+      "source": "hcl-force2",
+      "target": "2e8449099b4559f3",
+      "relation": "insufficient_evidence",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "airtel-report|documented_progress|700225dcaf6cad5d",
+      "source": "airtel-report",
+      "target": "700225dcaf6cad5d",
+      "relation": "documented_progress",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "airtel-report|documented_progress|260df5953454ea32",
+      "source": "airtel-report",
+      "target": "260df5953454ea32",
+      "relation": "documented_progress",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "tcs-q3-fy26|insufficient_evidence|3e4aa2dd578f2f66",
+      "source": "tcs-q3-fy26",
+      "target": "3e4aa2dd578f2f66",
+      "relation": "insufficient_evidence",
+      "date": "2026-01-12"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "snapshot": "pilot-v5",
+  "as_of": "2026-11-29",
+  "model": "rules-1.1",
+  "study_settings": {
+    "study_start": "2022-01-01",
+    "study_end": "2026-09-30",
+    "as_of": "2026-11-29",
+    "snapshot": "pilot-v5",
+    "timezone": "Asia/Kolkata",
+    "regular_close": "15:30:00",
+    "benchmark": "NIFTY 50",
+    "estimation": [
+      -130,
+      -11
+    ],
+    "min_estimation": 100,
+    "windows": {
+      "primary": [
+        -1,
+        1
+      ],
+      "day_zero": [
+        0,
+        0
+      ],
+      "immediate": [
+        0,
+        1
+      ],
+      "week": [
+        -3,
+        3
+      ],
+      "extended": [
+        -5,
+        5
+      ],
+      "lead": [
+        -10,
+        -2
+      ],
+      "drift": [
+        2,
+        20
+      ],
+      "late_drift": [
+        2,
+        30
+      ],
+      "path": [
+        -10,
+        30
+      ]
+    },
+    "regression_min_events": 50,
+    "regression_min_firms": 15,
+    "seed": 271828
+  },
+  "input_sha256": {
+    "research.yaml": "1982a0f1b50c17685698d66c97e917d39c15a53168c3ef47ff4d9968006df145",
+    "disclosures.json": "79744064d6b0939a6576bf6991998738f04cf3b66a58e340a4e24f113f77a95b",
+    "retrieval_cases.json": "87411c42c2d4c2881bdb203b3a4e6b92290202d45e50424ae2c8f4fb0f6ae5d1",
+    "BHARTIARTL.actions.json": "2cee85ced2d4a6a9bd82e962ef9489ab9501cceb55aa3a50bfd8cb6d0f9893e2",
+    "BHARTIARTL.ohlcv.json": "39a30a247b8f1c0da37649d527cfa894a3aa097f2f40d88158e67ab6aebca1ac",
+    "COFORGE.actions.json": "f5de0b5bd32c1448a187c3ad7e11a48bde0cf03b7df4fcace9c5a12d6eaa2dcb",
+    "COFORGE.ohlcv.json": "337923896a90419a2fa17556e3415658aba1510f4425a59a91db69e03f8223bc",
+    "HCLTECH.actions.json": "cfc0773fc1319428ac54f7c36cbc68d577be6ba6bf23ef8301e5645d4533284d",
+    "HCLTECH.ohlcv.json": "b4b4b2c75b3a9f8054fc504c5df66bc89c9b1069cd6e5ffd8a9cedaee1dd70fc",
+    "INFY.actions.json": "543d4c771a553c879a48250b75c4894b28331b358269c41f6747328f95580b3f",
+    "INFY.ohlcv.json": "93ac5fc3adcfaa03d243c28ceac30e9975c8002124bad098d4294d5348298f51",
+    "LTIM.actions.json": "9da1b7487377cb54803a773b116c5fc3698ad1fcf3c3db94d6117fd103afb758",
+    "LTIM.ohlcv.json": "982c80b7f486abd3e0bd4934b218a14de5dfc32c5556161d04e20766cb5c3179",
+    "manifest.csv": "27626dba9b4d7bc268f496329fc296c7f61ac4cb84f42e5c2cb708c9e16ce519",
+    "MPHASIS.actions.json": "8953af387689cb13d7baa6a13a11485ccae435a517f63b4398e5be57a7fc6704",
+    "MPHASIS.ohlcv.json": "e8599c3bf9b2c2c08cfb3d1b559f1060cdf78e255f5eb4eb7b7860e7f68fa00d",
+    "nifty50.csv": "5d9b4021beaecbf8193735e9cbc3276f14f4ba35539d3fd80f36712c0c2f785e",
+    "PERSISTENT.actions.json": "73a36278f4de63a78521dfa7c80c90d079e72cf0f5379d7dae55f38fdc9da101",
+    "PERSISTENT.ohlcv.json": "42e09f3a808c8673304f7c95396eece5a1ab9bf8b2beb50f4901d377c8598ec7",
+    "RELIANCE.actions.json": "de4999e0ace6c8b71e8aa86cf135d6288bc231daa6b85582924d092a10574e1c",
+    "RELIANCE.ohlcv.json": "e34473e1b5bd6d7b85e9fef3f304a98b4643237501e2cbed58de2da578ccb088",
+    "TATACOMM.actions.json": "0f641d05e4a6502ff97769ccd031351f679b93c12fb2df68786de1dc4fa2fbe5",
+    "TATACOMM.ohlcv.json": "c2f5ed28ed78b233bb8cb2fae4a20a029273b0ff1dfd831f0aa375a955cfe828",
+    "TCS.actions.json": "6ad3ec23f00004eff07b489c083d1113e9005ed255fcadc79da8fbd362e101ca",
+    "TCS.ohlcv.json": "412874f9860f0f655e655eb986f6206212f6425010f95c2b51c806dcaadda36e",
+    "TECHM.actions.json": "ad809b4e033f4cf85e1b46b5aa9c210e4a8fa634832d61fc6d5baa23ba132256",
+    "TECHM.ohlcv.json": "caa5d52486cde8019d40a9ef0856af470cf656277f670e95a96f90055e566799",
+    "WIPRO.actions.json": "1b64238903536e2ecfd884b96552c02f8e6b2a2e45d5841a5618a773ee7bc2c6",
+    "WIPRO.ohlcv.json": "5ebaa49499c613a27ddabd6e578d0e8115eb3f917a630927081efc35001714f0",
+    "corpus.py": "e2f8ddadf9189d7a39c3f7596a5169ad3fce96f35443dae6056f2e6e8291033c",
+    "nlp.py": "97fd21c55dfd7363c077fcade0931b02967574f9de6c7055de90fd92feee87c2",
+    "verification.py": "83751c43a27ced43a9b3e2af4237f98671de7c3fbe73d88099a26d81b11fccab",
+    "finance.py": "37b79c0937ff736ac310051edc3d58b89a76964cf43a97b16987eb7ce42c7a93",
+    "evaluation.py": "a472dfc3b4d30d14521b94a2faecbc062a00a9f77f3a4c11dd56b13162746736",
+    "reporting.py": "e2425a8b59f778f0c38bf0c7a8865c23820d9db63baae2ca41f4ee306cc50a34",
+    "pipeline.py": "aa3f48090128b53e2c5551ca093a4d6e99a4f651d24e7f9998288ec2ddb4bb7d"
+  },
+  "output_sha256": {
+    "announcements.csv": "c5800d7811c77313301f626c7e5e4a61670f79f00677bdfabef9c6de38f6f19b",
+    "announcements.json": "ec1629073531c20b34494db5da06e153ef92b79760ded6dfa71167385044d26e",
+    "announcements.parquet": "552f52478b26fd9cebaf7f059bf384c44ee25634afd91654c553147f8577d287",
+    "benchmark_cases.csv": "463b558259926f9ebdd28959d9620f9f4feef32820275df27935bc4f3e197273",
+    "benchmark_cases.parquet": "dd0734fbc9c456166e0f66446357b64dee4d6ba4a1ca5a6ca2fbcf4a2df062b2",
+    "benchmark_results.csv": "a5d634b3d6edbe0ca0034a5b54b2187f69abd252d1b2111a9f6a556154318648",
+    "benchmark_results.parquet": "5af60ccbe14e8dc11afaafee31f15381564f135e17d933e3ee5334c1768d416a",
+    "claims.csv": "059159391ee13fafdacee2a55214e61f0ad4d45bc5c02db8db5acd0907641243",
+    "claims.json": "c5a529fcff1e33f64848ebaa95762e8358f3128995542ebad48bfcb399bb0082",
+    "claims.parquet": "be15137c6b60877dc3505a85dcfa2040b1c074e2af656eef6d33e198ae315bf3",
+    "disclosure_scores.png": "fba73def6d5a69bf3af51bdb06705baed59eb37ab0de137e53ad8308d6129263",
+    "disclosure_scores.svg": "f86b90f2259029279baab5e4ccbc9494c6baf8fb6e59d69929ad6f0a5eab5389",
+    "document_provenance.csv": "57c05e616652a5a1c7a235d34dc645ca05bac64db53f4bd35f540595179a0dc4",
+    "document_provenance.json": "a27d816ef6b2ef90d914fdfbfa57643f03ecf3a8eb0d769e6f967266a9cc8cf1",
+    "document_provenance.parquet": "064ac48ef4f86cb7358e54dccf163b9e1e5c6068c0c02f4a5cfb6eecdae44088",
+    "documents.json": "c55d95f5caa77588c583136282a2859dc7ff7098ca7085b785530fa34789e389",
+    "event_aar.csv": "058eff852c32c71f57ffc80c0449380e911e190eb50a188eeeafef14c74f0d86",
+    "event_aar.parquet": "023a7b39b97d6b8fc09eb99a1e0164ccb0dea36de6368bf7a7d5b18f1b187e7a",
+    "event_cars.csv": "9f2d020d361c1b6fbdb7c6209bfc9b3005915ad63a1ca9f2a9c292657d3fe0db",
+    "event_cars.parquet": "105e04e1bab08f5bd340208c8a7cd85c8f00eca357ce485f7c8d66bfc14928fa",
+    "event_returns.csv": "61079dae6b1d88a9d488eb814b5bc56f2c03237949107b251fc9f8f00c96e469",
+    "event_returns.parquet": "108de8acf78178ab62bff5fab0b421df6be049d562ac01463cc1c988ec6e34af",
+    "evidence.csv": "f4a38becb23d3b9c45bd898b24528d33251a4bb88ed8face184a51797318f4e6",
+    "evidence.json": "4e430a70de592de9eada6cb43c7c8b10cd1bcb410d66316e0bcb800341b7d478",
+    "evidence.parquet": "a9e0a7221d62c0acebd7bbd689eec6aa4c6340885d97564f25b0dd82bedb1366",
+    "exclusions.csv": "741cbce02effcceb4729fa229fd7e075ec65a9d536179b62d75c59c0e351ca4f",
+    "exclusions.json": "ba74fee3d6cae57b78762f1f17bfba5d637e90cb242e12dd264ab63fe9995ffa",
+    "exclusions.parquet": "5bf5273f007f42eba02b1f792cfaad017670fd16801c70bfcd55f18d382c2abb",
+    "financial_events.json": "d92efbf6cc261e3728555d1e148a658c0f79fd4e10bcf65f2dcd317d20e9e5bd",
+    "graph.json": "0c72d9fada18a1bab1ed4bf92168d0b582ed0fd1a404f09fadb85f2ff4402153",
+    "lifecycles.csv": "cad3522d46d25a4251f2b28de2258a81126d0502ab49feac625674c5cca88968",
+    "lifecycles.json": "3ea3b39809817b2ff563ec9a061e885c7a828777d7e78b2d89cc15b00b98cfe0",
+    "lifecycles.parquet": "280b854150706c8b312e4b0897b751e921c5bbfebd5beae5d96e2baa3a2508f7",
+    "market_path.png": "56bd61cdb059339326779542eaab27c4c0c79ae08fa63c0e5dadbbf4d3e9e1f2",
+    "market_path.svg": "b114572017722bff439cf057f59716c42dccfb613d45d0cf49b6471e92cd2fa5",
+    "market_provenance.csv": "e6645f56de03c10f381a47bb07d88f92bb749b2a46821ab8592857ad3bc96159",
+    "market_provenance.json": "258b40eef72bb0523263fc3042d90f7cd5f022ef377879e8592c4c487576f4f7",
+    "market_provenance.parquet": "59de2847d7e87e963de7e84868caa24b831f4f55b59e53f05d17f768aec3d12f",
+    "primary_event_cars.png": "d9bb1336f2e790f8ec6b19c0e132fadaaa46b08e9090550d23ae2771c376be91",
+    "primary_event_cars.svg": "ef271d752cabbebf969961ca84459a2880aac11c95096e96b43377271f4a3cbf",
+    "RESULTS.md": "44d1ce35dd9549628f16058fe370643b9d7606abf48fce144d2f6b256a79f443",
+    "retrieval_probe.png": "0eb8be96f9d84dafbe8411ab7dab6a90034fafd0cde0a673068b34571bb2150f",
+    "retrieval_probe.svg": "d1bcc9223eaa3ec46a808b1218db3995505ec602fe1560ff5224d80fb96f2083",
+    "scores.csv": "6c4f6d9029563f08df0b6cb8ed3723c53d3424db4ea1d8bec34ef98339e4acdf",
+    "scores.json": "d8b58d8c59254434dad3a63abec403efa1cd8da7a64abac116d998829c5477c3",
+    "scores.parquet": "9b4093d320b22d6a6df55b9789561677d9cc371960cccf7c06a46bab351fc56d",
+    "summary.json": "15c606ba226dd19dc767a741850cf6a4f3434e1ac58f6562ae854a4d1d117434"
+  },
+  "raw_prices": "External local-use data. Reproduction links in market_provenance.csv."
+}

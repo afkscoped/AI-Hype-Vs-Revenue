@@ -1,0 +1,283 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+\title{AI Hype Versus Business Reality: A Computational Framework and Exploratory Event Study of Corporate AI Announcements in Indian Equity Markets}
+
+\author{\IEEEauthorblockN{Sohan Sridhar, Sourav K S, Smaran Nadig, Srujan Nadig}
+\IEEEauthorblockA{\textit{Department of Computer Science Engineering}\\
+\textit{R.V. College of Engineering}\\
+Bengaluru, India}}
+
+\maketitle
+
+\begin{abstract}
+Corporate announcements involving the mention of artificial intelligence (AI) span a broad spectrum, ranging from preliminary strategic intentions and capital commitments to concrete deployments and verified commercial outcomes. This paper introduces AI Reality Ledger, a fully reproducible computational framework designed to extract claims from corporate disclosures, evaluate their core characteristics, retrieve time-bounded context, and model market reactions. Applying this methodology to an exploratory corpus of 22 announcements and two contextual disclosures from 12 Indian listed issuers, rule-based extraction identified 34 distinct candidate claims, seven of which were subsequently corroborated by source-reported progress. Financial event analysis revealed a mean cumulative abnormal return of $-0.212\%$ across trading days $[-1, +1]$, with a 95\% independence-reference interval of $[-1.356\%, 0.933\%]$; remapping events to the next trading session yielded a mean of $-0.476\%$. Across seven curated retrieval probes, temporally filtered BM25 and hybrid retrieval methods achieved an identical mean reciprocal rank of 0.929. However, all promotional-intensity scores evaluated to zero, and no events satisfied the strict criteria for timing and confounding events. While these results demonstrate the operational feasibility of the framework, they do not establish a definitive causal announcement effect, confirmed AI revenue realization, or a clear advantage for hybrid retrieval. Consequently, the framework serves as a foundational baseline for larger-scale investigations using independently annotated disclosures and rigorous event filtering.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Artificial intelligence, Corporate disclosure, Event study, Abnormal returns, Temporal retrieval, Indian equity markets, Natural language processing.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Corporate disclosures regarding artificial intelligence often encompass activities with vastly different economic realities. For example, a workforce training initiative, a capital expenditure commitment, a product release, and recognized revenue carry distinct implications for expected cash flows and present varying levels of verifiable evidence. Aggregating these diverse disclosures under a single binary indicator risks obscuring important signals. While rational investors adjust valuations based on expected cash flow changes, market movements can also be driven by shifts in investor attention and rhetorical framing. This study explores how these essential distinctions can be preserved within a structured, computational representation of corporate disclosures to enable more nuanced evaluations of market behavior.
+
+To achieve this, the proposed framework systematically connects each corporate announcement to extracted claim attributes, dated corroborating evidence, and market-model abnormal returns. The financial evaluation operates at the issuer announcement level, whereas the evidence retrieval and analysis function at the granular level of individual candidate claims. The implementation presented here serves as a pilot feasibility study to evaluate the core architecture.
+
+\section{Literature Review and Theoretical Framework}
+
+\subsection{Market reactions and disclosure signals}
+The foundational framework of efficient-market theory offers a natural starting point for testing whether public disclosures convey novel, value-relevant information to market participants~\cite{fama1970}. Complementing this, signalling theory~\cite{spence1973} emphasizes the distinction between specific, costly commitments and open-ended disclosures, though quantification alone does not guarantee message credibility. Furthermore, behavioral literature on investor attention~\cite{barber2008}, dot-com domain rebrandings~\cite{cooper2001}, and speculative blockchain announcements~\cite{cheng2019} underscores the potential for transient market reactions. These theoretical perspectives highlight alternative drivers of abnormal returns, demonstrating that a short-term price gain cannot be automatically interpreted as market hype.
+
+Empirical studies offer additional context on how market reactions vary by disclosure type. Huang and Lee~\cite{huang2023} demonstrate that equity valuations respond to the level of detail provided in AI implementation announcements. Nishant et al.~\cite{nishant2024} examine substantive and rhetorical signals in tandem, underscoring the importance of separating language metrics from capability measures. Broader investigations by Laviola et al.~\cite{laviola2025} on AI alliances and innovation, Grebe et al.~\cite{grebe2026} on European corporate AI projects, and Pietrzak~\cite{pietrzak2025} on market responses to ChatGPT disclosures collectively indicate that market reactions are strongly shaped by firm- and disclosure-specific characteristics rather than being universally positive.
+
+\subsection{Indian-market overlap and economic meaning}
+Focusing on the Indian market, Kohli et al.~\cite{kohli2025} analyze investor reactions across 119 AI announcements from 62 firms, establishing that studying Indian capital markets is not in itself a novel baseline. Instead, the distinct contribution of this work lies in systematically linking traceable disclosure attributes and post-announcement evidence to market returns. Related work by Lui et al.~\cite{lui2021} on AI investments and firm value, alongside Anantharaman et al.~\cite{anantharaman2026} on annual report AI disclosures, reinforces the need to separate corporate statements from their realized economic outcomes.
+
+Furthering this distinction, Czarnitzki et al.~\cite{czarnitzki2023} evaluate firm-level productivity gains, while Babina~\cite{babina2026} reviews frameworks for measuring corporate AI initiatives. Additionally, evidence showing that productivity benefits vary considerably across tasks~\cite{dellacqua2026} emphasizes the importance of isolating specific technical applications from broad strategic declarations. Because metrics such as capital commitments, order bookings, annualized run rates, recognized revenue, and operational savings reflect different dimensions of business activity, this study explicitly defines business reality as documented, verifiable progress rather than relying solely on audited financial results.
+
+\subsection{Computational evidence and research gap}
+In computational research, recent work has advanced financial claim verification and time-aware retrieval techniques~\cite{findver2024,mrag2025}. The methodological goal of this paper is to integrate these natural language processing techniques with structured disclosure analysis and quantitative event studies. The literature review presented here provides contextual grounding rather than a systematic meta-analysis. Where original studies were accessible only via abstracts or metadata, care has been taken to avoid extrapolating unverified effect sizes or technical details.
+
+\section{Research Questions and Hypotheses}
+The research examines abnormal returns around announcements, differences associated with disclosure concreteness and sector, and possible reversals following vague claims. The primary hypothesis specifies a two-sided announcement-effect test. Additional hypotheses address disclosure scoring, subsequent evidence and the incremental value of computational features. Table~\ref{tab:hypotheses} presents the proposed tests; the pilot does not establish their outcomes.
+
+\begin{table}[!t]
+\centering
+\caption{Research Hypotheses and Proposed Evaluation}
+\label{tab:hypotheses}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\columnwidth}{@{}lX@{}}
+\toprule
+\textbf{Hypothesis} & \textbf{Proposed evaluation} \\
+\midrule
+H1: Announcement effect & Two-sided mean CAR $[-1, +1]$ \\
+H2: Disclosure substance & Association between DQI and primary CAR; compare concrete and general categories \\
+H3: Promotion and reversal & Compare CAR $[+2, +20]$ across predefined DQI/PII strata \\
+H4: Follow-up progress & Retrospective comparisons within equal 3/6/12-month observation cohorts \\
+H5: Incremental NLP value & Nested models and issuer-grouped, forward-held-out evaluation \\
+H6: Historical credibility & Repeat-issuer analysis using only prior public evidence \\
+H7: Sector differences & IT versus non-IT and provider versus adopter comparisons \\
+H8: Investor attention & Association of text features with abnormal trading volume \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Methods}
+
+\subsection{Research design and data provenance}
+The target study period extends from January 2022 to September 2026, with follow-up evidence collected through 29 November 2026. The selected pilot contains 24 official issuer or named-counterparty records from 23 source URLs. These comprise 22 announcements and two contextual records: an annual report and an earnings release. Eight announcements were published in 2023, thirteen in 2024 and one in 2026. Nineteen relate to IT services, two to telecommunications and one to a diversified issuer. The archive preserves short normalized excerpts, publication dates, issuer and initiative identifiers, source URLs and text hashes. It is neither a systematically enumerated population of disclosures nor a complete full-text corpus.
+
+Daily equity closing prices and volumes were obtained through TejHQ's research-access interface, which compiles NSE market files. NIFTY 50 price-index data originate from NSE data compiled by ChartMine. Download identifiers, acquisition times and checksums are recorded; raw-data redistribution is subject to applicable terms. Because exchange receipt times are unavailable, the base specification assigns each announcement to the first benchmark trading session on or after publication. The sensitivity specification uses the first session strictly after publication. A confirmatory study should use verified exchange timestamps, applying the regular 15:30 IST closing rule and reviewing exceptions.
+
+\subsection{Claim extraction and announcement classification}
+The CPU-based rule engine identifies AI-related text, segments candidate claims and assigns claim types, modality, financial metrics and quantities. Numerical extraction normalizes scale words such as crore and billion while retaining currencies and qualifiers. Each claim is linked to its text span in the normalized excerpt. The announcement receives the highest category supported by its extracted claims (Table~\ref{tab:taxonomy}). This ordering is a coding convention, not a validated measure of credibility.
+
+\begin{table}[!t]
+\centering
+\caption{Announcement Taxonomy}
+\label{tab:taxonomy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\columnwidth}{@{}clX@{}}
+\toprule
+\textbf{Score} & \textbf{Category} & \textbf{Indicative criterion} \\
+\midrule
+1 & Strategy & AI intention, training or vision \\
+2 & Partnership & Collaboration or agreement \\
+3 & Product or deployment & Launch, integration or deployment \\
+4 & Investment commitment & Quantified investment commitment \\
+5 & Measured outcome & Reported commercial or operational result \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For subsequent hypothesis testing, categories 4--5 constitute the concrete group, categories 1--2 the general group and category 3 the intermediate group. Category 5 also covers operational outcomes, so recognized revenue requires a separate label. Independent human coders should examine complete disclosures without access to stock returns or machine predictions.
+
+\subsection{Disclosure quality and promotional intensity}
+Each candidate receives an ordinal score from 0 to 4 for financial specificity ($F$), implementation maturity ($I$), commercial evidence ($C$), commitment clarity ($K$), verifiability ($V$) and promotional intensity ($P$). The Disclosure Quality Index (DQI) assigns equal weight to the first five dimensions and normalizes their sum to 0--100. The Promotional Intensity Index (PII) is normalized separately to the same range:
+\begin{equation}
+\mathrm{DQI} = 5(F + I + C + K + V)
+\label{eq:dqi}
+\end{equation}
+\begin{equation}
+\mathrm{PII} = 25P
+\label{eq:pii}
+\end{equation}
+
+The DQI measures specificity and checkability under the scoring rubric; it does not establish the truth of a claim. PII uses a narrow promotional lexicon, so a zero score does not rule out promotional intent. Announcement-level indices are calculated by averaging the corresponding claim scores. Only information available at announcement time is used. Independent annotation is required to assess scoring agreement and the construct validity of both indices.
+
+\subsection{Temporal evidence retrieval and verification}
+Evidence candidates are filtered by issuer and publication date. Ex ante retrieval considers only documents published before the announcement, whereas ex post retrieval considers later documents up to the observation cutoff. Same-day records are excluded when publication order cannot be established. The hybrid ranking score combines normalized BM25 ($B$), character $n$-gram TF--IDF cosine similarity ($T$) and initiative linkage ($L$):
+\begin{equation}
+S = 0.40B + 0.35T + 0.25L
+\label{eq:hybrid}
+\end{equation}
+
+Character $n$-grams have lengths of 3--5. For each document, the system retains its highest-ranked passage and returns up to eight results. Evidence checks compare issuer, initiative, scope, metric, currency, unit, numerical comparability and modality. The resulting classifications are prior context, related activity, documented progress and insufficient evidence. None establishes fulfilment, contradiction or audited realized benefits. Because initiative linkage relies partly on curated metadata, its performance on unseen initiatives remains untested.
+
+\subsection{Financial event study}
+Following established event-study methods~\cite{kolari2010,boehmer1991,brown1985,corrado1989,mackinlay1997}, normal equity returns are estimated conditional on market returns. For stock $i$ on trading day $t$, the simple close-to-close return is $R_{i,t} = P_{i,t}/P_{i,t-1} - 1$. An ordinary least squares market model with an intercept is fitted over trading sessions $[-130, -11]$, using NIFTY 50 as the benchmark and requiring at least 100 paired observations. The estimation period does not overlap the event window. Expected return, abnormal return, cumulative abnormal return (CAR), and cumulative average abnormal return (CAAR) are computed as:
+\begin{equation}
+E[R_{i,t}] = \alpha_i + \beta_i R_{m,t}
+\label{eq:expected_ret}
+\end{equation}
+\begin{equation}
+\mathrm{AR}_{i,t} = R_{i,t} - E[R_{i,t}]
+\label{eq:ar}
+\end{equation}
+\begin{equation}
+\mathrm{CAR}(i; a, b) = \sum_{t=a}^{b} \mathrm{AR}_{i,t}
+\label{eq:car}
+\end{equation}
+\begin{equation}
+\mathrm{CAAR}(a, b) = \frac{1}{N} \sum_{i=1}^{N} \mathrm{CAR}(i; a, b)
+\label{eq:caar}
+\end{equation}
+
+CAR is calculated only when all observations in a window are available. The primary window is $[-1, +1]$; pre-event, wider and post-event windows are secondary. Daily relative volume is the ratio of observed volume to mean volume in the estimation window. The analysis uses unadjusted price returns, with identified corporate-action discontinuities affecting window eligibility. Repeated issuers and shared event dates undermine the independence assumption of the conventional $t$ interval, which is therefore reported only as a reference. The protocol requires at least 50 events and 15 issuers before multivariable regression, together with dependence diagnostics. These thresholds are operational requirements rather than the outcome of a power calculation.
+
+\subsection{Retrieval evaluation and system implementation}
+The retrieval evaluation uses seven curated cases, each with one known follow-up document. Four methods are compared: unfiltered BM25, as-of BM25, as-of character TF--IDF and temporal hybrid retrieval. Recall@$k$ is the proportion of cases in which the target appears among the first $k$ results. MRR@8 is the mean reciprocal target rank, with a contribution of zero when the target falls outside the first eight results. The cases were developed through the same curation process as the corpus and are diagnostic rather than independent held-out tests.
+
+Python and FastAPI support corpus processing, scoring, retrieval, event analysis and export. The Next.js/React interface comprises 13 views for examining disclosures, evidence, experiments and reviews. SQLite stores local review submissions separately from the frozen results. Derived data and provenance are retained in CSV, JSON and Parquet files, figures and a snapshot manifest. The repository records 19 passing Python tests and a successful frontend production build; these checks were not independently repeated for this manuscript.
+
+ChatGPT was used to assist with drafting, language editing and formatting the manuscript using the research materials and stored results. No large language model generated the reported empirical results. The authors must independently review the claims, citations and declarations before submission.
+
+\section{Results}
+
+\subsection{Corpus and evidence coverage}
+Table~\ref{tab:coverage} summarizes the frozen `pilot-v2` corpus and evidence coverage. Later disclosures provided a source-reported progress signal for seven claims, while the archive contained insufficient follow-up evidence for the remaining 27. Of the 31 candidate passages, nine were classified as progress, three as related activity and 19 as insufficient evidence. Several passages may relate to the same claim. These counts describe corpus coverage and the decisions of the rule engine; they do not measure verification accuracy or actual fulfilment in the population. All 22 announcement-level PII scores were zero, making a comparison between promotional intensity and returns uninformative.
+
+\begin{table}[!t]
+\centering
+\caption{Frozen Pilot-v2 Coverage}
+\label{tab:coverage}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\columnwidth}{@{}Xr@{}}
+\toprule
+\textbf{Measure} & \textbf{Count} \\
+\midrule
+Listed issuers & 12 \\
+Official disclosure records & 24 \\
+Primary-window events & 22 \\
+Distinct primary event dates & 20 \\
+Machine-extracted claims & 34 \\
+Ranked evidence passages & 31 \\
+Claims with documented progress & 7 \\
+Claims with insufficient follow-up evidence & 27 \\
+Independent annotations & 0 \\
+Independently verified fulfilments & 0 \\
+Strict clean events & 0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Market reactions}
+Table~\ref{tab:car} reports exploratory market-model CAR estimates across the nine prespecified trading windows. Mean CAR in the primary window was $-0.212\%$, and median CAR was $-0.549\%$. Nine of the 22 observations were positive. The conventional 95\% independence-reference interval extends from $-1.356\%$ to $+0.933\%$. Assigning the same events to the next trading session changes the mean to $-0.476\%$. Excluding events on shared dates leaves 19 observations, with a mean of $-0.212\%$. None of the events qualifies for the strict clean-event cohort. A corporate-action discontinuity reduces the number of complete long-window observations to 21. No multivariable regression was performed.
+
+\begin{table}[!t]
+\centering
+\caption{Exploratory Market-Model CAR Results (Percent)}
+\label{tab:car}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Window} & \textbf{$N$} & \textbf{Mean CAR} & \textbf{Median CAR} \\
+\midrule
+Primary $[-1, +1]$ & 22 & $-0.212$ & $-0.549$ \\
+Day zero $[0, 0]$ & 22 & $0.106$ & $-0.372$ \\
+Immediate $[0, +1]$ & 22 & $-0.138$ & $-0.269$ \\
+Week $[-3, +3]$ & 22 & $0.983$ & $1.880$ \\
+Extended $[-5, +5]$ & 22 & $2.039$ & $2.744$ \\
+Lead $[-10, -2]$ & 22 & $1.449$ & $1.832$ \\
+Drift $[+2, +20]$ & 21 & $-1.056$ & $-0.649$ \\
+Late drift $[+2, +30]$ & 21 & $-2.153$ & $0.064$ \\
+Path $[-10, +30]$ & 21 & $-0.467$ & $3.829$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/market_path.png}
+\caption{Frozen pilot cumulative average abnormal-return path. Complete-path cohort (21 events); descriptive results only.}
+\label{fig:market_path}
+\end{figure}
+
+As shown in Fig.~\ref{fig:market_path}, mean CAR is positive over the extended window and negative over the subsequent drift window. This pattern could reflect unrelated market news, sector movements or uncertainty in event timing. It cannot establish a reversal specific to vague announcements. Comparisons across windows must also account for differences in the set of events with complete observations.
+
+\subsection{Retrieval results}
+Table~\ref{tab:retrieval} compares the four retrieval configurations across the seven curated diagnostic probes. As-of BM25 and hybrid retrieval achieved identical values for all reported aggregate metrics. The temporally restricted methods performed better than unfiltered BM25 on these cases, but the restriction also changes the candidate pool. Moreover, the cases are not independent of corpus curation. The results establish neither a hybrid-ranking advantage nor claim-verification accuracy.
+
+\begin{table}[!t]
+\centering
+\caption{Retrieval Probe Performance (Seven Cases per Method)}
+\label{tab:retrieval}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Method} & \textbf{Recall@1} & \textbf{Recall@3} & \textbf{MRR@8} \\
+\midrule
+Unfiltered BM25 & 0.714 & 0.857 & 0.806 \\
+As-of BM25 & 0.857 & 1.000 & 0.929 \\
+As-of character TF--IDF & 0.714 & 1.000 & 0.857 \\
+Temporal hybrid & 0.857 & 1.000 & 0.929 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Qualitative evidence audit}
+Wipro's ai360 investment commitment illustrates why announced expenditure should be distinguished from later platform activity. The subsequent Lab45 release describes related activity but does not confirm that the committed expenditure occurred. Airtel's annual report includes spam-detection counts; comparing a daily rate with a six-month total requires attention to the reporting period. TCS's earnings disclosure of annualized AI services revenue similarly illustrates the distinction between a run rate and recognized revenue. These examples come from the archived corpus and have not been independently audited against complete original disclosures.
+
+\section{Discussion}
+This pilot study illustrates how extracted claims, dated evidence records, and equity market observations can be unified within an auditable, transparent framework. The findings highlight the nuanced nature of corporate disclosures: an announcement may outline a strategic plan that remains unfulfilled, a promotional statement may still convey substantive technical details, and a commercially promising project may operate without disclosing immediate revenue impact. By decoupling these multidimensional attributes, the framework prevents raw quality scores from being misconstrued as verified economic value. Moving beyond simple binary indicators, this structure enables researchers to analyze disclosure characteristics prospectively and track documented progress retrospectively.
+
+The primary abnormal return estimates in this sample do not show a statistically significant market reaction in either direction. While the mean reaction is slightly negative, this result does not necessarily conflict with prior findings in other markets, given differences in sample selection, event windows, and market structures. Similarly, the limited sample size precludes drawing firm conclusions regarding a concreteness premium, sector-specific dynamics, or post-announcement price reversals. In particular, the absence of variation in promotional intensity scores highlights specific measurement challenges that future studies must refine.
+
+From a methodological perspective, maintaining a strict distinction between information available at announcement time and data published later is vital for avoiding look-ahead bias. Furthermore, retaining exact financial units, currencies, and reporting periods is essential when comparing corporate claims against subsequent evidence. The identical performance observed between filtered BM25 and hybrid retrieval suggests that traditional lexical baselines should be carefully evaluated before adopting more complex ranking functions. Comprehensive human annotation remains a prerequisite for validating claim extraction and retrieval performance at scale.
+
+\subsection{Limitations and confirmatory research design}
+The sample is small, purposively selected, concentrated in IT services and unevenly distributed across the target years. Documents are represented by short selected excerpts, and publication records contain dates but not times. Unidentified concurrent corporate news and repeated observations from the same firms limit financial inference. Unadjusted price returns omit distributions, and corporate-action treatment requires further audit. The absence of PII variation is a measurement limitation for the research question. Independent annotations, verified fulfilment labels and complete follow-up coverage are unavailable. No transformer-based model, causal identification strategy or cross-sectional regression has been validated.
+
+A follow-on study should systematically enumerate NSE disclosures using documented keyword queries and exclusion rules. It should retain full documents where access permits, verify publication timestamps, remove duplicate releases and screen for earnings, dividends, M\&A and other confounding events. The proposed target is 60--100 clean events, with at least ten per category; the final sample should be determined through prospective power analysis accounting for dependence across firms and dates. Two blinded reviewers should independently label claim spans, categories, modalities and quality dimensions and adjudicate disagreements using a documented codebook. Evaluation should report categorical Cohen's kappa, weighted agreement for ordinal scores, exact and overlap extraction precision and recall, and retrieval performance on independently judged issuer-grouped and temporal holdouts.
+
+For the confirmatory financial study, event selection and features should be fixed before returns are examined. Alternative benchmarks and event mappings should be evaluated, with inference accounting for event-induced variance and cross-sectional dependence~\cite{kolari2010,boehmer1991,brown1985,corrado1989}. A proposed regression would relate primary CAR to disclosure concreteness, sector, pre-event firm size, prior momentum and the post-ChatGPT period. Because quantification and DQI overlap conceptually, collinearity should be assessed. Effect sizes, uncertainty and multiplicity control should be reported across prespecified windows. Later evidence should be used retrospectively unless it was publicly available before a new event; comparison cohorts should have similar follow-up durations. Recognized revenue, bookings, run rates, expenditure and savings should be normalized separately, retaining period and currency metadata.
+
+\section{Conclusions}
+AI Reality Ledger links corporate AI disclosures, dated evidence and financial event-study results within a reproducible framework. The 24-record pilot demonstrates that these components can be integrated, but also identifies limitations in data coverage and measurement. The results do not establish whether Indian investors reward promotional language or commercial substance, whether announced commitments were fulfilled or whether AI generates realized revenue. Answering these questions requires a systematically collected and independently validated corpus, together with financial inference that accounts for dependence. The contribution of the framework is to provide a traceable basis for that research.
+
+\section*{Abbreviations}
+AI: artificial intelligence; AR: abnormal return; BM25: Best Matching 25; CAAR: cumulative average abnormal return; CAR: cumulative abnormal return; DQI: Disclosure Quality Index; IST: Indian Standard Time; MRR: mean reciprocal rank; NLP: natural language processing; NSE: National Stock Exchange; OLS: ordinary least squares; PII: Promotional Intensity Index; TF--IDF: term frequency--inverse document frequency.
+
+\section*{Declarations}
+
+\subsection*{Ethics approval and consent to participate}
+Not applicable to the reported public corporate-disclosure and market-data pilot; authors should confirm institutional requirements before submission.
+
+\subsection*{Consent for publication}
+Not applicable to the reported analysis of corporate disclosures and aggregate financial observations.
+
+\subsection*{Availability of data and materials}
+Derived data, source references, code and a snapshot manifest are contained in the project archive (\texttt{pilot-v2}). A persistent repository link and licensing statement must be supplied before submission. Raw market data are subject to provider terms and are not assumed redistributable.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

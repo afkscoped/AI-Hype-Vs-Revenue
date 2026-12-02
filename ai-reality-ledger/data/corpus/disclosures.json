@@ -448,5 +448,210 @@
     "source_org": "HCLTech",
     "source_type": "issuer release",
     "ai_context": true
+  },
+  {
+    "id": "hdfc-microsoft",
+    "ticker": "HDFCBANK",
+    "company": "HDFC Bank",
+    "sector": "Banking and financial services",
+    "date": "2023-01-03",
+    "title": "HDFC Bank partners with Microsoft on Azure AI data landscape",
+    "initiative": "HDFC Bank and Microsoft Azure AI",
+    "url": "https://www.hdfc.bank.in/press-release/2023/q1/hdfc-bank-partners-with-microsoft-as-part-of-its-digital-transformation-journey",
+    "excerpts": [
+      "The bank will leverage Microsoft Azure to consolidate and modernize its enterprise data landscape through a Federated Data Lake to scale its information management capabilities across enterprise reporting, and advanced analytics using artificial intelligence.",
+      "The solution powered by its unified architecture, collaborative engineering environment, industry-leading security and ecosystem of AI/ML based deep learning capabilities."
+    ],
+    "role": "announcement",
+    "source_org": "HDFC Bank",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Microsoft"
+  },
+  {
+    "id": "wipro-nvidia-2025",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2025-03-19",
+    "title": "Wipro unveils sovereign agentic AI services with NVIDIA",
+    "initiative": "Wipro WeGA Sovereign AI",
+    "url": "https://www.wipro.com/newsroom/press-releases/2025/wipro-brings-sovereign-ai-services-with-nvidia-ai-to-governments-and-enterprises-around-the-world/",
+    "excerpts": [
+      "today announced new agentic AI services to empower nations around the globe to develop and deploy artificial intelligence (AI) capabilities",
+      "Wipro’s WeGA Sovereign AI solutions are built on NVIDIA NeMo™ microservices"
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "NVIDIA",
+    "related": [
+      "Wipro ai360"
+    ]
+  },
+  {
+    "id": "techm-ai-right",
+    "ticker": "TECHM",
+    "company": "Tech Mahindra",
+    "sector": "IT services",
+    "date": "2025-04-24",
+    "title": "Tech Mahindra unveils AI Delivered Right strategy",
+    "initiative": "TechM AI Delivered Right",
+    "url": "https://www.techmahindra.com/insights/press-releases/tech-mahindra-unveils-ai-delivered-right/",
+    "excerpts": [
+      "announced the launch of its new AI strategy, 'AI Delivered Right', to drive responsible, practical, and scalable adoption of AI across industries globally.",
+      "The company is also addressing the AI skills gap through targeted reskilling and strategic investments in talent development, aiming to train its workforce on AI fundamentals and responsible AI use by the end of FY’26."
+    ],
+    "role": "announcement",
+    "source_org": "Tech Mahindra",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "techm-orion",
+    "ticker": "TECHM",
+    "company": "Tech Mahindra",
+    "sector": "IT services",
+    "date": "2025-07-24",
+    "title": "Tech Mahindra launches TechM Orion agentic AI platform",
+    "initiative": "TechM Orion",
+    "url": "https://www.techmahindra.com/insights/press-releases/tech-mahindra-unveils-techm-orion/",
+    "excerpts": [
+      "today announced the launch of TechM Orion, a next-generation AI agent development and deployment platform powered by NVIDIA accelerated computing.",
+      "Library of 200+ pre-built, production-grade AI agents available across five industries: Banking and Financial Services, Telecom, Healthcare, Manufacturing, and Retail & Consumer Goods."
+    ],
+    "role": "announcement",
+    "source_org": "Tech Mahindra",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "NVIDIA",
+    "related": [
+      "TechM AI Delivered Right"
+    ]
+  },
+  {
+    "id": "wipro-gcloud-2025",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2025-08-13",
+    "title": "Wipro and Google Cloud deliver 200 production-ready AI agents",
+    "initiative": "Wipro Google Cloud Agentic AI",
+    "url": "https://www.wipro.com/newsroom/press-releases/2025/wipro-partners-with-google-cloud-to-launch-agentic-ai-solutions-across-industries-and-functions/",
+    "excerpts": [
+      "today announced the successful completion of its generative AI agent-building initiative with Google Cloud, delivering 200 production-ready AI agents across Healthcare, Banking, Insurance, Retail, Manufacturing, and IT industries."
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Google",
+    "related": [
+      "Wipro ai360"
+    ]
+  },
+  {
+    "id": "techm-orion-marketplace",
+    "ticker": "TECHM",
+    "company": "Tech Mahindra",
+    "sector": "IT services",
+    "date": "2025-09-23",
+    "title": "Tech Mahindra launches TechM Orion Marketplace",
+    "initiative": "TechM Orion",
+    "url": "https://www.techmahindra.com/insights/press-releases/tech-mahindra-unveils-techm-orion-marketplace-global-agentic-ai-marketplace/",
+    "excerpts": [
+      "today unveiled TechM Orion Marketplace, an Agentic AI marketplace that offers a robust ecosystem of intelligent, autonomous and action-oriented AI agents that collaborate, evolve, adapt, and scale.",
+      "Tech Mahindra launched its TechM Orion platform in July 2025."
+    ],
+    "role": "announcement",
+    "source_org": "Tech Mahindra",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "related": [
+      "TechM AI Delivered Right"
+    ]
+  },
+  {
+    "id": "coforge-quasar-2025",
+    "ticker": "COFORGE",
+    "company": "Coforge",
+    "sector": "IT services",
+    "date": "2025-12-01",
+    "title": "Coforge expands Quasar AI platform and reports 300+ paid AI deployments",
+    "initiative": "Coforge Quasar",
+    "url": "https://news.coforge.com/newsroom/press-release/coforge-strengthens-its-ai-capabilities-with-new-ai-driven-accelerators-on-the-coforge-quasar-ai-platform",
+    "excerpts": [
+      "today announced the expansion of the Coforge Quasar AI platform with a new suite of AI-driven accelerators designed to boost enterprise productivity, drive responsible innovation, and scale AI adoption across industries.",
+      "Over the last two years, since its launch Coforge Quasar AI platform has witnessed 300+ paid AI deployments, delivered 200+ industry-specific solutions, and established 20+ strategic partnerships, enabling rapid business outcomes for enterprises worldwide."
+    ],
+    "role": "announcement",
+    "source_org": "Coforge",
+    "source_type": "issuer release",
+    "ai_context": true
+  },
+  {
+    "id": "coforge-data-cosmos",
+    "ticker": "COFORGE",
+    "company": "Coforge",
+    "sector": "IT services",
+    "date": "2025-12-16",
+    "title": "Coforge unveils Data Cosmos AI-enabled data platform",
+    "initiative": "Coforge Data Cosmos",
+    "url": "https://news.coforge.com/newsroom/press-release/coforge-unveils-data-cosmos-a-next-gen-ai-enabled-cloud-native-data-analytics-platform-designed-to-accelerate-enterprise-transformation",
+    "excerpts": [
+      "announced the launch of Coforge Data Cosmos, an AI-enabled, cloud-native data engineering and advanced analytics platform designed to help enterprises transform fragmented data landscapes into intelligent, high-performing data ecosystems."
+    ],
+    "role": "announcement",
+    "source_org": "Coforge",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "related": [
+      "Coforge Quasar"
+    ]
+  },
+  {
+    "id": "wipro-servicenow-2026",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2026-05-28",
+    "title": "Wipro expands ServiceNow partnership for agentic AI workflows",
+    "initiative": "Wipro Intelligence ServiceNow",
+    "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-expands-servicenow-partnership-to-embed-agentic-ai-workflows-across-core-enterprise-functions/",
+    "excerpts": [
+      "today announced its expanded partnership with ServiceNow to implement and scale the impact of agentic AI workflows across core enterprise functions such as IT, HR, procurement, and cybersecurity."
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "ServiceNow",
+    "related": [
+      "Wipro ai360"
+    ]
+  },
+  {
+    "id": "wipro-gcloud-2026",
+    "ticker": "WIPRO",
+    "company": "Wipro",
+    "sector": "IT services",
+    "date": "2026-08-27",
+    "title": "Wipro and Google Cloud expand partnership with LIFT framework and 10,000 specialists",
+    "initiative": "Wipro Google Cloud Agentic AI",
+    "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-and-google-cloud-expand-partnership-to-scale-ai-into-core-enterprise-operations/",
+    "excerpts": [
+      "today announced the expansion of its partnership with Google Cloud to accelerate the enterprise-wide adoption of Gemini Enterprise and agentic AI.",
+      "Additionally, Wipro is scaling the internal deployment of Gemini Enterprise and will empower over 10,000 AI-certified specialists, including 1,500 Forward Deployed Engineers (FDEs), with advanced AI capabilities",
+      "As part of this partnership, Wipro has launched the LIFT (Launch-Ignite-Flywheel-Transform) framework to help enterprises accelerate AI transformation and operationalize agentic AI at scale."
+    ],
+    "role": "announcement",
+    "source_org": "Wipro",
+    "source_type": "issuer release",
+    "ai_context": true,
+    "partner": "Google",
+    "related": [
+      "Wipro ai360"
+    ]
   }
 ]

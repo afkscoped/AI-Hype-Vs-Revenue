@@ -1,7 +1,7 @@
 study_start: '2022-01-01'
 study_end: '2026-09-30'
-as_of: '2026-11-29'
-snapshot: pilot-v2
+as_of: '2026-12-01'
+snapshot: pilot-v6
 timezone: Asia/Kolkata
 regular_close: '15:30:00'
 benchmark: NIFTY 50

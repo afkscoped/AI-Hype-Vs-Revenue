@@ -4,6 +4,8 @@
 
 **Audited 29 November 2026 · Code commit `2bb80f5` · Research snapshot `pilot-v2`**
 
+The audit records the baseline pilot. Read `IMPLEMENTATION_DELTA_2026-12-01.md` for the guarded verification, current snapshot, dashboard and data-refresh changes made on 1 December 2026.
+
 AI Reality Ledger works end to end as a local pilot. The original plan also calls for a substantially larger research system. This audit covers all 41 plan sections, all 13 requested views, all eight hypotheses, all 25 proposed figures, and each item of the original execution checklist. Each status describes the implementation at the audited commit.
 
 **Verified** means the requested scope is present and supported by code, outputs, or a direct check. **Partial** means a working subset or documented design remains short of the requested scope. **Missing** means the requested implementation or output is absent. **Unverified** means the audit could not establish that a specific claim or runtime works. **Optional** identifies a plan item explicitly made conditional or optional.

@@ -4,6 +4,14 @@ A local research platform for extracting corporate AI claims, tracing dated evid
 
 ## Start the application
 
+### Windows one-click start
+
+From the parent folder, double-click `Launch_AI_Reality_Ledger.bat`. It creates the local Python environment on the first run, installs the backend and frontend dependencies, starts both services, and opens the browser at `http://127.0.0.1:3000`. Keep the two PowerShell windows open while using the application. Close them to stop it.
+
+For a noninteractive readiness check, run `Launch_AI_Reality_Ledger.bat --check`. It verifies the Python environment, the sealed snapshot and the production frontend build without starting service windows.
+
+To verify or reproduce the sealed pilot after setup, double-click `Run_AI_Reality_Ledger_Pipeline.bat`.
+
 Use Python 3.11 or newer and Node.js 22 or newer. The Windows pilot was verified on Python 3.14 and Node.js 24. On that Python version, use requirements-lock.txt to match the tested top-level dependency versions. Run these commands from the repository root in PowerShell.
 
 ```powershell
@@ -36,7 +44,9 @@ The first command verifies the existing snapshot against retained inputs. To reb
 .\.venv\Scripts\python scripts/run_research_pipeline.py --snapshot pilot-reproduction
 ```
 
-If you need the raw inputs, run `python scripts/acquire_market.py INFY WIPRO TCS RELIANCE TATACOMM HCLTECH TECHM BHARTIARTL LTIM COFORGE PERSISTENT MPHASIS` with outbound access. The script keeps source files in `data/market/private`. A newer provider response can yield different hashes. Use a fresh snapshot when that occurs. Set `LEDGER_SNAPSHOT` before starting FastAPI to browse a different sealed snapshot. Set `NEXT_PUBLIC_LEDGER_API` before building Next.js for a custom API URL. The API allows the standard two localhost frontend origins on port 3000. SQLite creates `data/reviews.sqlite3` on the first annotation request. Set `LEDGER_REVIEW_DB` to a writable path if needed.
+If you need the raw inputs, run `python scripts/acquire_market.py --refresh INFY WIPRO TCS RELIANCE TATACOMM HCLTECH TECHM BHARTIARTL LTIM COFORGE PERSISTENT MPHASIS` with outbound access. `--refresh` deliberately bypasses the local cache and uses the current local date as the end date. The script keeps source files in `data/market/private`. A newer provider response can yield different hashes, so build a fresh snapshot when that occurs. Set `LEDGER_SNAPSHOT` before starting FastAPI to browse a different sealed snapshot. Set `NEXT_PUBLIC_LEDGER_API` before building Next.js for a custom API URL. The API allows the standard two localhost frontend origins on port 3000. SQLite creates `data/reviews.sqlite3` on the first annotation request. Set `LEDGER_REVIEW_DB` to a writable path if needed.
+
+To discover recent AI-related corporate URLs from official company sitemaps without contaminating the verified corpus, run `python scripts/discover_corporate_sources.py`. It writes candidates to `data/corpus/discovery_candidates.json`. Each candidate needs manual source, date and relevance review before it can become a research record.
 
 An optional container configuration serves the same checked-in snapshot via `docker compose up --build`. Start with the native commands for local data acquisition and research reruns.
 

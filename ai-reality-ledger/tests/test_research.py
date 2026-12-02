@@ -8,7 +8,7 @@ import pytest
 
 from backend.corpus import ROOT, digest, document_text, load_corpus
 from backend.finance import calendar_day, complete_car, load_prices, market_model, paired_prices, summarize
-from backend.nlp import extract, quantities, score
+from backend.nlp import classify_modality, extract, quantities, score
 from backend.pipeline import CORPUS, snapshot_path
 from backend.verification import assess, lifecycle, retrieve
 
@@ -44,6 +44,15 @@ def test_number_normalization(literal, amount, currency):
 def test_at_least_and_over_are_preserved():
     assert quantities("at least USD 2 million")[0].comparator == "at_least"
     assert quantities("over 10 customers")[0].comparator == "greater_than"
+
+
+def test_upper_bounds_negative_amounts_and_nonbinding_language_are_not_overstated():
+    upper = quantities("up to USD 2 million")[0]
+    negative = quantities("−₹500 crore")[0]
+    assert upper.comparator == "at_most"
+    assert negative.normalized == -5_000_000_000
+    assert classify_modality("The company has not launched the platform.") == "not_completed"
+    assert classify_modality("The parties signed a non-binding memorandum of understanding.") == "non_binding_agreement"
 
 
 def test_corpus_ids_and_offsets(corpus):
@@ -158,3 +167,41 @@ def test_sealed_outputs_and_aggregate():
     assert np.mean(cars) == pytest.approx(summary["finance"]["windows"]["primary"]["mean"])
     assert frame["id"].is_unique
     assert set(frame["ticker"]) == {event["ticker"] for event in results}
+
+
+def test_pilot_v5_exports_daily_aggregate_and_reference_diagnostics():
+    root = snapshot_path("pilot-v5")
+    summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
+    finance = summary["finance"]
+    assert (root / "event_aar.csv").is_file()
+    assert len(finance["aar_path"]) == 41
+    assert finance["aar_path"][0]["day"] == -10
+    assert finance["aar_path"][-1]["day"] == 30
+    primary = finance["windows"]["primary"]
+    assert primary["bootstrap_mean_interval"] is not None
+    assert primary["reference_wilcoxon_p"] is not None
+    assert finance["volume"]["day_zero_ratio"]["n"] > 0
+    assert finance["dependence"]["unique_firms"] == finance["firms"]
+
+
+def test_pilot_v6_full_pipeline_artifacts_and_integrity():
+    import sqlite3
+    root = snapshot_path("pilot-v6")
+    summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
+    assert summary["companies"] == 13
+    assert summary["announcements"] == 32
+    assert summary["claims"] >= 50
+    assert summary["synthetic_in_empirical_corpus"] == 0
+    assert summary["independent_annotations"] == 0
+    assert summary["benchmark"]["challenge_pass_rate"] == 1.0
+    assert len(summary["benchmark"]["ablations"]) >= 8
+    assert summary["finance"]["regression"]["models"]
+    assert summary["finance"]["windows"]["primary"]["bmp_p"] is not None
+    assert summary["finance"]["windows"]["primary"]["holm_adjusted_p"] is not None
+    assert (root / "ledger.sqlite3").is_file()
+    with sqlite3.connect(root / "ledger.sqlite3") as db:
+        tables = {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        assert {"companies", "documents", "claims", "disclosure_scores", "company_credibility_snapshots", "event_study_results"}.issubset(tables)
+        assert db.execute("SELECT COUNT(*) FROM claims").fetchone()[0] == summary["claims"]
+    assert document_text(b'{"a": "AI platform"}', "sample.json") == [(None, '{"a": "AI platform"}')]
+    assert document_text(b"col1,col2\nAI,launch\n", "sample.csv") == [(None, "col1 col2 AI launch")]

@@ -35,6 +35,8 @@ Refer to [`ai-reality-ledger/README.md`](ai-reality-ledger/README.md) for full s
 
 ### Quick Start (PowerShell)
 
+On Windows, the simplest option is to double-click [`Launch_AI_Reality_Ledger.bat`](Launch_AI_Reality_Ledger.bat). It creates the environment, installs dependencies, starts the API and web UI, and opens the browser. Use [`Run_AI_Reality_Ledger_Pipeline.bat`](Run_AI_Reality_Ledger_Pipeline.bat) afterward to verify the sealed pilot.
+
 **Backend (FastAPI):**
 ```powershell
 cd ai-reality-ledger

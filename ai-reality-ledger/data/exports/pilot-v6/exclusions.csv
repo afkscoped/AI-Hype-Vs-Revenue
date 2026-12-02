@@ -1,0 +1,4 @@
+id,reason,windows
+persistent-sasva,incomplete_return_windows,"[""drift"", ""late_drift"", ""path""]"
+hdfc-microsoft,insufficient_estimation_observations,
+wipro-servicenow-2026,incomplete_return_windows,"[""extended"", ""drift"", ""late_drift"", ""path""]"

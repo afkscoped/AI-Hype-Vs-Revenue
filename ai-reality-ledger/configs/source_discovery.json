@@ -1,0 +1,13 @@
+[
+  {"ticker": "INFY", "company": "Infosys", "sitemap": "https://www.infosys.com/sitemap.xml"},
+  {"ticker": "WIPRO", "company": "Wipro", "sitemap": "https://www.wipro.com/sitemap.xml"},
+  {"ticker": "TCS", "company": "Tata Consultancy Services", "sitemap": "https://www.tcs.com/sitemap.xml"},
+  {"ticker": "HCLTECH", "company": "HCLTech", "sitemap": "https://www.hcltech.com/sitemap.xml"},
+  {"ticker": "TECHM", "company": "Tech Mahindra", "sitemap": "https://www.techmahindra.com/sitemap.xml"},
+  {"ticker": "LTIM", "company": "LTIMindtree", "sitemap": "https://www.ltimindtree.com/sitemap.xml"},
+  {"ticker": "PERSISTENT", "company": "Persistent Systems", "sitemap": "https://www.persistent.com/sitemap.xml"},
+  {"ticker": "COFORGE", "company": "Coforge", "sitemap": "https://www.coforge.com/sitemap.xml"},
+  {"ticker": "RELIANCE", "company": "Reliance Industries", "sitemap": "https://www.ril.com/sitemap.xml"},
+  {"ticker": "BHARTIARTL", "company": "Bharti Airtel", "sitemap": "https://www.airtel.in/sitemap.xml"},
+  {"ticker": "TATACOMM", "company": "Tata Communications", "sitemap": "https://www.tatacommunications.com/sitemap.xml"}
+]

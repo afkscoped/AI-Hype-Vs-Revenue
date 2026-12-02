@@ -54,3 +54,18 @@ def test_annotations_are_private_and_replace_same_reviewer(monkeypatch, tmp_path
     assert saved[0]["note"] == "Review version 2"
     assert saved[0]["provenance"] == "user_submitted_unadjudicated"
     assert client.get("/api/overview").json()["independent_annotations"] == 0
+
+
+def test_extended_research_routes_and_toggles():
+    assert client.get("/api/health").json()["ready"]
+    assert client.get("/api/companies/WIPRO").json()["ticker"] == "WIPRO"
+    assert client.get("/api/documents").json()
+    assert client.get("/api/disclosure-scores").json()
+    assert client.get("/api/credibility").json()["snapshots"]
+    assert client.get("/api/statistics/regression").json()["models"]
+    assert client.get("/api/data-quality").json()["document_provenance"]
+    assert client.get("/api/graph/neighborhood/WIPRO").json()["nodes"]
+    claim_id = client.get("/api/claims").json()[0]["id"]
+    ev_resp = client.get(f"/api/claims/{claim_id}/evidence", params={"ranker": "rrf", "use_dense": "false"})
+    assert ev_resp.status_code == 200
+    assert ev_resp.json()["ranker"] == "rrf"

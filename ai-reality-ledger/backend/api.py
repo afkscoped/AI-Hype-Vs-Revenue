@@ -1,4 +1,4 @@
-"""Local FastAPI interface for sealed research artifacts and review submissions."""
+"""Local FastAPI interface for sealed research artifacts, ablation probes, econometrics, and human review."""
 import json
 import os
 import re
@@ -7,19 +7,19 @@ from contextlib import closing
 from datetime import date, datetime, timezone
 from functools import lru_cache
 from pathlib import Path
+from typing import Literal
 
 from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
-from typing import Literal
 
 from .corpus import ROOT, digest, document_text, identifier
-from .nlp import extract, score
+from .nlp import classify_relevance, extract, score
 from .pipeline import snapshot_path
-from .verification import lifecycle, retrieve
+from .verification import lifecycle, neighborhood, retrieve
 
-app = FastAPI(title="AI Reality Ledger", version="1.0", description="Local research snapshot and human review API.")
+app = FastAPI(title="AI Reality Ledger", version="2.0", description="Local research snapshot, verification lab, econometrics, and human review API.")
 app.add_middleware(
     CORSMiddleware, allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
     allow_methods=["GET", "POST"], allow_headers=["content-type"],
@@ -27,22 +27,35 @@ app.add_middleware(
 EXPORTS = {
     "announcements.csv", "announcements.parquet", "claims.csv", "claims.parquet",
     "evidence.csv", "evidence.parquet", "scores.csv", "scores.parquet", "event_cars.csv",
-    "event_cars.parquet", "event_returns.csv", "event_returns.parquet", "lifecycles.csv",
-    "document_provenance.csv", "market_provenance.csv", "exclusions.csv", "benchmark_cases.csv",
-    "benchmark_results.csv", "manifest.json", "market_path.svg", "primary_event_cars.svg",
-    "retrieval_probe.svg", "disclosure_scores.svg", "RESULTS.md",
+    "event_cars.parquet", "event_returns.csv", "event_returns.parquet", "event_aar.csv", "event_aar.parquet",
+    "lifecycles.csv", "lifecycles.parquet", "credibility.csv", "credibility.parquet",
+    "reality_gap.csv", "reality_gap.parquet", "document_provenance.csv", "market_provenance.csv",
+    "exclusions.csv", "benchmark_cases.csv", "benchmark_results.csv", "benchmark_ablations.csv",
+    "challenge_cases.csv", "manifest.json", "RESULTS.md",
+    "market_path.svg", "market_path.png", "market_path.pdf",
+    "aar_daily.svg", "aar_daily.png", "aar_daily.pdf",
+    "primary_event_cars.svg", "primary_event_cars.png", "primary_event_cars.pdf",
+    "retrieval_probe.svg", "retrieval_probe.png", "retrieval_probe.pdf",
+    "ablation_study.svg", "ablation_study.png", "ablation_study.pdf",
+    "disclosure_scores.svg", "disclosure_scores.png", "disclosure_scores.pdf",
+    "announcement_categories.svg", "announcement_categories.png",
+    "sector_coverage.svg", "sector_coverage.png",
+    "annual_frequency.svg", "annual_frequency.png",
+    "caar_by_category.svg", "caar_by_category.png",
+    "evidence_coverage.svg", "evidence_coverage.png",
 }
 RESEARCH = {
     "protocol": "research/protocol/v1.md", "codebook": "research/codebook/v1.md",
-    "manuscript": "research/manuscript/pilot.md", "literature": "research/literature_review.md",
-    "references": "research/references.bib", "matrix": "research/literature_matrix.csv",
-    "status": "RESEARCH_STATUS.md", "provenance": "DATA_PROVENANCE.md",
+    "manuscript": "research/manuscript/paper.md", "pilot_brief": "research/pilot_brief.md",
+    "literature": "research/literature_review.md", "references": "research/references.bib",
+    "matrix": "research/literature_matrix.csv", "status": "RESEARCH_STATUS.md",
+    "provenance": "DATA_PROVENANCE.md", "limitations": "research/manuscript/limitations.md",
 }
 MAX_UPLOAD = 5 * 1024 * 1024
 
 
 def active_snapshot() -> str:
-    return os.environ.get("LEDGER_SNAPSHOT", "pilot-v2")
+    return os.environ.get("LEDGER_SNAPSHOT", "pilot-v6")
 
 
 @lru_cache
@@ -68,12 +81,14 @@ def find(rows, key):
 
 
 @app.get("/health")
+@app.get("/api/health")
 def health():
     return {"status": "ok", "snapshot": active_snapshot(),
             "ready": (snapshot_path(active_snapshot()) / "manifest.json").is_file()}
 
 
 @app.get("/api/overview")
+@app.get("/api/research/status")
 def overview():
     return read("summary")
 
@@ -84,6 +99,27 @@ def companies():
     for event in read("announcements"):
         rows[event["ticker"]] = {k: event[k] for k in ("ticker", "company", "sector")}
     return [rows[key] for key in sorted(rows)]
+
+
+@app.get("/api/companies/{ticker}")
+def company_detail(ticker: str):
+    sym = ticker.upper()
+    evs = [e for e in read("announcements") if e["ticker"] == sym]
+    if not evs:
+        raise HTTPException(404, "Company not found.")
+    cred = next((c for c in read("credibility") if c["ticker"] == sym), None)
+    return {"ticker": sym, "company": evs[0]["company"], "sector": evs[0]["sector"],
+            "announcements": evs, "credibility": cred}
+
+
+@app.get("/api/documents")
+def documents():
+    return read("document_provenance")
+
+
+@app.get("/api/documents/{doc_id}")
+def document_detail(doc_id: str):
+    return find(read("documents"), doc_id)
 
 
 @app.get("/api/announcements")
@@ -112,51 +148,116 @@ def claims():
     return read("claims")
 
 
+@app.get("/api/claims/{claim_id}")
+def claim_detail(claim_id: str):
+    claim = find(read("claims"), claim_id)
+    sc = next((s for s in read("scores") if s["id"] == claim_id), None)
+    lc = next((l for l in read("lifecycles") if l["claim_id"] == claim_id), None)
+    return {"claim": claim, "score": sc, "lifecycle": lc}
+
+
+@app.get("/api/claims/{claim_id}/timeline")
+def claim_timeline(claim_id: str):
+    find(read("claims"), claim_id)
+    return next((l for l in read("lifecycles") if l["claim_id"] == claim_id), None)
+
+
 @app.get("/api/claims/{claim_id}/evidence")
-def claim_evidence(claim_id: str, as_of: date | None = None, mode: Literal["ex_ante", "ex_post"] = "ex_post"):
+def claim_evidence(
+    claim_id: str, as_of: date | None = None,
+    mode: Literal["ex_ante", "ex_post"] = "ex_post",
+    ranker: Literal["hybrid", "bm25", "tfidf", "dense", "rrf"] = "hybrid",
+    use_temporal_filter: bool = True,
+    use_entity_match: bool = True,
+    use_numerical_check: bool = True,
+    use_metric_check: bool = True,
+    use_dense: bool = True,
+    use_bm25: bool = True,
+    use_reranker: bool = True,
+    use_abstention: bool = True,
+):
     claim = find(read("claims"), claim_id)
     cutoff = read("summary")["as_of"]
     selected = as_of.isoformat() if as_of else claim["date"] if mode == "ex_ante" else cutoff
     if selected > cutoff or (mode == "ex_post" and selected < claim["date"]):
         raise HTTPException(422, f"Choose a cutoff from {claim['date']} through {cutoff} for ex-post mode.")
-    rows = retrieve(claim, read("documents"), selected, mode)
-    return {"claim": claim, "as_of": selected, "mode": mode, "evidence": rows,
-            "lifecycle": lifecycle(claim, rows, selected) if mode == "ex_post" else None}
+    toggles = {
+        "use_temporal_filter": use_temporal_filter, "use_entity_match": use_entity_match,
+        "use_numerical_check": use_numerical_check, "use_metric_check": use_metric_check,
+        "use_dense": use_dense, "use_bm25": use_bm25, "use_reranker": use_reranker, "use_abstention": use_abstention,
+    }
+    rows = retrieve(claim, read("documents"), selected, mode, ranker=ranker, toggles=toggles)
+    return {"claim": claim, "as_of": selected, "mode": mode, "ranker": ranker, "toggles": toggles,
+            "evidence": rows, "lifecycle": lifecycle(claim, rows, selected) if mode == "ex_post" else None}
+
+
+@app.get("/api/disclosure-scores")
+def disclosure_scores():
+    return read("scores")
+
+
+@app.get("/api/credibility")
+def credibility():
+    return read("summary").get("credibility", {"snapshots": read("credibility")})
+
+
+@app.get("/api/credibility/{ticker}")
+def company_credibility(ticker: str):
+    sym = ticker.upper()
+    row = next((c for c in read("credibility") if c["ticker"] == sym), None)
+    if not row:
+        raise HTTPException(404, "Credibility snapshot not found.")
+    return row
 
 
 @app.get("/api/graph")
 def knowledge_graph(ticker: str = "", as_of: date | None = None):
     data = read("graph")
-    edges = [edge for edge in data["edges"] if not as_of or edge["date"] <= as_of.isoformat()]
+    edges = [edge for edge in data["edges"] if not as_of or not edge.get("date") or edge["date"] <= as_of.isoformat()]
     if ticker:
         ids = {ticker.upper()}
-        for _ in range(2):
+        for _ in range(3):
             ids.update({edge["target"] for edge in edges if edge["source"] in ids})
         edges = [edge for edge in edges if edge["source"] in ids and edge["target"] in ids]
     ids = {edge[key] for edge in edges for key in ("source", "target")}
     return {"nodes": [node for node in data["nodes"] if node["id"] in ids], "edges": edges}
 
 
+@app.get("/api/graph/neighborhood/{node_id}")
+def graph_neighborhood(node_id: str, depth: int = Query(1, ge=1, le=3), as_of: date | None = None):
+    return neighborhood(read("graph"), node_id, depth=depth, as_of=as_of.isoformat() if as_of else None)
+
+
 @app.get("/api/finance")
+@app.get("/api/statistics/descriptive")
 def finance():
     return {"summary": read("summary")["finance"], "events": read("financial_events")}
+
+
+@app.get("/api/statistics/regression")
+def regressions():
+    return read("summary")["finance"]["regression"]
 
 
 @app.get("/api/observatory")
 def observatory():
     states = {row["claim_id"]: row for row in read("lifecycles")}
     market = {row["id"]: row for row in read("financial_events")}
+    gap_by_id = {row["id"]: row for row in read("reality_gap")}
     rows = []
     for event in read("announcements"):
         event_states = [states[claim_id] for claim_id in event["claim_ids"]]
         returns = market.get(event["id"], {}).get("windows", {})
+        g = gap_by_id.get(event["id"], {})
         rows.append({
-            "id": event["id"], "title": event["title"], "dqi": event["dqi"], "pii": event["pii"],
+            "id": event["id"], "ticker": event["ticker"], "sector": event["sector"],
+            "title": event["title"], "dqi": event["dqi"], "pii": event["pii"],
             "claim_count": len(event_states),
             "progress_count": sum(item["state"] == "documented_progress" for item in event_states),
             "evidence_coverage_count": sum(item["follow_up_count"] > 0 for item in event_states),
             "elapsed_follow_up_months": event["elapsed_follow_up_months"],
             "primary_car": returns.get("primary"), "drift_car": returns.get("drift"),
+            "gap_status": g.get("gap_status"), "exploratory_gap_index": g.get("exploratory_gap_index"),
         })
     return rows
 
@@ -164,6 +265,12 @@ def observatory():
 @app.get("/api/benchmarks")
 def benchmarks():
     return read("summary")["benchmark"]
+
+
+@app.get("/api/data-quality")
+def data_quality():
+    return {"exclusions": read("exclusions"), "document_provenance": read("document_provenance"),
+            "market_provenance": read("market_provenance")}
 
 
 @app.post("/api/analyze")
@@ -185,7 +292,7 @@ def analyze_upload(
     try:
         pages = document_text(raw, filename)
     except Exception as error:
-        raise HTTPException(422, "The file could not be parsed as text, HTML or a text-layer PDF.") from error
+        raise HTTPException(422, "The file could not be parsed as text, HTML, CSV, JSON, DOCX or a text-layer PDF.") from error
     if not any(page for _, page in pages):
         raise HTTPException(422, "No text layer was found in this document.")
     if sum(len(page) for _, page in pages) > 400_000:
@@ -210,8 +317,9 @@ def analyze_upload(
             start = end + int(end < len(text) and text[end] == " ")
         offset += len(text) + 1
     items = extract(doc)
-    return {"claims": items, "scores": [score(item) for item in items], "sha256": sha,
-            "filename": filename, "text": doc["body"], "provenance": "user supplied, session only"}
+    rel = classify_relevance(doc["body"])
+    return {"claims": items, "scores": [score(item) for item in items], "relevance": rel,
+            "sha256": sha, "filename": filename, "text": doc["body"], "provenance": "user supplied, session only"}
 
 
 class Annotation(BaseModel):
@@ -258,6 +366,7 @@ def add_annotation(item: Annotation):
 
 
 @app.get("/api/exports")
+@app.get("/api/research/exports")
 def exports():
     output = snapshot_path(active_snapshot())
     return [name for name in sorted(EXPORTS) if (output / name).is_file()]

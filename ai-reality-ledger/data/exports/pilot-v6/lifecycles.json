@@ -1,0 +1,1040 @@
+[
+  {
+    "claim_id": "32f6ebac78129cc7",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2023-05-23",
+        "state": "completion_reported_at_announcement",
+        "source_id": "infy-topaz",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "c589c85d76c4e972",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-05-23",
+        "state": "announced",
+        "source_id": "infy-topaz",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "b5ad9bdda47b63d8",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2023-06-21",
+        "state": "completion_reported_at_announcement",
+        "source_id": "ltim-canvas",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "6b09b66d142ccc9b",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2023-07-12",
+        "state": "completion_reported_at_announcement",
+        "source_id": "wipro-ai360",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 6,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "fd3ff28a186474f2",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-07-12",
+        "state": "announced",
+        "source_id": "wipro-ai360",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 6,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "a782674a16932c3d",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-08-24",
+        "state": "announced",
+        "source_id": "coforge-quasar",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "7433595108e527e6",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-09-08",
+        "state": "announced",
+        "source_id": "jio-nvidia",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "7bcc7f2a1c2839f1",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-09-08",
+        "state": "announced",
+        "source_id": "jio-nvidia",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "9c2265c5f72f728a",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-09-08",
+        "state": "announced",
+        "source_id": "tatacomm-nvidia",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "d67052a606636111",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-09-08",
+        "state": "announced",
+        "source_id": "tcs-nvidia",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "1e72037db1154db3",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "implementation_reported_at_announcement",
+    "history": [
+      {
+        "date": "2023-09-26",
+        "state": "implementation_reported_at_announcement",
+        "source_id": "infy-msft",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "b8c2fbfc128d59fe",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "partial_progress_documented",
+    "history": [
+      {
+        "date": "2023-09-26",
+        "state": "implementation_reported_at_announcement",
+        "source_id": "infy-msft",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2024-10-09",
+        "state": "documented_progress",
+        "stage": "partial_progress_documented",
+        "source_id": "infy-msft-expand",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "a5992cacf8f8109c",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-02-20",
+        "state": "completion_reported_at_announcement",
+        "source_id": "wipro-ibm",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 5,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "c13d4d01e089d25a",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-02-29",
+        "state": "completion_reported_at_announcement",
+        "source_id": "mphasis-doc",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "26fdde465989eb19",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2024-03-05",
+        "state": "completion_reported_at_announcement",
+        "source_id": "hcl-force",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2024-05-30",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "hcl-gemini",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      },
+      {
+        "date": "2026-04-01",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "hcl-force2",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "d08eb52502ffc9ad",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2024-03-05",
+        "state": "announced",
+        "source_id": "hcl-force",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2024-05-30",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "hcl-gemini",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      },
+      {
+        "date": "2026-04-01",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "hcl-force2",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "f4d5cedcb17a7603",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2024-03-07",
+        "state": "completion_reported_at_announcement",
+        "source_id": "persistent-sasva",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2024-10-18",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "persistent-sasva2",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "b33ffec8548678c4",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "implementation_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-05-16",
+        "state": "implementation_reported_at_announcement",
+        "source_id": "techm-ibm",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "2108faab55f3013d",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2024-05-16",
+        "state": "announced",
+        "source_id": "techm-ibm",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "51bd901e53c3d9ea",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2024-05-30",
+        "state": "completion_reported_at_announcement",
+        "source_id": "hcl-gemini",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2026-04-01",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "hcl-force2",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "b5287626e414a886",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2024-05-30",
+        "state": "completion_reported_at_announcement",
+        "source_id": "hcl-gemini",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2026-04-01",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "hcl-force2",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "e59ae63164fa0067",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-06-07",
+        "state": "completion_reported_at_announcement",
+        "source_id": "tcs-wisdomnext",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "2e8449099b4559f3",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-06-10",
+        "state": "completion_reported_at_announcement",
+        "source_id": "hcl-foundry",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "092f166d0d68798d",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-06-11",
+        "state": "completion_reported_at_announcement",
+        "source_id": "wipro-lab45",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 4,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "2e4fcc0f11fe8523",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-06-11",
+        "state": "completion_reported_at_announcement",
+        "source_id": "wipro-lab45",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 4,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "700225dcaf6cad5d",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "partial_progress_documented",
+    "history": [
+      {
+        "date": "2024-09-25",
+        "state": "completion_reported_at_announcement",
+        "source_id": "airtel-spam",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2025-07-16",
+        "state": "documented_progress",
+        "stage": "partial_progress_documented",
+        "source_id": "airtel-report",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "260df5953454ea32",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "partial_progress_documented",
+    "history": [
+      {
+        "date": "2024-09-25",
+        "state": "outcome_reported_at_announcement",
+        "source_id": "airtel-spam",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2025-07-16",
+        "state": "documented_progress",
+        "stage": "partial_progress_documented",
+        "source_id": "airtel-report",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "bededfe7b2ffc9d8",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2024-10-09",
+        "state": "announced",
+        "source_id": "infy-msft-expand",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "0d7f80c443e835ad",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "implementation_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-10-09",
+        "state": "implementation_reported_at_announcement",
+        "source_id": "infy-msft-expand",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "5f728b96bc3c9de0",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-10-18",
+        "state": "completion_reported_at_announcement",
+        "source_id": "persistent-sasva2",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "3e4aa2dd578f2f66",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2024-10-24",
+        "state": "completion_reported_at_announcement",
+        "source_id": "tcs-nvidia-unit",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "8a52eaacaa695fe9",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "outcome_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-07-16",
+        "state": "outcome_reported_at_announcement",
+        "source_id": "airtel-report",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "c225c19eb94ddb3f",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "outcome_reported_at_announcement",
+    "history": [
+      {
+        "date": "2026-01-12",
+        "state": "outcome_reported_at_announcement",
+        "source_id": "tcs-q3-fy26",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "c14bc1c5e86ee7af",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2026-04-01",
+        "state": "completion_reported_at_announcement",
+        "source_id": "hcl-force2",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "d0d69e89582681dc",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-01-03",
+        "state": "announced",
+        "source_id": "hdfc-microsoft",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "fc4356951d36ba49",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2023-01-03",
+        "state": "announced",
+        "source_id": "hdfc-microsoft",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "691cb450a790e083",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2025-03-19",
+        "state": "announced",
+        "source_id": "wipro-nvidia-2025",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "96603e540e32c0a6",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2025-03-19",
+        "state": "announced",
+        "source_id": "wipro-nvidia-2025",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "e8cb930e0a1b1c68",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2025-03-19",
+        "state": "announced",
+        "source_id": "wipro-nvidia-2025",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 3,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "1b173512aad0a3d1",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "outcome_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-04-24",
+        "state": "outcome_reported_at_announcement",
+        "source_id": "techm-ai-right",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "835079763a4a82e9",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2025-04-24",
+        "state": "announced",
+        "source_id": "techm-ai-right",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "4adb6994fb88b221",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2025-07-24",
+        "state": "completion_reported_at_announcement",
+        "source_id": "techm-orion",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2025-09-23",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "techm-orion-marketplace",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "4383fc797d3e6025",
+    "as_of": "2026-12-01",
+    "state": "documented_progress",
+    "lifecycle_stage": "operational_deployment_documented",
+    "history": [
+      {
+        "date": "2025-07-24",
+        "state": "completion_reported_at_announcement",
+        "source_id": "techm-orion",
+        "reason": "State reported in the initial source."
+      },
+      {
+        "date": "2025-09-23",
+        "state": "documented_progress",
+        "stage": "operational_deployment_documented",
+        "source_id": "techm-orion-marketplace",
+        "reason": "The issuer or counterparty describes a related action. Fulfilment remains unresolved without a matching deliverable, scope and observation period."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "f07f5986902cd4c7",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-08-13",
+        "state": "completion_reported_at_announcement",
+        "source_id": "wipro-gcloud-2025",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 2,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "bb7420c964837cba",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-09-23",
+        "state": "completion_reported_at_announcement",
+        "source_id": "techm-orion-marketplace",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "c4c35a21423d5e25",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-09-23",
+        "state": "completion_reported_at_announcement",
+        "source_id": "techm-orion-marketplace",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "a28383288a755bea",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2025-12-01",
+        "state": "announced",
+        "source_id": "coforge-quasar-2025",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "b750fb9ecd2f5bd7",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "outcome_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-12-01",
+        "state": "outcome_reported_at_announcement",
+        "source_id": "coforge-quasar-2025",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "c93788895a26ebd8",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2025-12-16",
+        "state": "completion_reported_at_announcement",
+        "source_id": "coforge-data-cosmos",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "fbfa8cf5743f771c",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2026-05-28",
+        "state": "announced",
+        "source_id": "wipro-servicenow-2026",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 1,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "f805b8848e16aed9",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2026-08-27",
+        "state": "announced",
+        "source_id": "wipro-gcloud-2026",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "ed7c3a620bc649be",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "announced",
+    "history": [
+      {
+        "date": "2026-08-27",
+        "state": "announced",
+        "source_id": "wipro-gcloud-2026",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  },
+  {
+    "claim_id": "134fc8c11f18210d",
+    "as_of": "2026-12-01",
+    "state": "insufficient_follow_up_evidence",
+    "lifecycle_stage": "completion_reported_at_announcement",
+    "history": [
+      {
+        "date": "2026-08-27",
+        "state": "completion_reported_at_announcement",
+        "source_id": "wipro-gcloud-2026",
+        "reason": "State reported in the initial source."
+      }
+    ],
+    "follow_up_count": 0,
+    "fulfilment_ratio": "Not measurable from available disclosures",
+    "scope": "archived corpus",
+    "verified_fulfilment": false
+  }
+]

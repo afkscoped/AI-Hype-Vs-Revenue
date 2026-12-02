@@ -42,6 +42,9 @@ export function Notice({ children, error = false }: { children: ReactNode; error
 export function Tag({ children, kind = '' }: { children: ReactNode; kind?: string }) {
   return <span className={'tag ' + kind}>{children}</span>;
 }
+export function Explain({ title = 'How this result is produced', children }: { title?: string; children: ReactNode }) {
+  return <details className="explain"><summary>{title}</summary><div>{children}</div></details>;
+}
 export function ClaimBlock({ claim, score }: { claim: Claim; score?: Score }) {
   return <article className="claim">
     <div className="cluster"><Tag>{human(claim.type)}</Tag><Tag>{human(claim.modality)}</Tag>{score && <Tag kind="positive">DQI {score.dqi}</Tag>}</div>
@@ -49,6 +52,7 @@ export function ClaimBlock({ claim, score }: { claim: Claim; score?: Score }) {
     <div className="muted">Excerpt characters {claim.start}–{claim.end}{claim.page && ' · PDF page ' + claim.page}{claim.metric && ' · ' + human(claim.metric)}</div>
     {claim.quantities.length > 0 && <dl className="quantity-list">{claim.quantities.map((item, i) =>
       <div key={i}><dt>{item.literal}</dt><dd>{human(item.comparator)} {item.currency ?? ''} {item.normalized.toLocaleString('en-IN')}</dd></div>)}</dl>}
+    <Explain title="Why this text was extracted as a claim"><p>This rule-based extractor found AI-related language and classified the quoted text as <strong>{human(claim.type)}</strong> with <strong>{human(claim.modality)}</strong> modality. {claim.metric ? `It also detected the ${human(claim.metric)} metric.` : 'No specific financial or operating metric was detected.'}</p></Explain>
     {score && <details><summary>Why these scores?</summary><dl className="checks">{Object.entries(score.dimensions).map(([label, value]) =>
       <div key={label}><dt>{human(label)} · {value}/4</dt><dd>{score.explanations[label]}</dd></div>)}</dl></details>}
   </article>;

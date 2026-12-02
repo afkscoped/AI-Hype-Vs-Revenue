@@ -10,6 +10,7 @@
 | `lifecycles.*` | Claim and cutoff | Source-reported initial state, dated progress links, terminal state at archived cutoff |
 | `event_cars.*` | Company announcement by `id` | Publication day, assigned session, benchmark model, CAR windows, event-day volume ratio, overlap and corporate-action flags |
 | `event_returns.*` | Event ID and relative trading day | Actual stock and benchmark returns, fitted expected return, AR, cumulative AR from day −10 and volume ratio |
+| `event_aar.*` | Cross-event daily aggregation | Trading day, average abnormal return, cumulative average abnormal return, bootstrap interval and reference diagnostics |
 | `benchmark_cases.*` | Method and curated query source | Relevant source, rank, dated cutoff, complete ranked IDs, case rationale |
 | `exclusions.*` | Identified issue | Affected record, window or reason |
 | `market_provenance.*` | Source file | Request URL, retrieval time, raw bytes, SHA-256 |
