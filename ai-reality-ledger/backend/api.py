@@ -21,7 +21,7 @@ from .verification import lifecycle, neighborhood, retrieve
 
 app = FastAPI(title="AI Reality Ledger", version="2.0", description="Local research snapshot, verification lab, econometrics, and human review API.")
 app.add_middleware(
-    CORSMiddleware, allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    CORSMiddleware, allow_origin_regex=r"http://(localhost|127\.0\.0\.1):\d+",  # local dashboard on any port
     allow_methods=["GET", "POST"], allow_headers=["content-type"],
 )
 EXPORTS = {

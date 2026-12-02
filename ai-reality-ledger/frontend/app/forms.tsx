@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import type { Claim, Score } from './types';
 import { ClaimBlock, human, Notice, Panel, request, Tag, useData } from './shared';
@@ -17,6 +17,9 @@ export function Analyzer({ cutoff }: { cutoff: string }) {
   const characters = useMemo(() => Array.from(result?.text ?? ''), [result]);
   const highlight = result?.claims.find(claim => claim.id === active) ?? result?.claims[0];
   const [pending, setPending] = useState(false);
+  const form = useRef<HTMLFormElement>(null);
+  // Analyze the prefilled demo disclosure once on load so the page opens with example output.
+  useEffect(() => { form.current?.requestSubmit(); }, []);
   async function analyze(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const body = new FormData(event.currentTarget);
@@ -31,7 +34,7 @@ export function Analyzer({ cutoff }: { cutoff: string }) {
   }
   return <div className="dual top">
     <Panel title="Import a disclosure" note="PDF with a text layer, HTML, CSV, JSON, DOCX or UTF-8 text, up to 5 MiB.">
-      <form onSubmit={analyze} className="form">
+      <form ref={form} onSubmit={analyze} className="form">
         <label>Issuer<input name="issuer" required maxLength={160} defaultValue="Demo issuer (synthetic example)" /></label>
         <div className="dual"><label>NSE ticker<input name="ticker" defaultValue="LOCAL" required /></label>
         <label>Publication date<input name="publication" type="date" defaultValue={cutoff} required /></label></div>
