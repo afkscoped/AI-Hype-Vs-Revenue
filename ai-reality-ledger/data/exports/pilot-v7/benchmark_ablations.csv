@@ -1,0 +1,10 @@
+variant,n,recall_at_1,recall_at_3,mrr_at_8,latency_ms
+Full proposed system,10,0.9,1.0,0.95,156.65
+Without temporal filtering,10,0.9,1.0,0.95,70.88
+Without entity matching,10,1.0,1.0,1.0,125.6
+Without numerical checking,10,0.9,1.0,0.95,57.45
+Without metric checking,10,0.9,1.0,0.95,53.3
+Without BM25 lexical,10,1.0,1.0,1.0,48.78
+Without dense LSA semantic,10,0.9,1.0,0.95,24.69
+Without cross-feature reranker,10,0.9,1.0,0.95,47.99
+Without abstention guard,10,0.9,1.0,0.95,49.76

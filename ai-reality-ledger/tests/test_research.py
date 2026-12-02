@@ -152,7 +152,7 @@ def test_corporate_action_does_not_become_abnormal_return():
     assert "split" in flags[days[1]]
 
 
-@pytest.mark.parametrize("snapshot", ["pilot-v2", "pilot-v3"])
+@pytest.mark.parametrize("snapshot", ["pilot-v2", "pilot-v3", "pilot-v7"])
 def test_sealed_outputs_and_aggregate(snapshot):
     root = snapshot_path(snapshot)
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
@@ -160,6 +160,8 @@ def test_sealed_outputs_and_aggregate(snapshot):
     assert summary["synthetic_in_empirical_corpus"] == 0
     assert summary["independent_annotations"] == 0
     for filename, expected in manifest["output_sha256"].items():
+        if filename.endswith(".sqlite3") and not (root / filename).exists():
+            continue  # *.sqlite3 is git-ignored, so a fresh clone does not have it
         assert digest((root / filename).read_bytes()) == expected
     frame = pd.read_csv(root / "event_cars.csv")
     results = json.loads((root / "financial_events.json").read_text(encoding="utf-8"))
@@ -185,6 +187,17 @@ def test_pilot_v5_exports_daily_aggregate_and_reference_diagnostics():
     assert finance["dependence"]["unique_firms"] == finance["firms"]
 
 
+def test_pilot_v7_robust_inference_matches_v6_cars():
+    v6 = json.loads((snapshot_path("pilot-v6") / "summary.json").read_text(encoding="utf-8"))["finance"]
+    v7 = json.loads((snapshot_path("pilot-v7") / "summary.json").read_text(encoding="utf-8"))["finance"]
+    # Same events and market model: CARs unchanged, only the inference is corrected.
+    assert v7["windows"]["primary"]["mean"] == pytest.approx(v6["windows"]["primary"]["mean"])
+    robust = v7["robust"]
+    assert 0 < robust["mean_residual_correlation"] < 1 and robust["correlation_pairs"] > 0
+    assert robust["sector_peer_model"]["primary"]["n"] > 0
+    assert robust["power_primary"]["required_n"]["0.0050"] > robust["power_primary"]["n"]
+
+
 def test_pilot_v6_full_pipeline_artifacts_and_integrity():
     import sqlite3
     root = snapshot_path("pilot-v6")
@@ -199,10 +212,11 @@ def test_pilot_v6_full_pipeline_artifacts_and_integrity():
     assert summary["finance"]["regression"]["models"]
     assert summary["finance"]["windows"]["primary"]["bmp_p"] is not None
     assert summary["finance"]["windows"]["primary"]["holm_adjusted_p"] is not None
-    assert (root / "ledger.sqlite3").is_file()
-    with sqlite3.connect(root / "ledger.sqlite3") as db:
-        tables = {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-        assert {"companies", "documents", "claims", "disclosure_scores", "company_credibility_snapshots", "event_study_results"}.issubset(tables)
-        assert db.execute("SELECT COUNT(*) FROM claims").fetchone()[0] == summary["claims"]
+    # *.sqlite3 is git-ignored: the database exists only where the pipeline ran, not in a fresh clone.
+    if (root / "ledger.sqlite3").is_file():
+        with sqlite3.connect(root / "ledger.sqlite3") as db:
+            tables = {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+            assert {"companies", "documents", "claims", "disclosure_scores", "company_credibility_snapshots", "event_study_results"}.issubset(tables)
+            assert db.execute("SELECT COUNT(*) FROM claims").fetchone()[0] == summary["claims"]
     assert document_text(b'{"a": "AI platform"}', "sample.json") == [(None, '{"a": "AI platform"}')]
     assert document_text(b"col1,col2\nAI,launch\n", "sample.csv") == [(None, "col1 col2 AI launch")]

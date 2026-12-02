@@ -1,0 +1,61 @@
+model,event,positive,cutoff,reason,rank,results,status
+Unfiltered BM25,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft"", ""ltim-canvas"", ""tatacomm-nvidia"", ""coforge-quasar"", ""hdfc-microsoft"", ""wipro-ai360"", ""jio-nvidia"", ""tcs-nvidia""]",evaluated
+Unfiltered BM25,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,2,"[""techm-ibm"", ""infy-msft-expand"", ""infy-topaz"", ""hdfc-microsoft"", ""hcl-foundry"", ""mphasis-doc"", ""ltim-canvas"", ""jio-nvidia""]",evaluated
+Unfiltered BM25,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,6,"[""hcl-foundry"", ""wipro-lab45"", ""wipro-ibm"", ""mphasis-doc"", ""persistent-sasva"", ""hcl-gemini"", ""wipro-ai360"", ""techm-ibm""]",evaluated
+Unfiltered BM25,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,2,"[""wipro-ibm"", ""wipro-lab45"", ""persistent-sasva"", ""persistent-sasva2"", ""hcl-force"", ""hcl-foundry"", ""mphasis-doc"", ""infy-msft-expand""]",evaluated
+Unfiltered BM25,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""jio-nvidia"", ""tatacomm-nvidia"", ""hdfc-microsoft"", ""infy-topaz"", ""infy-msft-expand"", ""tcs-wisdomnext"", ""techm-ibm""]",evaluated
+Unfiltered BM25,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2"", ""wipro-ai360"", ""wipro-lab45"", ""wipro-ibm"", ""hcl-force"", ""hcl-foundry"", ""mphasis-doc"", ""infy-msft-expand""]",evaluated
+Unfiltered BM25,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report"", ""hdfc-microsoft"", ""infy-topaz"", ""mphasis-doc"", ""jio-nvidia"", ""tatacomm-nvidia"", ""ltim-canvas"", ""hcl-gemini""]",evaluated
+Unfiltered BM25,techm-orion,techm-orion-marketplace,2025-12-31,Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.,2,"[""mphasis-doc"", ""techm-orion-marketplace"", ""techm-ai-right"", ""persistent-sasva2"", ""wipro-lab45"", ""wipro-ibm"", ""coforge-quasar-2025"", ""hcl-force""]",evaluated
+Unfiltered BM25,coforge-quasar,coforge-quasar-2025,2025-12-31,Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.,1,"[""coforge-quasar-2025"", ""tcs-wisdomnext"", ""ltim-canvas"", ""coforge-data-cosmos"", ""hdfc-microsoft"", ""jio-nvidia"", ""wipro-ai360"", ""hcl-foundry""]",evaluated
+Unfiltered BM25,wipro-gcloud-2025,wipro-gcloud-2026,2026-09-30,Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.,2,"[""techm-orion"", ""wipro-gcloud-2026"", ""wipro-servicenow-2026"", ""wipro-ibm"", ""coforge-quasar-2025"", ""techm-ai-right"", ""ltim-canvas"", ""infy-msft-expand""]",evaluated
+As-of BM25,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+As-of BM25,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+As-of BM25,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+As-of BM25,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,1,"[""wipro-lab45"", ""wipro-ibm""]",evaluated
+As-of BM25,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+As-of BM25,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+As-of BM25,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+As-of BM25,techm-orion,techm-orion-marketplace,2025-12-31,Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.,1,"[""techm-orion-marketplace""]",evaluated
+As-of BM25,coforge-quasar,coforge-quasar-2025,2025-12-31,Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.,1,"[""coforge-quasar-2025"", ""coforge-data-cosmos""]",evaluated
+As-of BM25,wipro-gcloud-2025,wipro-gcloud-2026,2026-09-30,Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.,2,"[""wipro-servicenow-2026"", ""wipro-gcloud-2026""]",evaluated
+As-of char TF-IDF,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+As-of char TF-IDF,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+As-of char TF-IDF,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+As-of char TF-IDF,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,2,"[""wipro-ibm"", ""wipro-lab45""]",evaluated
+As-of char TF-IDF,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+As-of char TF-IDF,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+As-of char TF-IDF,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+As-of char TF-IDF,techm-orion,techm-orion-marketplace,2025-12-31,Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.,1,"[""techm-orion-marketplace""]",evaluated
+As-of char TF-IDF,coforge-quasar,coforge-quasar-2025,2025-12-31,Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.,1,"[""coforge-quasar-2025"", ""coforge-data-cosmos""]",evaluated
+As-of char TF-IDF,wipro-gcloud-2025,wipro-gcloud-2026,2026-09-30,Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.,1,"[""wipro-gcloud-2026"", ""wipro-servicenow-2026""]",evaluated
+As-of dense LSA (RAG),infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+As-of dense LSA (RAG),infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+As-of dense LSA (RAG),hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+As-of dense LSA (RAG),wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,2,"[""wipro-ibm"", ""wipro-lab45""]",evaluated
+As-of dense LSA (RAG),tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+As-of dense LSA (RAG),persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+As-of dense LSA (RAG),airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+As-of dense LSA (RAG),techm-orion,techm-orion-marketplace,2025-12-31,Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.,1,"[""techm-orion-marketplace""]",evaluated
+As-of dense LSA (RAG),coforge-quasar,coforge-quasar-2025,2025-12-31,Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.,1,"[""coforge-quasar-2025"", ""coforge-data-cosmos""]",evaluated
+As-of dense LSA (RAG),wipro-gcloud-2025,wipro-gcloud-2026,2026-09-30,Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.,1,"[""wipro-gcloud-2026"", ""wipro-servicenow-2026""]",evaluated
+As-of RRF fusion,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+As-of RRF fusion,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+As-of RRF fusion,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,1,"[""hcl-gemini"", ""hcl-foundry""]",evaluated
+As-of RRF fusion,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,1,"[""wipro-lab45"", ""wipro-ibm""]",evaluated
+As-of RRF fusion,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+As-of RRF fusion,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+As-of RRF fusion,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+As-of RRF fusion,techm-orion,techm-orion-marketplace,2025-12-31,Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.,1,"[""techm-orion-marketplace""]",evaluated
+As-of RRF fusion,coforge-quasar,coforge-quasar-2025,2025-12-31,Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.,1,"[""coforge-quasar-2025"", ""coforge-data-cosmos""]",evaluated
+As-of RRF fusion,wipro-gcloud-2025,wipro-gcloud-2026,2026-09-30,Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.,1,"[""wipro-gcloud-2026"", ""wipro-servicenow-2026""]",evaluated
+Temporal hybrid,infy-topaz,infy-msft,2023-12-31,Topaz uses Microsoft's OpenAI and Cognitive Services.,1,"[""infy-msft""]",evaluated
+Temporal hybrid,infy-msft,infy-msft-expand,2024-12-31,Issuer identifies a later expansion and a supplier role.,1,"[""infy-msft-expand""]",evaluated
+Temporal hybrid,hcl-force,hcl-gemini,2024-12-31,Issuer identifies AI Force integration with Gemini.,2,"[""hcl-foundry"", ""hcl-gemini""]",evaluated
+Temporal hybrid,wipro-ai360,wipro-lab45,2024-12-31,The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.,1,"[""wipro-lab45"", ""wipro-ibm""]",evaluated
+Temporal hybrid,tcs-nvidia,tcs-nvidia-unit,2024-12-31,TCS reports a related business-unit development. This does not substantiate the original upskilling target.,1,"[""tcs-nvidia-unit"", ""tcs-wisdomnext""]",evaluated
+Temporal hybrid,persistent-sasva,persistent-sasva2,2024-12-31,The issuer reports the named platform version 2.0.,1,"[""persistent-sasva2""]",evaluated
+Temporal hybrid,airtel-spam,airtel-report,2025-08-01,The annual report supplies an elapsed-period count for the named spam detection system.,1,"[""airtel-report""]",evaluated
+Temporal hybrid,techm-orion,techm-orion-marketplace,2025-12-31,Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.,1,"[""techm-orion-marketplace""]",evaluated
+Temporal hybrid,coforge-quasar,coforge-quasar-2025,2025-12-31,Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.,1,"[""coforge-quasar-2025"", ""coforge-data-cosmos""]",evaluated
+Temporal hybrid,wipro-gcloud-2025,wipro-gcloud-2026,2026-09-30,Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.,1,"[""wipro-gcloud-2026"", ""wipro-servicenow-2026""]",evaluated

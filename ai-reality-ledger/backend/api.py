@@ -55,7 +55,7 @@ MAX_UPLOAD = 5 * 1024 * 1024
 
 
 def active_snapshot() -> str:
-    return os.environ.get("LEDGER_SNAPSHOT", "pilot-v6")
+    return os.environ.get("LEDGER_SNAPSHOT", "pilot-v7")
 
 
 @lru_cache

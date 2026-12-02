@@ -136,19 +136,42 @@ def _populate_sqlite(db_path: Path, snapshot: str, documents, events, claims, sc
                        (snapshot, "retrieval_probe", res["model"], "curated_probes", json.dumps(res), "provisional_curated"))
 
 
+def market_fingerprint(path, as_of):
+    """Hash the market content the analysis can use, independent of download formatting."""
+    if path.name == "nifty50.csv":
+        frame = pd.read_csv(path, usecols=["Date", "Close"], dtype={"Date": str})
+        return digest(frame[frame["Date"] <= as_of].sort_values("Date").to_csv(index=False).encode())
+    data = json.loads(path.read_bytes())["data"]
+    if path.name.endswith(".ohlcv.json"):
+        keep = ("date", "close", "prev_close", "volume")
+        rows = sorted(tuple(r.get(k) for k in keep) for r in data if r["date"] <= as_of)
+    else:
+        keep = ("exchange", "ex_date", "type")
+        rows = sorted({tuple(str(r.get(k)) for k in keep) for r in data
+                       if r.get("exchange") == "NSE" and r.get("ex_date") and r["ex_date"] <= as_of})
+    return digest(json.dumps(rows, separators=(",", ":")).encode())
+
+
 def run(path=DEFAULT_CONFIG, market=DEFAULT_MARKET, snapshot=None):
     config = yaml.safe_load(path.read_text(encoding="utf-8"))
     snapshot = snapshot or config["snapshot"]
     output = snapshot_path(snapshot)
     output.mkdir(parents=True, exist_ok=True)
-    source_rows = json.loads(CORPUS.read_text(encoding="utf-8-sig"))
+    corpus_path = ROOT / config["corpus"] if config.get("corpus") else CORPUS
+    source_rows = json.loads(corpus_path.read_text(encoding="utf-8-sig"))
     tickers = {row["ticker"] for row in source_rows if row["role"] == "announcement"}
+    tickers |= {t for group in config.get("sector_peers", {}).values() for t in group}
     market_manifest = market / "manifest.csv"
-    raw_files = sorted(p for p in market.glob("*") if p.name in {"nifty50.csv", "manifest.csv"} or
+    raw_files = sorted(p for p in market.glob("*") if p.name == "nifty50.csv" or
                        (p.name.split(".")[0] in tickers and p.name.endswith((".ohlcv.json", ".actions.json"))))
     scripts = [Path(__file__).with_name(name) for name in
-               ("corpus.py", "nlp.py", "verification.py", "finance.py", "evaluation.py", "reporting.py", "pipeline.py")]
-    inputs = {p.name: digest(p.read_bytes()) for p in [path, CORPUS, CASES, *raw_files, *scripts]}
+               ("corpus.py", "nlp.py", "verification.py", "finance.py", "inference.py", "evaluation.py",
+                "reporting.py", "pipeline.py")]
+    # Text inputs are hashed after line-ending normalisation so Windows and Unix checkouts agree.
+    # Market files are hashed as canonical content up to the as-of date, so a fresh download of the
+    # same history verifies even when the provider appends later rows or reformats the file.
+    inputs = {p.name: digest(p.read_bytes().replace(b"\r\n", b"\n")) for p in [path, corpus_path, CASES, *scripts]}
+    inputs |= {p.name: market_fingerprint(p, config["as_of"]) for p in raw_files}
     manifest = output / "manifest.json"
     if manifest.exists():
         sealed = json.loads(manifest.read_text(encoding="utf-8"))
@@ -163,7 +186,7 @@ def run(path=DEFAULT_CONFIG, market=DEFAULT_MARKET, snapshot=None):
         pass
     try:
         cutoff = date.fromisoformat(config["as_of"])
-        documents, exclusions = load_corpus(CORPUS, cutoff)
+        documents, exclusions = load_corpus(corpus_path, cutoff)
         exclusions.extend(near_duplicates(documents))
         claims, scores, events = [], [], []
         for document in documents:
@@ -198,6 +221,7 @@ def run(path=DEFAULT_CONFIG, market=DEFAULT_MARKET, snapshot=None):
         finances, finance_exclusions = analyze(events, market, config)
         exclusions.extend(finance_exclusions)
         financial_summary = summarize(finances, config)
+        finances = [{k: v for k, v in row.items() if not k.startswith("_")} for row in finances]
         credibility = historical_credibility(events, claims, lifecycles, config["as_of"])
         gap_rows = reality_gap(events, lifecycles)
         graph_data = graph(documents, claims, evidence, finances)
@@ -207,8 +231,9 @@ def run(path=DEFAULT_CONFIG, market=DEFAULT_MARKET, snapshot=None):
             with market_manifest.open(encoding="utf-8", newline="") as stream:
                 references = [r for r in csv.DictReader(stream) if r["file"] in inputs]
         for record in references:
-            if record["file"] in inputs and record["sha256"] != inputs[record["file"]]:
+            if digest((market / record["file"]).read_bytes()) != record["sha256"]:
                 raise ValueError(f"Market manifest hash mismatch for {record['file']}")
+            record["content_sha256"] = inputs[record["file"]]
         progress = Counter(row["state"] for row in lifecycles)
         gen_figs = figures(output, events, finances, financial_summary, experiment, lifecycles)
         summary = {"snapshot": snapshot, "as_of": config["as_of"], "companies": len({d["ticker"] for d in documents}),

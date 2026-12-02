@@ -12,6 +12,8 @@ import statsmodels.api as sm
 from scipy import stats
 from statsmodels.stats.outliers_influence import variance_inflation_factor
 
+from .inference import average_residual_correlation, corrado_rank, power, standardized_car, window_tests
+
 IT_SECTORS = {"IT services"}
 
 
@@ -29,19 +31,26 @@ def calendar_day(sessions, publication, published_at=None, next_day=False, close
     return pos if pos < len(sessions) else None
 
 
-def market_model(stock, benchmark, minimum):
+def market_model(stock, benchmark, minimum, factor=None):
+    """OLS market model; ``factor`` adds a second regressor (for example a sector peer index)."""
     stock, benchmark = np.asarray(stock, dtype=float), np.asarray(benchmark, dtype=float)
     mask = np.isfinite(stock) & np.isfinite(benchmark)
+    if factor is not None:
+        factor = np.asarray(factor, dtype=float)
+        mask &= np.isfinite(factor)
     if mask.sum() < minimum or np.std(benchmark[mask]) < 1e-12:
         return None
-    design = np.column_stack([np.ones(mask.sum()), benchmark[mask]])
-    alpha, beta = np.linalg.lstsq(design, stock[mask], rcond=None)[0]
-    residuals = stock[mask] - (alpha + beta * benchmark[mask])
-    return {"alpha": float(alpha), "beta": float(beta), "estimation_n": int(mask.sum()),
-            "residual_sigma": float(np.std(residuals, ddof=2)),
+    columns = [np.ones(mask.sum()), benchmark[mask]] + ([factor[mask]] if factor is not None else [])
+    design = np.column_stack(columns)
+    coefficients = np.linalg.lstsq(design, stock[mask], rcond=None)[0]
+    alpha, beta = coefficients[0], coefficients[1]
+    residuals = stock[mask] - design @ coefficients
+    extra = {"beta_peer": float(coefficients[2])} if factor is not None else {}
+    return {"alpha": float(alpha), "beta": float(beta), **extra, "estimation_n": int(mask.sum()),
+            "residual_sigma": float(np.std(residuals, ddof=len(columns))),
             "stock_volatility": float(np.std(stock[mask], ddof=1)),
             "zero_return_fraction": float(np.mean(stock[mask] == 0)),
-            "estimation_residuals": residuals}
+            "estimation_residuals": residuals, "estimation_mask": mask}
 
 
 def complete_car(abnormal, first, last):
@@ -75,16 +84,20 @@ def paired_prices(frame, benchmark, actions, sessions):
     return stock.to_numpy(), index.to_numpy(), volume.to_numpy(), flagged
 
 
-def event_fit(event, event_pos, sessions, stock, index, volume, config, flags, est_override=None):
+def event_fit(event, event_pos, sessions, stock, index, volume, config, flags, est_override=None, peer=None):
     start, end = est_override or config["estimation"]
     left, right = max(0, event_pos + start), event_pos + end + 1
     if right <= left:
         return None
-    model = market_model(stock[left:right], index[left:right], config["min_estimation"])
+    model = market_model(stock[left:right], index[left:right], config["min_estimation"],
+                         None if peer is None else peer[left:right])
     if model is None:
         return None
     est_residuals = model.pop("estimation_residuals")
+    est_mask = model.pop("estimation_mask")
     expected = model["alpha"] + model["beta"] * index
+    if peer is not None:
+        expected = expected + model["beta_peer"] * peer
     abnormal = stock - expected
     vols = volume[left:right]
     valid_volumes = vols[np.isfinite(vols)]
@@ -96,50 +109,23 @@ def event_fit(event, event_pos, sessions, stock, index, volume, config, flags, e
     windows = {key: complete_car(abnormal, event_pos + a, event_pos + b)
                for key, (a, b) in config["windows"].items()}
 
-    # Standardized CAR for BMP / Kolari-Pynnonen tests (Patell standardization using market model forecast error)
-    scar = {}
-    est_mkt = index[left:right]
-    est_mkt = est_mkt[np.isfinite(est_mkt)]
-    mkt_mean = float(np.mean(est_mkt)) if len(est_mkt) else 0.0
-    mkt_ss = float(np.sum((est_mkt - mkt_mean) ** 2)) if len(est_mkt) else 1.0
-    sigma = model["residual_sigma"]
-    for key, (a, b) in config["windows"].items():
-        car_val = windows[key]
-        if car_val is None or sigma <= 1e-12:
-            scar[key] = None
-            continue
-        w_idx = np.arange(event_pos + a, event_pos + b + 1)
-        w_mkt = index[w_idx]
-        w_len = b - a + 1
-        cf = np.sum(1.0 + 1.0 / model["estimation_n"] + ((w_mkt - mkt_mean) ** 2) / max(1e-12, mkt_ss))
-        se = sigma * np.sqrt(max(1e-12, cf))
-        scar[key] = float(car_val / se) if np.isfinite(se) and se > 0 else None
-
-    # Corrado rank within estimation + event window for primary [-1, +1]
-    pa, pb = config["windows"]["primary"]
-    rank_slice_left = max(0, event_pos + start)
-    rank_slice_right = min(len(abnormal), event_pos + pb + 1)
-    combined_ar = abnormal[rank_slice_left:rank_slice_right]
-    valid_mask = np.isfinite(combined_ar)
-    corrado_ranks = None
-    if valid_mask.sum() >= 30 and np.isfinite(abnormal[event_pos + pa:event_pos + pb + 1]).all():
-        ranks = stats.rankdata(combined_ar[valid_mask])
-        n_rank = len(ranks)
-        # Map event window positions into combined_ar
-        ev_ranks = []
-        valid_positions = np.where(valid_mask)[0] + rank_slice_left
-        pos_to_rank = {int(p): float(r / (n_rank + 1.0) - 0.5) for p, r in zip(valid_positions, ranks)}
-        for pos in range(event_pos + pa, event_pos + pb + 1):
-            if pos in pos_to_rank:
-                ev_ranks.append(pos_to_rank[pos])
-        if len(ev_ranks) == (pb - pa + 1):
-            corrado_ranks = float(np.mean(ev_ranks))
-
     path = []
     path_first, path_last = config["windows"]["path"]
 
     def value(number):
         return float(number) if np.isfinite(number) else None
+
+    # Per-event abnormal-return series and estimation residuals for backend/inference.py. The Patell
+    # standardisation uses the full multi-day forecast-error variance
+    # sigma^2 [L + L^2/T + (sum_w (Rm - mean Rm))^2 / Sxx], including the cross-day terms.
+    estimation_dates = [sessions[left + i] for i in np.flatnonzero(est_mask)]
+    series = [{"offset": i - event_pos, "date": sessions[i], "ar": value(abnormal[i]), "rm": value(index[i])}
+              for i in range(left, min(len(sessions), event_pos + path_last + 1))]
+    inference = {"event_date": sessions[event_pos], "sigma": model["residual_sigma"], "series": series,
+                 "estimation": {"dates": estimation_dates, "residuals": est_residuals.tolist(),
+                                "rm": index[left:right][est_mask].tolist()}}
+    scar = {key: standardized_car(inference, a, b) if windows[key] is not None and model["residual_sigma"] > 1e-12
+            else None for key, (a, b) in config["windows"].items()}
 
     for offset in range(path_first, path_last + 1):
         i = event_pos + offset
@@ -154,7 +140,7 @@ def event_fit(event, event_pos, sessions, stock, index, volume, config, flags, e
     std_log_vol = (float((np.log1p(volume[event_pos]) - log_vol_mean) / log_vol_sd)
                    if log_vol_mean is not None and log_vol_sd is not None and np.isfinite(volume[event_pos]) else None)
     return {"event_date": sessions[event_pos], **model, "windows": windows, "scar": scar,
-            "corrado_primary_rank": corrado_ranks, "path": path,
+            "path": path, "_inference": inference,
             "corporate_flags": [{"date": day, "types": sorted(flags[day])} for day in near if day in flags],
             "volume_ratio_day_zero": value(volume[event_pos] / vol_mean) if vol_mean else None,
             "std_log_volume_day_zero": std_log_vol,
@@ -194,13 +180,26 @@ def load_prices(path: Path, selected=None):
 
 def analyze(events, prices, config):
     selected = {event["ticker"] for event in events}
-    benchmark, equities, actions, exclusions = load_prices(prices, selected)
+    peer_groups = config.get("sector_peers", {})
+    peer_tickers = {t for group in peer_groups.values() for t in group}
+    benchmark, equities, actions, exclusions = load_prices(prices, selected | peer_tickers)
     if benchmark is None:
         return [], [{"id": event["id"], "reason": "market_data_unavailable"} for event in events]
     days = {day for symbol, frame in equities.items() if symbol in selected for day in frame["date"]}
     sessions = sorted(day for day in days.union(benchmark.index) if day <= config["as_of"])
     prepared = {symbol: paired_prices(rows, benchmark, actions.get(symbol, []), sessions)
-                for symbol, rows in equities.items() if symbol in selected}
+                for symbol, rows in equities.items() if symbol in selected | peer_tickers}
+
+    def peer_index(sector, symbol):
+        """Equal-weighted leave-one-out return of the issuer's sector peers (None below three peers)."""
+        members = [t for t in peer_groups.get(sector, []) if t != symbol and t in prepared]
+        if len(members) < 3:
+            return None, []
+        matrix = np.vstack([prepared[t][0] for t in members])
+        counts = np.isfinite(matrix).sum(axis=0)
+        with np.errstate(invalid="ignore"):
+            mean = np.where(counts >= 3, np.nansum(matrix, axis=0) / np.maximum(counts, 1), np.nan)
+        return mean, members
     missing_benchmark = sorted(days - set(benchmark.index))
     if missing_benchmark:
         exclusions.append({"id": "NIFTY 50", "reason": "benchmark_missing_on_stock_session",
@@ -226,6 +225,9 @@ def analyze(events, prices, config):
                      if not event.get("published_at") and alt_position is not None else None)
         if alternate:
             alternate.pop("_est_residuals", None)
+        peer, members = peer_index(event["sector"], symbol)
+        peer_fit = event_fit(event, position, sessions, stock, index, volume, config, flags, peer=peer) \
+            if peer is not None else None
         # Robustness: shorter estimation window [-120, -11] and placebo event at -30 trading days
         alt_est = event_fit(event, position, sessions, stock, index, volume, config, flags, est_override=[-120, -11])
         placebo_pos = max(0, position - 30) if position >= 165 else None
@@ -244,7 +246,12 @@ def analyze(events, prices, config):
                         "alternate_date": alternate["event_date"] if alternate else None,
                         "alternate_primary": alternate["windows"]["primary"] if alternate else None,
                         "alt_est_primary": alt_est["windows"]["primary"] if alt_est else None,
-                        "placebo_primary": placebo["windows"]["primary"] if placebo else None})
+                        "placebo_primary": placebo["windows"]["primary"] if placebo else None,
+                        "_alternate_inference": alternate["_inference"] if alternate else None,
+                        "peer_model": None if peer_fit is None else {
+                            "peers": members, "beta_market": peer_fit["beta"], "beta_peer": peer_fit["beta_peer"],
+                            "residual_sigma": peer_fit["residual_sigma"], "windows": peer_fit["windows"]},
+                        "_peer_inference": peer_fit["_inference"] if peer_fit else None})
     shared = Counter(row["event_date"] for row in results)
     for row in results:
         position = row["_position"]
@@ -330,6 +337,9 @@ def _fit_ols_spec(df: pd.DataFrame, predictors: list[str], name: str, min_events
 
 
 def summarize(results, config):
+    base_inference = [r["_inference"] for r in results if r.get("_inference")]
+    rbar, rbar_pairs = average_residual_correlation(base_inference)
+
     def distribution(values, stream=0, scar_values=None):
         values = [float(value) for value in values if value is not None and np.isfinite(value)]
         result = {"n": len(values), "mean": float(np.mean(values)) if values else None,
@@ -353,10 +363,12 @@ def summarize(results, config):
             if len(scars) > 2 and np.std(scars, ddof=1) > 1e-12:
                 bmp_z = float(np.mean(scars) / (np.std(scars, ddof=1) / np.sqrt(len(scars))))
                 result["bmp_p"] = float(2 * stats.t.sf(abs(bmp_z), df=len(scars) - 1))
-                # Kolari-Pynnonen cross-correlation adjustment proxy (r_bar conservative cluster adjustment)
-                adj_factor = np.sqrt(max(1.0, 1.0 + 0.05 * (len(scars) - 1)))
-                kp_z = bmp_z / adj_factor
-                result["kp_adjusted_p"] = float(2 * stats.t.sf(abs(kp_z), df=len(scars) - 1))
+                # Kolari-Pynnonen (2010): r_bar is the measured mean pairwise correlation of
+                # estimation-period residuals on shared calendar dates.
+                n_s = len(scars)
+                if 1 + (n_s - 1) * rbar > 0 and rbar < 1:
+                    kp_z = bmp_z * np.sqrt((1 - rbar) / (1 + (n_s - 1) * rbar))
+                    result["kp_adjusted_p"] = float(2 * stats.t.sf(abs(kp_z), df=n_s - 1))
         n_signed = sum(value != 0 for value in values)
         if n_signed:
             result["reference_sign_p"] = float(stats.binomtest(result["wins"], n_signed).pvalue)
@@ -395,12 +407,29 @@ def summarize(results, config):
             [row["windows"]["primary"] for row in primary_rows if row[key] == group], 300 + index)}
             for index, group in enumerate(sorted({r[key] for r in primary_rows}))]
 
-    # Corrado rank test on primary [-1, +1]
-    corrado_vals = [r.get("corrado_primary_rank") for r in primary_rows if r.get("corrado_primary_rank") is not None]
-    corrado_p = None
-    if len(corrado_vals) > 2 and np.std(corrado_vals, ddof=1) > 1e-12:
-        corrado_z = float(np.mean(corrado_vals) / (np.std(corrado_vals, ddof=1) / np.sqrt(len(corrado_vals))))
-        corrado_p = float(2 * stats.norm.sf(abs(corrado_z)))
+    # Corrado (1989) rank test on primary [-1, +1], multi-day form: the window sum of cross-sectional
+    # mean ranks scaled by the time-series SD of mean ranks over the combined estimation+event period.
+    pa, pb = config["windows"]["primary"]
+    corrado_p = corrado_rank([r["_inference"] for r in primary_rows], pa, pb)["p"]
+
+    robust_windows = config.get("robust_windows", ["primary"])
+    peer_inference = [r["_peer_inference"] for r in primary_rows if r.get("_peer_inference")]
+    next_inference = [r["_alternate_inference"] for r in primary_rows if r.get("_alternate_inference")]
+    robust = {
+        "market_model": {k: window_tests([r["_inference"] for r in primary_rows], *config["windows"][k])
+                         for k in robust_windows},
+        "next_session_mapping": {k: window_tests(next_inference, *config["windows"][k]) for k in robust_windows},
+        "sector_peer_model": {k: window_tests(peer_inference, *config["windows"][k]) for k in robust_windows},
+        "sector_peer_descriptive": {k: distribution([r["peer_model"]["windows"][k] for r in primary_rows
+                                                     if r.get("peer_model")], 700 + i)
+                                    for i, k in enumerate(robust_windows)},
+        "mean_residual_correlation": rbar, "correlation_pairs": rbar_pairs,
+        "power_primary": power(windows["primary"]["sd"], windows["primary"]["n"]),
+        "notes": "BMP with full multi-day Patell standardisation; Kolari-Pynnonen with measured mean residual "
+                 "correlation; Corrado multi-day rank test; Cowan generalised sign test; date-clustered t (G-1 df) "
+                 "and date-clustered sign-flip randomisation. Sector peer model adds an equal-weighted "
+                 "leave-one-out NIFTY IT constituent return as a second factor.",
+    }
 
     # Group comparison tests
     concrete = [r["windows"]["primary"] for r in primary_rows if r["category"] >= 4]
@@ -465,7 +494,7 @@ def summarize(results, config):
     return {"market_model": "OLS with intercept", "benchmark": config["benchmark"],
             "return_convention": "unadjusted close-to-close simple price returns, action discontinuities excluded",
             "estimation": config["estimation"], "windows": windows, "path": path, "aar_path": aar_path,
-            "groups": group_rows, "group_tests": group_tests, "corrado_primary_p": corrado_p,
+            "groups": group_rows, "group_tests": group_tests, "corrado_primary_p": corrado_p, "robust": robust,
             "sensitivity": sensitivity, "eligible_n": len(primary_rows), "firms": firms,
             "dates": dates, "clean_n": sum(r["clean_event"] for r in primary_rows),
             "estimand": "descriptive average over eligible convenience-sampled events",

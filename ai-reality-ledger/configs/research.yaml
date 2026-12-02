@@ -1,7 +1,7 @@
 study_start: '2022-01-01'
 study_end: '2026-09-30'
 as_of: '2026-12-01'
-snapshot: pilot-v6
+snapshot: pilot-v7
 timezone: Asia/Kolkata
 regular_close: '15:30:00'
 benchmark: NIFTY 50
@@ -20,3 +20,6 @@ windows:
 regression_min_events: 50
 regression_min_firms: 15
 seed: 271828
+robust_windows: [primary, day_zero, immediate, extended, drift]
+sector_peers:
+  IT services: [TCS, INFY, HCLTECH, WIPRO, TECHM, LTIM, PERSISTENT, COFORGE, MPHASIS, OFSS]

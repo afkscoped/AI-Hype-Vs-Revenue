@@ -1,0 +1,5475 @@
+{
+  "snapshot": "pilot-v7",
+  "as_of": "2026-12-01",
+  "companies": 13,
+  "documents": 34,
+  "announcements": 32,
+  "claims": 53,
+  "candidate_evidence": 79,
+  "documented_progress": 10,
+  "states": {
+    "insufficient_follow_up_evidence": 43,
+    "documented_progress": 10
+  },
+  "independent_annotations": 0,
+  "finance": {
+    "market_model": "OLS with intercept",
+    "benchmark": "NIFTY 50",
+    "return_convention": "unadjusted close-to-close simple price returns, action discontinuities excluded",
+    "estimation": [
+      -130,
+      -11
+    ],
+    "windows": {
+      "primary": {
+        "n": 31,
+        "mean": 0.00025543917484763707,
+        "median": -0.002204608687552328,
+        "sd": 0.029387276651082664,
+        "reference_interval": [
+          -0.010523900926338836,
+          0.011034779276034112
+        ],
+        "bootstrap_mean_interval": [
+          -0.009585812199226674,
+          0.010781257132446214
+        ],
+        "reference_t_p": 0.9617214509227822,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9768865816295147,
+        "bmp_p": 0.9976859053939369,
+        "kp_adjusted_p": 0.9994945119179358,
+        "holm_adjusted_p": 1.0,
+        "wins": 15
+      },
+      "day_zero": {
+        "n": 31,
+        "mean": 0.0008262235566521496,
+        "median": -0.0030054018014972414,
+        "sd": 0.021041277239101187,
+        "reference_interval": [
+          -0.006891779244919789,
+          0.008544226358224088
+        ],
+        "bootstrap_mean_interval": [
+          -0.005137771730922284,
+          0.009056990461891378
+        ],
+        "reference_t_p": 0.8284201462433154,
+        "reference_sign_p": 0.14961278438568115,
+        "reference_wilcoxon_p": 0.25557575561106205,
+        "bmp_p": 0.961149481280166,
+        "kp_adjusted_p": 0.9915101925660295,
+        "holm_adjusted_p": 1.0,
+        "wins": 11
+      },
+      "immediate": {
+        "n": 31,
+        "mean": 0.001084059228129694,
+        "median": 0.000942553622505303,
+        "sd": 0.025641668436868176,
+        "reference_interval": [
+          -0.008321380688082402,
+          0.01048949914434179
+        ],
+        "bootstrap_mean_interval": [
+          -0.007554510516487013,
+          0.010490111624578715
+        ],
+        "reference_t_p": 0.8155056923580215,
+        "reference_sign_p": 0.720100131817162,
+        "reference_wilcoxon_p": 0.9922946002334356,
+        "bmp_p": 0.8414910421426522,
+        "kp_adjusted_p": 0.9651444628008727,
+        "holm_adjusted_p": 1.0,
+        "wins": 17
+      },
+      "week": {
+        "n": 31,
+        "mean": 0.008690152128015332,
+        "median": 0.017247645607520026,
+        "sd": 0.04335136894640162,
+        "reference_interval": [
+          -0.007211258379448653,
+          0.02459156263547932
+        ],
+        "bootstrap_mean_interval": [
+          -0.00684215141629881,
+          0.024012653034810438
+        ],
+        "reference_t_p": 0.2732370702373856,
+        "reference_sign_p": 0.14961278438568115,
+        "reference_wilcoxon_p": 0.28106469474732876,
+        "bmp_p": 0.24638428373625954,
+        "kp_adjusted_p": 0.7979747420945329,
+        "holm_adjusted_p": 1.0,
+        "wins": 20
+      },
+      "extended": {
+        "n": 30,
+        "mean": 0.01024711438052316,
+        "median": 0.016567408934987933,
+        "sd": 0.06105967817504693,
+        "reference_interval": [
+          -0.01255294415851399,
+          0.03304717291956031
+        ],
+        "bootstrap_mean_interval": [
+          -0.011113130256867675,
+          0.03143105503451202
+        ],
+        "reference_t_p": 0.3655763465896996,
+        "reference_sign_p": 0.36159460805356514,
+        "reference_wilcoxon_p": 0.3284698575735092,
+        "bmp_p": 0.3663110036675354,
+        "kp_adjusted_p": 0.8400666021156677,
+        "holm_adjusted_p": 1.0,
+        "wins": 18
+      },
+      "lead": {
+        "n": 31,
+        "mean": 0.009541378971100176,
+        "median": 0.007411030019886786,
+        "sd": 0.047376252397130315,
+        "reference_interval": [
+          -0.007836370705119122,
+          0.026919128647319473
+        ],
+        "bootstrap_mean_interval": [
+          -0.007301655709019685,
+          0.025675156595635008
+        ],
+        "reference_t_p": 0.27104554935308783,
+        "reference_sign_p": 0.720100131817162,
+        "reference_wilcoxon_p": 0.1756664952263236,
+        "bmp_p": 0.3204338495652323,
+        "kp_adjusted_p": 0.8268310738505724,
+        "holm_adjusted_p": 1.0,
+        "wins": 17
+      },
+      "drift": {
+        "n": 29,
+        "mean": -0.02019399652667391,
+        "median": -0.013648071267212694,
+        "sd": 0.08117365691838303,
+        "reference_interval": [
+          -0.051070804296226686,
+          0.010682811242878863
+        ],
+        "bootstrap_mean_interval": [
+          -0.0506144057147384,
+          0.007304277359175214
+        ],
+        "reference_t_p": 0.1911169340938196,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.346684567630291,
+        "bmp_p": 0.23662310556902816,
+        "kp_adjusted_p": 0.7870937773480449,
+        "holm_adjusted_p": 1.0,
+        "wins": 13
+      },
+      "late_drift": {
+        "n": 29,
+        "mean": -0.028084719966251503,
+        "median": -0.009737643674451003,
+        "sd": 0.0977223277588185,
+        "reference_interval": [
+          -0.06525630547257041,
+          0.0090868655400674
+        ],
+        "bootstrap_mean_interval": [
+          -0.06366458062740889,
+          0.005661004479810492
+        ],
+        "reference_t_p": 0.13293400298867875,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.2652079239487648,
+        "bmp_p": 0.16636043431865852,
+        "kp_adjusted_p": 0.751045503524784,
+        "holm_adjusted_p": 1.0,
+        "wins": 14
+      },
+      "path": {
+        "n": 29,
+        "mean": -0.01876738370284266,
+        "median": 0.012503943754155731,
+        "sd": 0.11343173773471292,
+        "reference_interval": [
+          -0.06191450918620722,
+          0.024379741780521897
+        ],
+        "bootstrap_mean_interval": [
+          -0.060293676937606136,
+          0.01926769437363618
+        ],
+        "reference_t_p": 0.38053220625283574,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7982758991420269,
+        "bmp_p": 0.41190743495351534,
+        "kp_adjusted_p": 0.852376205380906,
+        "holm_adjusted_p": 1.0,
+        "wins": 15
+      }
+    },
+    "path": [
+      {
+        "day": -10,
+        "n": 29,
+        "mean": 0.0029343105312282128,
+        "median": -9.350321951773926e-05,
+        "sd": 0.014277439687197154,
+        "reference_interval": [
+          -0.002496537078683208,
+          0.008365158141139634
+        ],
+        "bootstrap_mean_interval": [
+          -0.0016569367698654372,
+          0.008361258299079735
+        ],
+        "reference_t_p": 0.2778145065162694,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7172092758119106,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      {
+        "day": -9,
+        "n": 29,
+        "mean": 0.004782721121695212,
+        "median": 0.0019531796827050333,
+        "sd": 0.022054027780851044,
+        "reference_interval": [
+          -0.0036061823992880925,
+          0.013171624642678518
+        ],
+        "bootstrap_mean_interval": [
+          -0.002540397631179339,
+          0.013215216980020183
+        ],
+        "reference_t_p": 0.2527168568386705,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.4548785090446472,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": -8,
+        "n": 29,
+        "mean": 0.004046042039157114,
+        "median": -0.0031180972508221844,
+        "sd": 0.025089567623798884,
+        "reference_interval": [
+          -0.005497519085853548,
+          0.013589603164167775
+        ],
+        "bootstrap_mean_interval": [
+          -0.004533790771793434,
+          0.013446357272062441
+        ],
+        "reference_t_p": 0.392540340652537,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.9152156375348568,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13
+      },
+      {
+        "day": -7,
+        "n": 29,
+        "mean": 0.0029514073516126106,
+        "median": -0.0029319851159985365,
+        "sd": 0.025618789186827712,
+        "reference_interval": [
+          -0.006793458889977601,
+          0.012696273593202821
+        ],
+        "bootstrap_mean_interval": [
+          -0.005865932243057584,
+          0.012444325884131635
+        ],
+        "reference_t_p": 0.5400137338715439,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.983013316988945,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 12
+      },
+      {
+        "day": -6,
+        "n": 29,
+        "mean": -0.00023948879504603665,
+        "median": -0.0003259612109633922,
+        "sd": 0.024672089704963915,
+        "reference_interval": [
+          -0.009624249812518597,
+          0.009145272222426523
+        ],
+        "bootstrap_mean_interval": [
+          -0.00882614072242132,
+          0.008878003651560116
+        ],
+        "reference_t_p": 0.958682245071282,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8647311441600323,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      {
+        "day": -5,
+        "n": 29,
+        "mean": 0.001729118582143266,
+        "median": -0.000281783226817078,
+        "sd": 0.02901166189302135,
+        "reference_interval": [
+          -0.009306327415401964,
+          0.012764564579688496
+        ],
+        "bootstrap_mean_interval": [
+          -0.008738954814602419,
+          0.012106541480746273
+        ],
+        "reference_t_p": 0.7506239755837498,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.9152156375348568,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13
+      },
+      {
+        "day": -4,
+        "n": 29,
+        "mean": 0.0027920998855051017,
+        "median": 0.004970143219967152,
+        "sd": 0.034664630405906706,
+        "reference_interval": [
+          -0.010393620335550774,
+          0.01597782010656098
+        ],
+        "bootstrap_mean_interval": [
+          -0.009775890072968512,
+          0.014493249565414867
+        ],
+        "reference_t_p": 0.667790954123422,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.46793800592422485,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 18
+      },
+      {
+        "day": -3,
+        "n": 29,
+        "mean": 0.00599130766131818,
+        "median": 0.008210328987627646,
+        "sd": 0.03504179903100258,
+        "reference_interval": [
+          -0.007337879831952637,
+          0.019320495154588998
+        ],
+        "bootstrap_mean_interval": [
+          -0.007016518421408665,
+          0.017947330926388123
+        ],
+        "reference_t_p": 0.36505455559846,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.22136975452303886,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": -2,
+        "n": 29,
+        "mean": 0.009729438537092818,
+        "median": 0.007411030019886786,
+        "sd": 0.044378189892278194,
+        "reference_interval": [
+          -0.007151122108860632,
+          0.026609999183046268
+        ],
+        "bootstrap_mean_interval": [
+          -0.006665313912535533,
+          0.02516604646234278
+        ],
+        "reference_t_p": 0.24767860922174714,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.13732990622520447,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": -1,
+        "n": 29,
+        "mean": 0.008922495630324002,
+        "median": 0.009628413087854747,
+        "sd": 0.0442238864649502,
+        "reference_interval": [
+          -0.007899371130880852,
+          0.025744362391528858
+        ],
+        "bootstrap_mean_interval": [
+          -0.007713532240673421,
+          0.023950441188255286
+        ],
+        "reference_t_p": 0.28652462677297574,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.14936558529734612,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 0,
+        "n": 29,
+        "mean": 0.009116180915689642,
+        "median": 0.004335962326072586,
+        "sd": 0.04644557860628758,
+        "reference_interval": [
+          -0.008550772340018884,
+          0.026783134171398167
+        ],
+        "bootstrap_mean_interval": [
+          -0.0082628960220291,
+          0.02525278931053837
+        ],
+        "reference_t_p": 0.2995543926685744,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.24702516570687294,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 1,
+        "n": 29,
+        "mean": 0.009317336263408835,
+        "median": 0.004909496516139856,
+        "sd": 0.04722641959220646,
+        "reference_interval": [
+          -0.008646633018632558,
+          0.02728130554545023
+        ],
+        "bootstrap_mean_interval": [
+          -0.007811563138275354,
+          0.025506831777507764
+        ],
+        "reference_t_p": 0.29711246362944654,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.1556677184998989,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 2,
+        "n": 29,
+        "mean": 0.006439291114704492,
+        "median": 0.021219487090949538,
+        "sd": 0.052108075141900356,
+        "reference_interval": [
+          -0.013381560630530864,
+          0.02626014285993985
+        ],
+        "bootstrap_mean_interval": [
+          -0.012818325368985788,
+          0.02422278261284075
+        ],
+        "reference_t_p": 0.5111916317531323,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.2941182516515255,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 3,
+        "n": 29,
+        "mean": 0.01339672714172865,
+        "median": 0.015130351407387277,
+        "sd": 0.05719919192523639,
+        "reference_interval": [
+          -0.008360681858891501,
+          0.0351541361423488
+        ],
+        "bootstrap_mean_interval": [
+          -0.007529837356309442,
+          0.032990597507595455
+        ],
+        "reference_t_p": 0.21761940375622307,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.10555979982018471,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 18
+      },
+      {
+        "day": 4,
+        "n": 29,
+        "mean": 0.014320796972765313,
+        "median": 0.02479239285373226,
+        "sd": 0.056481438252618754,
+        "reference_interval": [
+          -0.007163593132111505,
+          0.03580518707764213
+        ],
+        "bootstrap_mean_interval": [
+          -0.006971104747281559,
+          0.033653817442228603
+        ],
+        "reference_t_p": 0.18299692205941834,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.06551516801118851,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 5,
+        "n": 29,
+        "mean": 0.012456272678730439,
+        "median": 0.029389131352238508,
+        "sd": 0.06265046163429357,
+        "reference_interval": [
+          -0.01137468842359903,
+          0.036287233781059906
+        ],
+        "bootstrap_mean_interval": [
+          -0.010890783974854929,
+          0.0338916434011383
+        ],
+        "reference_t_p": 0.2934527543620966,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.19012672826647758,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 18
+      },
+      {
+        "day": 6,
+        "n": 29,
+        "mean": 0.009357153761488369,
+        "median": 0.03302125361252618,
+        "sd": 0.0602292608694079,
+        "reference_interval": [
+          -0.013552831824559554,
+          0.03226713934753629
+        ],
+        "bootstrap_mean_interval": [
+          -0.012958040719605088,
+          0.029595842909440093
+        ],
+        "reference_t_p": 0.40988240170987544,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.33573371544480324,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 18
+      },
+      {
+        "day": 7,
+        "n": 29,
+        "mean": 0.004326690239059397,
+        "median": 0.022735288576026733,
+        "sd": 0.06592981929202345,
+        "reference_interval": [
+          -0.0207516718040352,
+          0.02940505228215399
+        ],
+        "bootstrap_mean_interval": [
+          -0.019806626260456255,
+          0.026703445753443224
+        ],
+        "reference_t_p": 0.7264317460128668,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.40468135103583336,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 8,
+        "n": 29,
+        "mean": 0.004663378410974645,
+        "median": 0.023952636951936272,
+        "sd": 0.0642413571184255,
+        "reference_interval": [
+          -0.019772726969804436,
+          0.029099483791753727
+        ],
+        "bootstrap_mean_interval": [
+          -0.01920311371228063,
+          0.027037314748128767
+        ],
+        "reference_t_p": 0.6988170623015114,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.5361509844660759,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 9,
+        "n": 29,
+        "mean": 0.0029281005318239814,
+        "median": 0.019573122842872548,
+        "sd": 0.06620225644812962,
+        "reference_interval": [
+          -0.022253891063242527,
+          0.028110092126890487
+        ],
+        "bootstrap_mean_interval": [
+          -0.021497796759744458,
+          0.02621140661519871
+        ],
+        "reference_t_p": 0.8134730417441505,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.6391207613050938,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 10,
+        "n": 29,
+        "mean": 0.00024998912440558045,
+        "median": 0.0073586020513150075,
+        "sd": 0.06723175779114857,
+        "reference_interval": [
+          -0.025323603838317107,
+          0.02582358208712827
+        ],
+        "bootstrap_mean_interval": [
+          -0.024796446771956675,
+          0.023128082324895993
+        ],
+        "reference_t_p": 0.9841664300098679,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.6391207613050938,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 11,
+        "n": 29,
+        "mean": -0.0008522791063847017,
+        "median": 0.006216507949351659,
+        "sd": 0.06929879792909492,
+        "reference_interval": [
+          -0.027212132087619204,
+          0.025507573874849802
+        ],
+        "bootstrap_mean_interval": [
+          -0.027251439842403385,
+          0.022086823564867072
+        ],
+        "reference_t_p": 0.9476653082218154,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.608884047716856,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 12,
+        "n": 29,
+        "mean": -0.003281795690796141,
+        "median": 0.004046026434581623,
+        "sd": 0.06965440303481676,
+        "reference_interval": [
+          -0.029776913620144098,
+          0.02321332223855182
+        ],
+        "bootstrap_mean_interval": [
+          -0.02899468557142826,
+          0.020309284396522118
+        ],
+        "reference_t_p": 0.801562474558558,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.8480112254619598,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 13,
+        "n": 29,
+        "mean": -0.0016652131556505337,
+        "median": 0.014641894416974742,
+        "sd": 0.07431582163077237,
+        "reference_interval": [
+          -0.02993343989128839,
+          0.026603013579987324
+        ],
+        "bootstrap_mean_interval": [
+          -0.028621700903903823,
+          0.024192022738408984
+        ],
+        "reference_t_p": 0.9048167544709839,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.83135736733675,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 14,
+        "n": 29,
+        "mean": -0.0037219946187641508,
+        "median": 0.01062901379192335,
+        "sd": 0.08031723153552167,
+        "reference_interval": [
+          -0.03427303559500658,
+          0.026829046357478275
+        ],
+        "bootstrap_mean_interval": [
+          -0.03348343149830008,
+          0.02403941029625136
+        ],
+        "reference_t_p": 0.8047533566407299,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.8815100230276585,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 15,
+        "n": 29,
+        "mean": -0.005324607187777901,
+        "median": 0.019972784119229803,
+        "sd": 0.08175499954636632,
+        "reference_interval": [
+          -0.0364225458667159,
+          0.025773331491160102
+        ],
+        "bootstrap_mean_interval": [
+          -0.036124246497290936,
+          0.022681998397059727
+        ],
+        "reference_t_p": 0.728416416573942,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9152156375348568,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 16,
+        "n": 29,
+        "mean": -0.00934863737817533,
+        "median": -0.008823304650237843,
+        "sd": 0.08458270269065264,
+        "reference_interval": [
+          -0.041522176809008444,
+          0.022824902052657782
+        ],
+        "bootstrap_mean_interval": [
+          -0.0405717742478535,
+          0.019684450583209355
+        ],
+        "reference_t_p": 0.55648755662118,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8147765882313251,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      {
+        "day": 17,
+        "n": 29,
+        "mean": -0.009078917165335175,
+        "median": -0.024296098225774033,
+        "sd": 0.08678057067195781,
+        "reference_interval": [
+          -0.0420884808648525,
+          0.02393064653418215
+        ],
+        "bootstrap_mean_interval": [
+          -0.041893023056831534,
+          0.020399871041005352
+        ],
+        "reference_t_p": 0.5776525211193401,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8647311441600323,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      {
+        "day": 18,
+        "n": 29,
+        "mean": -0.010417935753107597,
+        "median": -0.008217166772117448,
+        "sd": 0.0978577963176478,
+        "reference_interval": [
+          -0.04764105074335742,
+          0.02680517923714223
+        ],
+        "bootstrap_mean_interval": [
+          -0.047336827564449735,
+          0.02300246581927489
+        ],
+        "reference_t_p": 0.5710148756055089,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7818621210753918,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      {
+        "day": 19,
+        "n": 29,
+        "mean": -0.010009268484396053,
+        "median": 0.01006947858287088,
+        "sd": 0.09993255545224553,
+        "reference_interval": [
+          -0.04802157964245571,
+          0.028003042673663603
+        ],
+        "bootstrap_mean_interval": [
+          -0.048392298794665466,
+          0.02402314671444962
+        ],
+        "reference_t_p": 0.5938887422874896,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7655419819056988,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 20,
+        "n": 29,
+        "mean": -0.010876660263265076,
+        "median": 0.020236440334550937,
+        "sd": 0.10178626420291126,
+        "reference_interval": [
+          -0.04959408451993248,
+          0.027840763993402334
+        ],
+        "bootstrap_mean_interval": [
+          -0.04988952574286481,
+          0.023101584823151732
+        ],
+        "reference_t_p": 0.5695851092991573,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8480112254619598,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 21,
+        "n": 29,
+        "mean": -0.010002255199536037,
+        "median": 0.018797170665079594,
+        "sd": 0.0981498747339532,
+        "reference_interval": [
+          -0.04733647087757383,
+          0.02733196047850176
+        ],
+        "bootstrap_mean_interval": [
+          -0.04767703901460535,
+          0.0228311271528317
+        ],
+        "reference_t_p": 0.5874986111493499,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.9321278370916843,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 22,
+        "n": 29,
+        "mean": -0.012218780957789081,
+        "median": 0.022565006208944388,
+        "sd": 0.10174452486378041,
+        "reference_interval": [
+          -0.050920328418957835,
+          0.02648276650337967
+        ],
+        "bootstrap_mean_interval": [
+          -0.05034533810137999,
+          0.022622441895020516
+        ],
+        "reference_t_p": 0.5230801326414077,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8480112254619598,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 23,
+        "n": 29,
+        "mean": -0.013366439939388653,
+        "median": 0.0031566891997251573,
+        "sd": 0.10249211134867181,
+        "reference_interval": [
+          -0.05235235409119839,
+          0.02561947421242109
+        ],
+        "bootstrap_mean_interval": [
+          -0.05107511886935365,
+          0.022308541196501185
+        ],
+        "reference_t_p": 0.48828817948525666,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7818621210753918,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 24,
+        "n": 29,
+        "mean": -0.010056155180765785,
+        "median": 0.010372693097588991,
+        "sd": 0.10672182896398677,
+        "reference_interval": [
+          -0.05065096786795732,
+          0.030538657506425756
+        ],
+        "bootstrap_mean_interval": [
+          -0.04918152448226652,
+          0.025986276003868245
+        ],
+        "reference_t_p": 0.6158255934288804,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 1.0,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 25,
+        "n": 29,
+        "mean": -0.010902962550726784,
+        "median": 0.008588008474641525,
+        "sd": 0.10721788936349108,
+        "reference_interval": [
+          -0.051686466522493354,
+          0.029880541421039783
+        ],
+        "bootstrap_mean_interval": [
+          -0.05074310594033303,
+          0.025769779974086353
+        ],
+        "reference_t_p": 0.5882945897791726,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.9490697756409645,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17
+      },
+      {
+        "day": 26,
+        "n": 29,
+        "mean": -0.012791196981938098,
+        "median": 0.010877948345591106,
+        "sd": 0.10735723253482225,
+        "reference_interval": [
+          -0.05362770426140975,
+          0.028045310297533557
+        ],
+        "bootstrap_mean_interval": [
+          -0.05329022097379754,
+          0.0236836194113287
+        ],
+        "reference_t_p": 0.5263370811020889,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.8815100230276585,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      {
+        "day": 27,
+        "n": 29,
+        "mean": -0.015858277881489403,
+        "median": 0.0056031883820538975,
+        "sd": 0.10617433472143076,
+        "reference_interval": [
+          -0.05624483489653184,
+          0.024528279133553033
+        ],
+        "bootstrap_mean_interval": [
+          -0.057095578746355305,
+          0.020023914607476847
+        ],
+        "reference_t_p": 0.42798187383731773,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7172092758119106,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 28,
+        "n": 29,
+        "mean": -0.01731333997581396,
+        "median": 0.0005049935056771135,
+        "sd": 0.10934151406119866,
+        "reference_interval": [
+          -0.058904627581521284,
+          0.02427794762989336
+        ],
+        "bootstrap_mean_interval": [
+          -0.058019288170625606,
+          0.0191253694214551
+        ],
+        "reference_t_p": 0.401062641887009,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7655419819056988,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      {
+        "day": 29,
+        "n": 29,
+        "mean": -0.019603907317959936,
+        "median": -0.007671138332669969,
+        "sd": 0.11283345095736055,
+        "reference_interval": [
+          -0.06252345668221546,
+          0.02331564204629558
+        ],
+        "bootstrap_mean_interval": [
+          -0.06185709737805396,
+          0.017767753917210378
+        ],
+        "reference_t_p": 0.3574640733472816,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.83135736733675,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      {
+        "day": 30,
+        "n": 29,
+        "mean": -0.01876738370284266,
+        "median": 0.012503943754155731,
+        "sd": 0.11343173773471292,
+        "reference_interval": [
+          -0.06191450918620722,
+          0.024379741780521897
+        ],
+        "bootstrap_mean_interval": [
+          -0.062105197448712464,
+          0.019414714306259517
+        ],
+        "reference_t_p": 0.38053220625283574,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7982758991420269,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      }
+    ],
+    "aar_path": [
+      {
+        "day": -10,
+        "n": 29,
+        "mean": 0.0029343105312282128,
+        "median": -9.350321951773926e-05,
+        "sd": 0.014277439687197154,
+        "reference_interval": [
+          -0.002496537078683208,
+          0.008365158141139634
+        ],
+        "bootstrap_mean_interval": [
+          -0.0016348296360537437,
+          0.008456446157832854
+        ],
+        "reference_t_p": 0.2778145065162694,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7172092758119106,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": 0.0029343105312282128
+      },
+      {
+        "day": -9,
+        "n": 29,
+        "mean": 0.0018484105904670008,
+        "median": -0.0017375414319456828,
+        "sd": 0.013650322334024663,
+        "reference_interval": [
+          -0.0033438943357961175,
+          0.007040715516730119
+        ],
+        "bootstrap_mean_interval": [
+          -0.002920887548652596,
+          0.006789837071405858
+        ],
+        "reference_t_p": 0.47192747257541395,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.7332091443240643,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": 0.004782721121695213
+      },
+      {
+        "day": -8,
+        "n": 29,
+        "mean": -0.000736679082538097,
+        "median": -0.0038650058595457995,
+        "sd": 0.01401638115722447,
+        "reference_interval": [
+          -0.00606822533838248,
+          0.004594867173306287
+        ],
+        "bootstrap_mean_interval": [
+          -0.005566067608592446,
+          0.0045415950434857764
+        ],
+        "reference_t_p": 0.7792314025083765,
+        "reference_sign_p": 0.13604594767093658,
+        "reference_wilcoxon_p": 0.35785307362675667,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 10,
+        "caar_from_daily_means": 0.0040460420391571165
+      },
+      {
+        "day": -7,
+        "n": 29,
+        "mean": -0.0010946346875445043,
+        "median": -0.0011761789791910563,
+        "sd": 0.009235804444007125,
+        "reference_interval": [
+          -0.004607746813335742,
+          0.0024184774382467328
+        ],
+        "bootstrap_mean_interval": [
+          -0.004248884206245668,
+          0.002381037274339755
+        ],
+        "reference_t_p": 0.5284945422737344,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.2652079239487648,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 11,
+        "caar_from_daily_means": 0.002951407351612612
+      },
+      {
+        "day": -6,
+        "n": 29,
+        "mean": -0.003190896146658646,
+        "median": -0.0023871840997820356,
+        "sd": 0.014934433032323278,
+        "reference_interval": [
+          -0.008871650659787835,
+          0.0024898583664705438
+        ],
+        "bootstrap_mean_interval": [
+          -0.008502915735479354,
+          0.002168409543479421
+        ],
+        "reference_t_p": 0.25963028395142806,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.2941182516515255,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 12,
+        "caar_from_daily_means": -0.00023948879504603416
+      },
+      {
+        "day": -5,
+        "n": 29,
+        "mean": 0.001968607377189302,
+        "median": 0.0012287283819598718,
+        "sd": 0.02073944859663837,
+        "reference_interval": [
+          -0.005920256964709069,
+          0.009857471719087674
+        ],
+        "bootstrap_mean_interval": [
+          -0.005356723272146473,
+          0.009494383368752763
+        ],
+        "reference_t_p": 0.6132430678281018,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9490697756409645,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": 0.001729118582143268
+      },
+      {
+        "day": -4,
+        "n": 29,
+        "mean": 0.001062981303361835,
+        "median": 0.0011052053855255739,
+        "sd": 0.014752300398724298,
+        "reference_interval": [
+          -0.004548493661085048,
+          0.0066744562678087175
+        ],
+        "bootstrap_mean_interval": [
+          -0.0042475832222219545,
+          0.0063280521193505605
+        ],
+        "reference_t_p": 0.7009285912983946,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7332091443240643,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": 0.002792099885505103
+      },
+      {
+        "day": -3,
+        "n": 29,
+        "mean": 0.003199207775813079,
+        "median": 0.0020080928975294956,
+        "sd": 0.015030988853165119,
+        "reference_interval": [
+          -0.0025182746073215555,
+          0.008916690158947714
+        ],
+        "bootstrap_mean_interval": [
+          -0.002035800604876376,
+          0.008883934107485185
+        ],
+        "reference_t_p": 0.2614209121920614,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.32500122487545013,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17,
+        "caar_from_daily_means": 0.005991307661318182
+      },
+      {
+        "day": -2,
+        "n": 29,
+        "mean": 0.003738130875774637,
+        "median": 0.003514565090039899,
+        "sd": 0.01454109936554128,
+        "reference_interval": [
+          -0.0017930075121289487,
+          0.009269269263678222
+        ],
+        "bootstrap_mean_interval": [
+          -0.0012751360606973613,
+          0.00903248923070537
+        ],
+        "reference_t_p": 0.17717600042921566,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.21324460953474045,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 18,
+        "caar_from_daily_means": 0.009729438537092818
+      },
+      {
+        "day": -1,
+        "n": 29,
+        "mean": -0.0008069429067688142,
+        "median": 0.0003642184483112366,
+        "sd": 0.012857436313261007,
+        "reference_interval": [
+          -0.005697650120477223,
+          0.0040837643069395945
+        ],
+        "bootstrap_mean_interval": [
+          -0.005296656777649319,
+          0.0038864830027933854
+        ],
+        "reference_t_p": 0.7379013636081982,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7172092758119106,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": 0.008922495630324004
+      },
+      {
+        "day": 0,
+        "n": 29,
+        "mean": 0.00019368528536563873,
+        "median": -0.0030054018014972414,
+        "sd": 0.021340942720590148,
+        "reference_interval": [
+          -0.007923975185040882,
+          0.008311345755772158
+        ],
+        "bootstrap_mean_interval": [
+          -0.005916564428710332,
+          0.009064380246266665
+        ],
+        "reference_t_p": 0.9613663056038784,
+        "reference_sign_p": 0.13604594767093658,
+        "reference_wilcoxon_p": 0.16216303035616875,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 10,
+        "caar_from_daily_means": 0.009116180915689642
+      },
+      {
+        "day": 1,
+        "n": 29,
+        "mean": 0.0002011553477191934,
+        "median": -0.0007320248127419939,
+        "sd": 0.016127297594637987,
+        "reference_interval": [
+          -0.00593334057837524,
+          0.006335651273813627
+        ],
+        "bootstrap_mean_interval": [
+          -0.005760173523609978,
+          0.005779010143927766
+        ],
+        "reference_t_p": 0.9469244956719168,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.966034073382616,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": 0.009317336263408835
+      },
+      {
+        "day": 2,
+        "n": 29,
+        "mean": -0.0028780451487043436,
+        "median": -0.0010855930579085195,
+        "sd": 0.016304313082356022,
+        "reference_interval": [
+          -0.009079874165286482,
+          0.0033237838678777947
+        ],
+        "bootstrap_mean_interval": [
+          -0.008695362586614354,
+          0.0029084043920941903
+        ],
+        "reference_t_p": 0.3499453792706006,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.4946499206125736,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": 0.006439291114704492
+      },
+      {
+        "day": 3,
+        "n": 29,
+        "mean": 0.006957436027024157,
+        "median": 0.0018621987022784828,
+        "sd": 0.024490828528562388,
+        "reference_interval": [
+          -0.0023583769263558823,
+          0.016273248980404196
+        ],
+        "bootstrap_mean_interval": [
+          -0.0008226199031986352,
+          0.016426522339581424
+        ],
+        "reference_t_p": 0.13727785084784558,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.25600792095065117,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16,
+        "caar_from_daily_means": 0.01339672714172865
+      },
+      {
+        "day": 4,
+        "n": 29,
+        "mean": 0.0009240698310366611,
+        "median": 0.0021186548769958516,
+        "sd": 0.010868978848818009,
+        "reference_interval": [
+          -0.0032102686145469945,
+          0.005058408276620316
+        ],
+        "bootstrap_mean_interval": [
+          -0.0029666757131727776,
+          0.004700001136427429
+        ],
+        "reference_t_p": 0.6505996690406138,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.6391207613050938,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16,
+        "caar_from_daily_means": 0.014320796972765311
+      },
+      {
+        "day": 5,
+        "n": 29,
+        "mean": -0.0018645242940348759,
+        "median": -0.0030926400545689655,
+        "sd": 0.016729377644476295,
+        "reference_interval": [
+          -0.008228039222925155,
+          0.004498990634855403
+        ],
+        "bootstrap_mean_interval": [
+          -0.007991400044597216,
+          0.003909771663210726
+        ],
+        "reference_t_p": 0.553208042427739,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.48119615763425827,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": 0.012456272678730436
+      },
+      {
+        "day": 6,
+        "n": 29,
+        "mean": -0.003099118917242069,
+        "median": -0.005332447670115724,
+        "sd": 0.013104891336697996,
+        "reference_interval": [
+          -0.00808395298786856,
+          0.0018857151533844224
+        ],
+        "bootstrap_mean_interval": [
+          -0.007743711799907886,
+          0.0016086989039858226
+        ],
+        "reference_t_p": 0.21330670725946832,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.13159068673849106,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": 0.009357153761488367
+      },
+      {
+        "day": 7,
+        "n": 29,
+        "mean": -0.005030463522428971,
+        "median": -0.0024776048816620255,
+        "sd": 0.0158198651095645,
+        "reference_interval": [
+          -0.011048018385325101,
+          0.0009870913404671586
+        ],
+        "bootstrap_mean_interval": [
+          -0.01077878688529713,
+          0.0002644779696852963
+        ],
+        "reference_t_p": 0.0978789996283931,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.13159068673849106,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 11,
+        "caar_from_daily_means": 0.004326690239059396
+      },
+      {
+        "day": 8,
+        "n": 29,
+        "mean": 0.00033668817191524693,
+        "median": 0.0018775339055964301,
+        "sd": 0.010731767336194617,
+        "reference_interval": [
+          -0.0037454578055712544,
+          0.004418834149401748
+        ],
+        "bootstrap_mean_interval": [
+          -0.0036285657019167394,
+          0.004191441230827751
+        ],
+        "reference_t_p": 0.8670513675186511,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8815100230276585,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": 0.0046633784109746425
+      },
+      {
+        "day": 9,
+        "n": 29,
+        "mean": -0.0017352778791506639,
+        "median": 0.0003243169364866342,
+        "sd": 0.01349226114729421,
+        "reference_interval": [
+          -0.006867459545432892,
+          0.0033969037871315636
+        ],
+        "bootstrap_mean_interval": [
+          -0.006630273046004101,
+          0.003052138443069426
+        ],
+        "reference_t_p": 0.4942644975917512,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.6391207613050938,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": 0.0029281005318239784
+      },
+      {
+        "day": 10,
+        "n": 29,
+        "mean": -0.002678111407418402,
+        "median": -0.004668029937209412,
+        "sd": 0.013423583493363565,
+        "reference_interval": [
+          -0.007784169491260422,
+          0.0024279466764236183
+        ],
+        "bootstrap_mean_interval": [
+          -0.007340033059819426,
+          0.0022754773432030148
+        ],
+        "reference_t_p": 0.291822779290915,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.17574355751276016,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 11,
+        "caar_from_daily_means": 0.0002499891244055765
+      },
+      {
+        "day": 11,
+        "n": 29,
+        "mean": -0.001102268230790283,
+        "median": -0.0003371366312864848,
+        "sd": 0.010095107179073338,
+        "reference_interval": [
+          -0.004942241636136387,
+          0.002737705174555821
+        ],
+        "bootstrap_mean_interval": [
+          -0.004657665785145703,
+          0.002576117715428496
+        ],
+        "reference_t_p": 0.5612470866144026,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.5361509844660759,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": -0.0008522791063847064
+      },
+      {
+        "day": 12,
+        "n": 29,
+        "mean": -0.0024295165844114394,
+        "median": -0.000897941139095731,
+        "sd": 0.013263469424568193,
+        "reference_interval": [
+          -0.007474670533697018,
+          0.0026156373648741397
+        ],
+        "bootstrap_mean_interval": [
+          -0.007253660708905502,
+          0.0022720327632512523
+        ],
+        "reference_t_p": 0.332375010878729,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.39265386015176773,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": -0.0032817956907961457
+      },
+      {
+        "day": 13,
+        "n": 29,
+        "mean": 0.00161658253514561,
+        "median": 0.0042439672104240735,
+        "sd": 0.025932303656071635,
+        "reference_interval": [
+          -0.008247538232695044,
+          0.011480703302986265
+        ],
+        "bootstrap_mean_interval": [
+          -0.008513621372467596,
+          0.010162674843158803
+        ],
+        "reference_t_p": 0.73959705216182,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.31448761001229286,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17,
+        "caar_from_daily_means": -0.0016652131556505357
+      },
+      {
+        "day": 14,
+        "n": 29,
+        "mean": -0.0020567814631136188,
+        "median": -0.002877866683309685,
+        "sd": 0.013657227801643801,
+        "reference_interval": [
+          -0.0072517130887805765,
+          0.0031381501625533394
+        ],
+        "bootstrap_mean_interval": [
+          -0.007035019332270312,
+          0.00280107480229488
+        ],
+        "reference_t_p": 0.42420206119970194,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.4548785090446472,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 12,
+        "caar_from_daily_means": -0.0037219946187641547
+      },
+      {
+        "day": 15,
+        "n": 29,
+        "mean": -0.0016026125690137493,
+        "median": -0.001522935942580704,
+        "sd": 0.015356538616307702,
+        "reference_interval": [
+          -0.007443927459362933,
+          0.004238702321335434
+        ],
+        "bootstrap_mean_interval": [
+          -0.007176575015405445,
+          0.003702607851953091
+        ],
+        "reference_t_p": 0.5785894188147542,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.5082960315048695,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 12,
+        "caar_from_daily_means": -0.005324607187777904
+      },
+      {
+        "day": 16,
+        "n": 29,
+        "mean": -0.004024030190397426,
+        "median": -0.004546063674304651,
+        "sd": 0.017155701569857178,
+        "reference_interval": [
+          -0.010549710067760853,
+          0.002501649686966002
+        ],
+        "bootstrap_mean_interval": [
+          -0.01039410027275548,
+          0.0021193709835687514
+        ],
+        "reference_t_p": 0.21695602219871596,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.24702516570687294,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 11,
+        "caar_from_daily_means": -0.00934863737817533
+      },
+      {
+        "day": 17,
+        "n": 29,
+        "mean": 0.0002697202128401541,
+        "median": -0.0008640117580310039,
+        "sd": 0.015605375668110504,
+        "reference_interval": [
+          -0.005666247229902752,
+          0.0062056876555830615
+        ],
+        "bootstrap_mean_interval": [
+          -0.005290224571955284,
+          0.005993765338579666
+        ],
+        "reference_t_p": 0.9265058937595966,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.9321278370916843,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": -0.009078917165335175
+      },
+      {
+        "day": 18,
+        "n": 29,
+        "mean": -0.0013390185877724203,
+        "median": 0.0035972177181612885,
+        "sd": 0.017559321102899587,
+        "reference_interval": [
+          -0.008018227124640714,
+          0.005340189949095873
+        ],
+        "bootstrap_mean_interval": [
+          -0.008111433055003833,
+          0.004384117948606717
+        ],
+        "reference_t_p": 0.6844507328716665,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.5792817249894142,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 17,
+        "caar_from_daily_means": -0.010417935753107595
+      },
+      {
+        "day": 19,
+        "n": 29,
+        "mean": 0.0004086672687115411,
+        "median": -0.002386440879635165,
+        "sd": 0.011308284574867529,
+        "reference_interval": [
+          -0.003892774138229803,
+          0.004710108675652885
+        ],
+        "bootstrap_mean_interval": [
+          -0.0036093099077577485,
+          0.004513426373509858
+        ],
+        "reference_t_p": 0.8471010158282399,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9321278370916843,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": -0.010009268484396055
+      },
+      {
+        "day": 20,
+        "n": 29,
+        "mean": -0.0008673917788690232,
+        "median": -0.0027333994620253555,
+        "sd": 0.011902775572999968,
+        "reference_interval": [
+          -0.005394965467721987,
+          0.00366018190998394
+        ],
+        "bootstrap_mean_interval": [
+          -0.00496503016605593,
+          0.0034484605297895824
+        ],
+        "reference_t_p": 0.6977094400621815,
+        "reference_sign_p": 0.45825831964612007,
+        "reference_wilcoxon_p": 0.3692382462322712,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 12,
+        "caar_from_daily_means": -0.010876660263265078
+      },
+      {
+        "day": 21,
+        "n": 29,
+        "mean": 0.0008744050637290408,
+        "median": -0.0008834957659602447,
+        "sd": 0.010163636364953781,
+        "reference_interval": [
+          -0.0029916354498312698,
+          0.004740445577289351
+        ],
+        "bootstrap_mean_interval": [
+          -0.002553925660180333,
+          0.0048297076619263565
+        ],
+        "reference_t_p": 0.6467303169136852,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.8983406014740467,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": -0.010002255199536037
+      },
+      {
+        "day": 22,
+        "n": 29,
+        "mean": -0.0022165257582530485,
+        "median": -0.003671409651538362,
+        "sd": 0.012662999177605187,
+        "reference_interval": [
+          -0.007033273041008198,
+          0.0026002215245021013
+        ],
+        "bootstrap_mean_interval": [
+          -0.006628411419594973,
+          0.0024919353031550655
+        ],
+        "reference_t_p": 0.3539395425961496,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.17574355751276016,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 11,
+        "caar_from_daily_means": -0.012218780957789086
+      },
+      {
+        "day": 23,
+        "n": 29,
+        "mean": -0.0011476589815995657,
+        "median": -0.001534091566588484,
+        "sd": 0.011695144713776213,
+        "reference_interval": [
+          -0.005596254115455002,
+          0.00330093615225587
+        ],
+        "bootstrap_mean_interval": [
+          -0.0053453595483704975,
+          0.0029300419317769095
+        ],
+        "reference_t_p": 0.6013490294956482,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.6544641703367233,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": -0.013366439939388651
+      },
+      {
+        "day": 24,
+        "n": 29,
+        "mean": 0.0033102847586228648,
+        "median": 0.00010441196476769672,
+        "sd": 0.014580048991178613,
+        "reference_interval": [
+          -0.002235669274517811,
+          0.00885623879176354
+        ],
+        "bootstrap_mean_interval": [
+          -0.0013033295002784708,
+          0.009033168656266619
+        ],
+        "reference_t_p": 0.23165056593987213,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.46793800592422485,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": -0.010056155180765787
+      },
+      {
+        "day": 25,
+        "n": 29,
+        "mean": -0.0008468073699609983,
+        "median": -0.0001726283073343925,
+        "sd": 0.010430957607304864,
+        "reference_interval": [
+          -0.00481453144597423,
+          0.0031209167060522337
+        ],
+        "bootstrap_mean_interval": [
+          -0.0046895068662173595,
+          0.002772367756260093
+        ],
+        "reference_t_p": 0.6653348114675842,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.8983406014740467,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": -0.010902962550726786
+      },
+      {
+        "day": 26,
+        "n": 29,
+        "mean": -0.0018882344312113127,
+        "median": 0.00011585759562456228,
+        "sd": 0.01083727510859394,
+        "reference_interval": [
+          -0.006010513418965456,
+          0.0022340445565428315
+        ],
+        "bootstrap_mean_interval": [
+          -0.00573644680605613,
+          0.002034096736001212
+        ],
+        "reference_t_p": 0.3561217263126939,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.346684567630291,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": -0.012791196981938098
+      },
+      {
+        "day": 27,
+        "n": 29,
+        "mean": -0.0030670808995513035,
+        "median": -0.0030318549710175533,
+        "sd": 0.019873605475873798,
+        "reference_interval": [
+          -0.010626596132226744,
+          0.004492434333124136
+        ],
+        "bootstrap_mean_interval": [
+          -0.011183295740764874,
+          0.0030147296361302213
+        ],
+        "reference_t_p": 0.41295458938242724,
+        "reference_sign_p": 0.711071103811264,
+        "reference_wilcoxon_p": 0.5647306069731712,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 13,
+        "caar_from_daily_means": -0.015858277881489403
+      },
+      {
+        "day": 28,
+        "n": 29,
+        "mean": -0.0014550620943245573,
+        "median": 0.0028178371698069477,
+        "sd": 0.014903972906769647,
+        "reference_interval": [
+          -0.007124230195345919,
+          0.004214106006696805
+        ],
+        "bootstrap_mean_interval": [
+          -0.006896671116939444,
+          0.0038539950253113175
+        ],
+        "reference_t_p": 0.603201993922942,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.5647306069731712,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15,
+        "caar_from_daily_means": -0.01731333997581396
+      },
+      {
+        "day": 29,
+        "n": 29,
+        "mean": -0.002290567342145978,
+        "median": -0.0009414878776456415,
+        "sd": 0.012364917854496274,
+        "reference_interval": [
+          -0.006993930553482712,
+          0.002412795869190756
+        ],
+        "bootstrap_mean_interval": [
+          -0.007041460772166947,
+          0.0018132808285188308
+        ],
+        "reference_t_p": 0.32702324480926,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.4548785090446472,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14,
+        "caar_from_daily_means": -0.01960390731795994
+      },
+      {
+        "day": 30,
+        "n": 29,
+        "mean": 0.0008365236151172718,
+        "median": 0.002222382805218608,
+        "sd": 0.012000010678791754,
+        "reference_interval": [
+          -0.0037280363299173466,
+          0.00540108356015189
+        ],
+        "bootstrap_mean_interval": [
+          -0.0034975397162849736,
+          0.005075209171001101
+        ],
+        "reference_t_p": 0.7101910747250502,
+        "reference_sign_p": 0.26493089646101,
+        "reference_wilcoxon_p": 0.5940011255443096,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 18,
+        "caar_from_daily_means": -0.018767383702842668
+      }
+    ],
+    "groups": {
+      "category": [
+        {
+          "group": "1",
+          "n": 2,
+          "mean": 0.0016131154752656,
+          "median": 0.0016131154752656,
+          "sd": 0.00581899239052413,
+          "reference_interval": [
+            -0.050668456869559786,
+            0.05389468782009099
+          ],
+          "bootstrap_mean_interval": [
+            -0.0025015335037469307,
+            0.0057277644542781305
+          ],
+          "reference_t_p": 0.7621414618111695,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 1.0,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 1
+        },
+        {
+          "group": "2",
+          "n": 4,
+          "mean": 0.004322818972039017,
+          "median": 0.0017596969681712097,
+          "sd": 0.02159969087284435,
+          "reference_interval": [
+            -0.030047109234737843,
+            0.03869274717881588
+          ],
+          "bootstrap_mean_interval": [
+            -0.01314696444389397,
+            0.021792602387972006
+          ],
+          "reference_t_p": 0.7157584347938903,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.875,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 2
+        },
+        {
+          "group": "3",
+          "n": 23,
+          "mean": -0.0008347123704254111,
+          "median": -0.008475153436524902,
+          "sd": 0.03323370005510042,
+          "reference_interval": [
+            -0.015206041962809651,
+            0.01353661722195883
+          ],
+          "bootstrap_mean_interval": [
+            -0.013774499422359006,
+            0.012779366444684387
+          ],
+          "reference_t_p": 0.9052166529146768,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.8462316989898682,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 11
+        },
+        {
+          "group": "4",
+          "n": 1,
+          "mean": 0.00880410078892628,
+          "median": 0.00880410078892628,
+          "sd": null,
+          "reference_interval": null,
+          "bootstrap_mean_interval": null,
+          "reference_t_p": null,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": null,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 1
+        },
+        {
+          "group": "5",
+          "n": 1,
+          "mean": -0.002204608687552328,
+          "median": -0.002204608687552328,
+          "sd": null,
+          "reference_interval": null,
+          "bootstrap_mean_interval": null,
+          "reference_t_p": null,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": null,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 0
+        }
+      ],
+      "sector": [
+        {
+          "group": "Diversified",
+          "n": 1,
+          "mean": -0.00953375603678893,
+          "median": -0.00953375603678893,
+          "sd": null,
+          "reference_interval": null,
+          "bootstrap_mean_interval": null,
+          "reference_t_p": null,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": null,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 0
+        },
+        {
+          "group": "IT services",
+          "n": 28,
+          "mean": 0.0004974719532264241,
+          "median": 0.003151283642589675,
+          "sd": 0.030897017781557425,
+          "reference_interval": [
+            -0.011483140829107343,
+            0.012478084735560191
+          ],
+          "bootstrap_mean_interval": [
+            -0.010473909089579394,
+            0.011933183703819553
+          ],
+          "reference_t_p": 0.9327323525407444,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 1.0,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 14
+        },
+        {
+          "group": "Telecommunications",
+          "n": 2,
+          "mean": 0.0017615778833629013,
+          "median": 0.0017615778833629013,
+          "sd": 0.005609034839490356,
+          "reference_interval": [
+            -0.04863360070855265,
+            0.05215675647527846
+          ],
+          "bootstrap_mean_interval": [
+            -0.002204608687552328,
+            0.0057277644542781305
+          ],
+          "reference_t_p": 0.7339071897704746,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 1.0,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 1
+        }
+      ]
+    },
+    "group_tests": [
+      {
+        "comparison": "Concrete (Cat 4-5) vs General (Cat 1-2)",
+        "n_a": 2,
+        "n_b": 6,
+        "mean_a": 0.0032997460506869764,
+        "mean_b": 0.0034195844731145443,
+        "diff": -0.0001198384224275679,
+        "welch_t": -0.013533713591348513,
+        "welch_p": 0.9897871301887864,
+        "mann_whitney_u": 7.0,
+        "mann_whitney_p": 0.8571428571428571,
+        "status": "exploratory_reference"
+      },
+      {
+        "comparison": "IT services vs Non-IT sectors",
+        "n_a": 28,
+        "n_b": 3,
+        "mean_a": 0.0004974719532264241,
+        "mean_b": -0.002003533423354376,
+        "diff": 0.0025010053765808,
+        "welch_t": 0.3418876545745269,
+        "welch_p": 0.7381764487227725,
+        "mann_whitney_u": 44.0,
+        "mann_whitney_p": 0.925027808676307,
+        "status": "exploratory_reference"
+      }
+    ],
+    "corrado_primary_p": 0.6342152571619138,
+    "robust": {
+      "market_model": {
+        "primary": {
+          "window": [
+            -1,
+            1
+          ],
+          "n": 31,
+          "bmp": {
+            "n": 31,
+            "mean_scar": -0.0005878707918758294,
+            "t": -0.0029245573327114503,
+            "p": 0.9976859053939369,
+            "mean_residual_correlation": 0.39165112702652227,
+            "correlation_pairs": 97,
+            "adjusted_t": -0.0006388359401652624,
+            "adjusted_p": 0.9994945119179358
+          },
+          "corrado_rank": {
+            "t": -0.4758022634674632,
+            "p": 0.6342152571619138
+          },
+          "generalized_sign": {
+            "n": 31,
+            "positive": 15,
+            "expected_share": 0.481038221740309,
+            "z": 0.03156683228928184,
+            "p": 0.9748174941995589
+          },
+          "date_clustered": {
+            "n": 31,
+            "clusters": 29,
+            "se": 0.005275682618821447,
+            "t": 0.0484182224943434,
+            "p": 0.9617266583858315,
+            "randomization_p": 0.96065196740163
+          }
+        },
+        "day_zero": {
+          "window": [
+            0,
+            0
+          ],
+          "n": 31,
+          "bmp": {
+            "n": 31,
+            "mean_scar": 0.011222462838866007,
+            "t": 0.04911969244351242,
+            "p": 0.961149481280166,
+            "mean_residual_correlation": 0.39165112702652227,
+            "correlation_pairs": 97,
+            "adjusted_t": 0.010729632328215269,
+            "adjusted_p": 0.9915101925660295
+          },
+          "corrado_rank": {
+            "t": -0.9411641204142474,
+            "p": 0.34662076046385115
+          },
+          "generalized_sign": {
+            "n": 31,
+            "positive": 11,
+            "expected_share": 0.481038221740309,
+            "z": -1.4063099303612498,
+            "p": 0.15963211264404076
+          },
+          "date_clustered": {
+            "n": 31,
+            "clusters": 29,
+            "se": 0.003813034452117818,
+            "t": 0.21668399985036912,
+            "p": 0.8300256556036688,
+            "randomization_p": 0.9145542722863856
+          }
+        },
+        "immediate": {
+          "window": [
+            0,
+            1
+          ],
+          "n": 31,
+          "bmp": {
+            "n": 31,
+            "mean_scar": 0.04075018922734647,
+            "t": 0.2017279984279776,
+            "p": 0.8414910421426522,
+            "mean_residual_correlation": 0.39165112702652227,
+            "correlation_pairs": 97,
+            "adjusted_t": 0.044065162987901876,
+            "adjusted_p": 0.9651444628008727
+          },
+          "corrado_rank": {
+            "t": -0.3547359849503229,
+            "p": 0.7227873897862107
+          },
+          "generalized_sign": {
+            "n": 31,
+            "positive": 17,
+            "expected_share": 0.481038221740309,
+            "z": 0.7505052136145477,
+            "p": 0.45295048494516577
+          },
+          "date_clustered": {
+            "n": 31,
+            "clusters": 29,
+            "se": 0.004604606775051012,
+            "t": 0.23542927357085433,
+            "p": 0.815589005328268,
+            "randomization_p": 0.8192090395480226
+          }
+        },
+        "extended": {
+          "window": [
+            -5,
+            5
+          ],
+          "n": 30,
+          "bmp": {
+            "n": 30,
+            "mean_scar": 0.1976703084346928,
+            "t": 0.9177672328677572,
+            "p": 0.3663110036675354,
+            "mean_residual_correlation": 0.38412931579928794,
+            "correlation_pairs": 95,
+            "adjusted_t": 0.20671521311414495,
+            "adjusted_p": 0.8376768354212947
+          },
+          "corrado_rank": {
+            "t": 0.7191817546883025,
+            "p": 0.4720289396348162
+          },
+          "generalized_sign": {
+            "n": 30,
+            "positive": 18,
+            "expected_share": 0.48040616246498596,
+            "z": 1.3110919427439947,
+            "p": 0.1898267025825605
+          },
+          "date_clustered": {
+            "n": 30,
+            "clusters": 28,
+            "se": 0.011055728438320755,
+            "t": 0.9268601736820142,
+            "p": 0.36221069570910136,
+            "randomization_p": 0.3559822008899555
+          }
+        },
+        "drift": {
+          "window": [
+            2,
+            20
+          ],
+          "n": 29,
+          "bmp": {
+            "n": 29,
+            "mean_scar": -0.2714602252794208,
+            "t": -1.20939740139779,
+            "p": 0.23662310556902816,
+            "mean_residual_correlation": 0.3830549910717716,
+            "correlation_pairs": 87,
+            "adjusted_t": -0.27741237919558526,
+            "adjusted_p": 0.783501431416669
+          },
+          "corrado_rank": {
+            "t": -1.098557225263001,
+            "p": 0.27196124400220234
+          },
+          "generalized_sign": {
+            "n": 29,
+            "positive": 13,
+            "expected_share": 0.48202936346952574,
+            "z": -0.3637713670448574,
+            "p": 0.7160287456621994
+          },
+          "date_clustered": {
+            "n": 29,
+            "clusters": 27,
+            "se": 0.014467836284541694,
+            "t": -1.3957855293296624,
+            "p": 0.1745855192234035,
+            "randomization_p": 0.1792410379481026
+          }
+        }
+      },
+      "next_session_mapping": {
+        "primary": {
+          "window": [
+            -1,
+            1
+          ],
+          "n": 31,
+          "bmp": {
+            "n": 31,
+            "mean_scar": -0.04720790947310406,
+            "t": -0.2470556337844741,
+            "p": 0.8065480794278195,
+            "mean_residual_correlation": 0.38921165251052164,
+            "correlation_pairs": 97,
+            "adjusted_t": -0.05423042772339359,
+            "adjusted_p": 0.9571111182531592
+          },
+          "corrado_rank": {
+            "t": -0.7690519549348421,
+            "p": 0.4418624683023157
+          },
+          "generalized_sign": {
+            "n": 31,
+            "positive": 15,
+            "expected_share": 0.480227252191199,
+            "z": 0.04060646273825237,
+            "p": 0.9676096318878752
+          },
+          "date_clustered": {
+            "n": 31,
+            "clusters": 29,
+            "se": 0.00472538119823626,
+            "t": -0.4555308656039329,
+            "p": 0.6522404119249,
+            "randomization_p": 0.6521173941302935
+          }
+        },
+        "day_zero": {
+          "window": [
+            0,
+            0
+          ],
+          "n": 31,
+          "bmp": {
+            "n": 31,
+            "mean_scar": 0.0612578462070755,
+            "t": 0.3206235895741482,
+            "p": 0.7507184265817689,
+            "mean_residual_correlation": 0.38921165251052164,
+            "correlation_pairs": 97,
+            "adjusted_t": 0.07037910503989711,
+            "adjusted_p": 0.9443589883007885
+          },
+          "corrado_rank": {
+            "t": 0.44565244165912904,
+            "p": 0.6558483231790737
+          },
+          "generalized_sign": {
+            "n": 31,
+            "positive": 15,
+            "expected_share": 0.480227252191199,
+            "z": 0.04060646273825237,
+            "p": 0.9676096318878752
+          },
+          "date_clustered": {
+            "n": 31,
+            "clusters": 29,
+            "se": 0.0029431920616380266,
+            "t": 0.14820575495932334,
+            "p": 0.8832425644951543,
+            "randomization_p": 0.8815059247037648
+          }
+        },
+        "immediate": {
+          "window": [
+            0,
+            1
+          ],
+          "n": 31,
+          "bmp": {
+            "n": 31,
+            "mean_scar": -0.02777240069989855,
+            "t": -0.1330067565416153,
+            "p": 0.8950762094195434,
+            "mean_residual_correlation": 0.38921165251052164,
+            "correlation_pairs": 97,
+            "adjusted_t": -0.02919590695772415,
+            "adjusted_p": 0.9769017099857805
+          },
+          "corrado_rank": {
+            "t": 0.01709322999785895,
+            "p": 0.9863622398037694
+          },
+          "generalized_sign": {
+            "n": 31,
+            "positive": 15,
+            "expected_share": 0.480227252191199,
+            "z": 0.04060646273825237,
+            "p": 0.9676096318878752
+          },
+          "date_clustered": {
+            "n": 31,
+            "clusters": 29,
+            "se": 0.003929350780403957,
+            "t": -0.4923676468874767,
+            "p": 0.6262981334346861,
+            "randomization_p": 0.6195190240487976
+          }
+        },
+        "extended": {
+          "window": [
+            -5,
+            5
+          ],
+          "n": 30,
+          "bmp": {
+            "n": 30,
+            "mean_scar": 0.11946277294803762,
+            "t": 0.6110244041539187,
+            "p": 0.5459433621309399,
+            "mean_residual_correlation": 0.3816263509268322,
+            "correlation_pairs": 95,
+            "adjusted_t": 0.13831887014762623,
+            "adjusted_p": 0.890944416035203
+          },
+          "corrado_rank": {
+            "t": 0.3273037117600554,
+            "p": 0.7434381853376337
+          },
+          "generalized_sign": {
+            "n": 30,
+            "positive": 16,
+            "expected_share": 0.4795681605975723,
+            "z": 0.5894603162159603,
+            "p": 0.5555525253552912
+          },
+          "date_clustered": {
+            "n": 30,
+            "clusters": 28,
+            "se": 0.009845153014046423,
+            "t": 0.5045254802575285,
+            "p": 0.6179850676347591,
+            "randomization_p": 0.6124193790310485
+          }
+        },
+        "drift": {
+          "window": [
+            2,
+            20
+          ],
+          "n": 29,
+          "bmp": {
+            "n": 29,
+            "mean_scar": -0.23206070606282236,
+            "t": -1.0887740410720321,
+            "p": 0.28553630697133037,
+            "mean_residual_correlation": 0.3811733458300854,
+            "correlation_pairs": 87,
+            "adjusted_t": -0.25068811371934696,
+            "adjusted_p": 0.8038857138467135
+          },
+          "corrado_rank": {
+            "t": -0.9033941203145772,
+            "p": 0.36631675942695696
+          },
+          "generalized_sign": {
+            "n": 29,
+            "positive": 13,
+            "expected_share": 0.48116246498599435,
+            "z": -0.35445119858638496,
+            "p": 0.7230007708577941
+          },
+          "date_clustered": {
+            "n": 29,
+            "clusters": 27,
+            "se": 0.014385059773931792,
+            "t": -1.1437498241126347,
+            "p": 0.26314906147434897,
+            "randomization_p": 0.26843657817109146
+          }
+        }
+      },
+      "sector_peer_model": {
+        "primary": {
+          "window": [
+            -1,
+            1
+          ],
+          "n": 28,
+          "bmp": {
+            "n": 28,
+            "mean_scar": -0.05244809253993828,
+            "t": -0.3125117500785568,
+            "p": 0.7570525934197803,
+            "mean_residual_correlation": 0.05706147511903941,
+            "correlation_pairs": 77,
+            "adjusted_t": -0.1903858995995356,
+            "adjusted_p": 0.8504309930610949
+          },
+          "corrado_rank": {
+            "t": -0.9077902324414756,
+            "p": 0.3639890599047516
+          },
+          "generalized_sign": {
+            "n": 28,
+            "positive": 11,
+            "expected_share": 0.48539915966386554,
+            "z": -0.9797904906433204,
+            "p": 0.3271895470673648
+          },
+          "date_clustered": {
+            "n": 28,
+            "clusters": 28,
+            "se": 0.003541670407913072,
+            "t": -0.2997077357603117,
+            "p": 0.7666952938693703,
+            "randomization_p": 0.7731613419329033
+          }
+        },
+        "day_zero": {
+          "window": [
+            0,
+            0
+          ],
+          "n": 28,
+          "bmp": {
+            "n": 28,
+            "mean_scar": 0.18194264348418215,
+            "t": 0.6335614359713119,
+            "p": 0.5316978407347646,
+            "mean_residual_correlation": 0.05706147511903941,
+            "correlation_pairs": 77,
+            "adjusted_t": 0.38597321191491507,
+            "adjusted_p": 0.702541174787892
+          },
+          "corrado_rank": {
+            "t": 0.101187066699678,
+            "p": 0.9194019632997847
+          },
+          "generalized_sign": {
+            "n": 28,
+            "positive": 14,
+            "expected_share": 0.48539915966386554,
+            "z": 0.15458669489151114,
+            "p": 0.8771471598368193
+          },
+          "date_clustered": {
+            "n": 28,
+            "clusters": 28,
+            "se": 0.0035155376578245895,
+            "t": 0.7842513150072432,
+            "p": 0.4397193346122478,
+            "randomization_p": 0.5703214839258037
+          }
+        },
+        "immediate": {
+          "window": [
+            0,
+            1
+          ],
+          "n": 28,
+          "bmp": {
+            "n": 28,
+            "mean_scar": 0.15341804532034592,
+            "t": 0.7513464618241784,
+            "p": 0.4589435355792733,
+            "mean_residual_correlation": 0.05706147511903941,
+            "correlation_pairs": 77,
+            "adjusted_t": 0.4577292598098043,
+            "adjusted_p": 0.6508093038390603
+          },
+          "corrado_rank": {
+            "t": 0.2626242976565236,
+            "p": 0.7928401704440733
+          },
+          "generalized_sign": {
+            "n": 28,
+            "positive": 16,
+            "expected_share": 0.48539915966386554,
+            "z": 0.910838151914732,
+            "p": 0.3623806570865351
+          },
+          "date_clustered": {
+            "n": 28,
+            "clusters": 28,
+            "se": 0.003545649934066256,
+            "t": 0.7172721390973001,
+            "p": 0.4793660931498627,
+            "randomization_p": 0.5150242487875606
+          }
+        },
+        "extended": {
+          "window": [
+            -5,
+            5
+          ],
+          "n": 27,
+          "bmp": {
+            "n": 27,
+            "mean_scar": 0.12691486505999489,
+            "t": 0.588200764777521,
+            "p": 0.5614726480600593,
+            "mean_residual_correlation": 0.04771438487005857,
+            "correlation_pairs": 75,
+            "adjusted_t": 0.3834683724741474,
+            "adjusted_p": 0.7044902537640566
+          },
+          "corrado_rank": {
+            "t": -0.1635112566639865,
+            "p": 0.8701159108898473
+          },
+          "generalized_sign": {
+            "n": 27,
+            "positive": 17,
+            "expected_share": 0.48609295570079886,
+            "z": 1.4922542051251784,
+            "p": 0.13563251709689533
+          },
+          "date_clustered": {
+            "n": 27,
+            "clusters": 27,
+            "se": 0.009204435184599078,
+            "t": 0.405252248860252,
+            "p": 0.6886074250651966,
+            "randomization_p": 0.6864156792160392
+          }
+        },
+        "drift": {
+          "window": [
+            2,
+            20
+          ],
+          "n": 26,
+          "bmp": {
+            "n": 26,
+            "mean_scar": -0.48769237029847695,
+            "t": -1.6427378610226946,
+            "p": 0.11295758592946938,
+            "mean_residual_correlation": 0.06778612172866864,
+            "correlation_pairs": 67,
+            "adjusted_t": -0.9662168824440346,
+            "adjusted_p": 0.34319027999566437
+          },
+          "corrado_rank": {
+            "t": -1.609744590054472,
+            "p": 0.10745362618703955
+          },
+          "generalized_sign": {
+            "n": 26,
+            "positive": 12,
+            "expected_share": 0.4871606334841629,
+            "z": -0.2613821010042533,
+            "p": 0.7937978587198271
+          },
+          "date_clustered": {
+            "n": 26,
+            "clusters": 26,
+            "se": 0.014590632633297426,
+            "t": -1.8045807517282932,
+            "p": 0.08320149156978825,
+            "randomization_p": 0.08029598520073997
+          }
+        }
+      },
+      "sector_peer_descriptive": {
+        "primary": {
+          "n": 28,
+          "mean": -0.0010614660187649263,
+          "median": -0.003447918791898841,
+          "sd": 0.01874075825018935,
+          "reference_interval": [
+            -0.008328373441036145,
+            0.006205441403506293
+          ],
+          "bootstrap_mean_interval": [
+            -0.00768978435554408,
+            0.005805008384628951
+          ],
+          "reference_t_p": 0.7666952938693703,
+          "reference_sign_p": 0.34492845088243484,
+          "reference_wilcoxon_p": 0.5670346617698669,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 11
+        },
+        "day_zero": {
+          "n": 28,
+          "mean": 0.002757065031106418,
+          "median": -0.00024438828066172726,
+          "sd": 0.018602476734572698,
+          "reference_interval": [
+            -0.0044562224170537,
+            0.009970352479266536
+          ],
+          "bootstrap_mean_interval": [
+            -0.0028788374307173884,
+            0.010450775655406225
+          ],
+          "reference_t_p": 0.4397193346122478,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.8841757625341415,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 14
+        },
+        "immediate": {
+          "n": 28,
+          "mean": 0.0025431959126979045,
+          "median": 0.0025940207169739037,
+          "sd": 0.01876181592326375,
+          "reference_interval": [
+            -0.0047318768227755485,
+            0.009818268648171357
+          ],
+          "bootstrap_mean_interval": [
+            -0.0038583141059449076,
+            0.009655056946161053
+          ],
+          "reference_t_p": 0.4793660931498627,
+          "reference_sign_p": 0.5715881884098053,
+          "reference_wilcoxon_p": 0.5221440717577934,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 16
+        },
+        "extended": {
+          "n": 27,
+          "mean": 0.0037301180580472056,
+          "median": 0.00833489706359887,
+          "sd": 0.04782764818410065,
+          "reference_interval": [
+            -0.015189869429976447,
+            0.02265010554607086
+          ],
+          "bootstrap_mean_interval": [
+            -0.014893832159592793,
+            0.02046965250782485
+          ],
+          "reference_t_p": 0.6886074250651966,
+          "reference_sign_p": 0.24778856337070465,
+          "reference_wilcoxon_p": 0.31257040798664093,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 17
+        },
+        "drift": {
+          "n": 26,
+          "mean": -0.02632997480558724,
+          "median": -0.010773625307488302,
+          "sd": 0.07439792051284724,
+          "reference_interval": [
+            -0.056379945222923646,
+            0.003719995611749169
+          ],
+          "bootstrap_mean_interval": [
+            -0.05528303834364352,
+            0.000621759863162174
+          ],
+          "reference_t_p": 0.08320149156978816,
+          "reference_sign_p": 0.8450189828872681,
+          "reference_wilcoxon_p": 0.1899040937423706,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 12
+        }
+      },
+      "mean_residual_correlation": 0.39165112702652227,
+      "correlation_pairs": 97,
+      "power_primary": {
+        "sd": 0.029387276651082664,
+        "n": 31,
+        "alpha": 0.05,
+        "power": 0.8,
+        "minimum_detectable_mean_car": 0.014787076912935631,
+        "required_n": {
+          "0.0025": 1085,
+          "0.0050": 272,
+          "0.0100": 68,
+          "0.0200": 17
+        }
+      },
+      "notes": "BMP with full multi-day Patell standardisation; Kolari-Pynnonen with measured mean residual correlation; Corrado multi-day rank test; Cowan generalised sign test; date-clustered t (G-1 df) and date-clustered sign-flip randomisation. Sector peer model adds an equal-weighted leave-one-out NIFTY IT constituent return as a second factor."
+    },
+    "sensitivity": {
+      "alternate_paired_base": {
+        "n": 31,
+        "mean": 0.00025543917484763707,
+        "median": -0.002204608687552328,
+        "sd": 0.029387276651082664,
+        "reference_interval": [
+          -0.010523900926338836,
+          0.011034779276034112
+        ],
+        "bootstrap_mean_interval": [
+          -0.009652080044176973,
+          0.010725791357854285
+        ],
+        "reference_t_p": 0.9617214509227822,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9768865816295147,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      "alternate_paired_next_session": {
+        "n": 31,
+        "mean": -0.002152556987541113,
+        "median": -0.006510562059446381,
+        "sd": 0.027344909420508073,
+        "reference_interval": [
+          -0.01218275074041937,
+          0.007877636765337145
+        ],
+        "bootstrap_mean_interval": [
+          -0.011560858094449707,
+          0.007244402384679242
+        ],
+        "reference_t_p": 0.6643178874058724,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.608313562348485,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      "shorter_estimation_120_11": {
+        "n": 31,
+        "mean": 0.00040553635639135096,
+        "median": -0.001967452561800271,
+        "sd": 0.030065100969951672,
+        "reference_interval": [
+          -0.01062243171222112,
+          0.011433504425003821
+        ],
+        "bootstrap_mean_interval": [
+          -0.009951781468824868,
+          0.010961551510356445
+        ],
+        "reference_t_p": 0.9406326160786633,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9461012529209256,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      "placebo_t_minus_30": {
+        "n": 30,
+        "mean": 0.0028271765518812905,
+        "median": 0.002471962040592796,
+        "sd": 0.029981999069192262,
+        "reference_interval": [
+          -0.008368285892830743,
+          0.014022638996593326
+        ],
+        "bootstrap_mean_interval": [
+          -0.007347113546746148,
+          0.013859632087270628
+        ],
+        "reference_t_p": 0.6094359837698056,
+        "reference_sign_p": 0.8555355519056321,
+        "reference_wilcoxon_p": 0.6120056137442589,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      "winsorized_5_95": {
+        "n": 31,
+        "mean": -0.0006305560295424919,
+        "median": -0.002204608687552328,
+        "sd": 0.02593988437944292,
+        "reference_interval": [
+          -0.010145382436608298,
+          0.008884270377523313
+        ],
+        "bootstrap_mean_interval": [
+          -0.009788560300223438,
+          0.008458368235124811
+        ],
+        "reference_t_p": 0.8932445636518838,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9687349426335041,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      "exclude_same_day": {
+        "n": 28,
+        "mean": 0.0005080764109476601,
+        "median": 0.0032997460506869764,
+        "sd": 0.030896001280140698,
+        "reference_interval": [
+          -0.011472142213284745,
+          0.012488295035180064
+        ],
+        "bootstrap_mean_interval": [
+          -0.010632617472326038,
+          0.01211578845368891
+        ],
+        "reference_t_p": 0.9312998836855617,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 1.0,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 14
+      },
+      "exclude_overlap": {
+        "n": 31,
+        "mean": 0.00025543917484763707,
+        "median": -0.002204608687552328,
+        "sd": 0.029387276651082664,
+        "reference_interval": [
+          -0.010523900926338836,
+          0.011034779276034112
+        ],
+        "bootstrap_mean_interval": [
+          -0.009691840391604548,
+          0.010658910442636888
+        ],
+        "reference_t_p": 0.9617214509227822,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.9768865816295147,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 15
+      },
+      "exclude_flagged_actions": {
+        "n": 28,
+        "mean": -0.0016540401234973183,
+        "median": -0.005488343470135916,
+        "sd": 0.030185956322663555,
+        "reference_interval": [
+          -0.013358932055887639,
+          0.010050851808893
+        ],
+        "bootstrap_mean_interval": [
+          -0.012403032807652951,
+          0.009672064974197878
+        ],
+        "reference_t_p": 0.7740711658604867,
+        "reference_sign_p": 0.5715881884098053,
+        "reference_wilcoxon_p": 0.6455853804945946,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 12
+      },
+      "clean_event": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "sd": null,
+        "reference_interval": null,
+        "bootstrap_mean_interval": null,
+        "reference_t_p": null,
+        "reference_sign_p": null,
+        "reference_wilcoxon_p": null,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 0
+      },
+      "leave_one_company_out": [
+        {
+          "ticker": "BHARTIARTL",
+          "n": 30,
+          "mean": 0.0003374407702609693,
+          "median": 0.0016131154752656,
+          "sd": 0.02988605216466499,
+          "reference_interval": [
+            -0.01082219451149764,
+            0.011497076052019578
+          ],
+          "bootstrap_mean_interval": [
+            -0.009629522108010928,
+            0.011156395468488116
+          ],
+          "reference_t_p": 0.9511122300670793,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.9838335812091827,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 15
+        },
+        {
+          "ticker": "COFORGE",
+          "n": 28,
+          "mean": -0.003188789602720566,
+          "median": -0.005488343470135916,
+          "sd": 0.027404630882897546,
+          "reference_interval": [
+            -0.013815196117810166,
+            0.007437616912369033
+          ],
+          "bootstrap_mean_interval": [
+            -0.013059586834583659,
+            0.006612309842649089
+          ],
+          "reference_t_p": 0.5432374851724476,
+          "reference_sign_p": 0.5715881884098053,
+          "reference_wilcoxon_p": 0.5075842142105103,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 12
+        },
+        {
+          "ticker": "HCLTECH",
+          "n": 27,
+          "mean": -0.000416226573073825,
+          "median": -0.002204608687552328,
+          "sd": 0.030706910457828404,
+          "reference_interval": [
+            -0.012563475783857919,
+            0.011731022637710269
+          ],
+          "bootstrap_mean_interval": [
+            -0.011625672325224112,
+            0.010937309851897175
+          ],
+          "reference_t_p": 0.9443880647771536,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.8965883553028107,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 13
+        },
+        {
+          "ticker": "INFY",
+          "n": 28,
+          "mean": 0.0007479065421024457,
+          "median": 0.0017615778833629013,
+          "sd": 0.030321002887039775,
+          "reference_interval": [
+            -0.011009350981258978,
+            0.01250516406546387
+          ],
+          "bootstrap_mean_interval": [
+            -0.010253313969144645,
+            0.01225453466758093
+          ],
+          "reference_t_p": 0.8971212934942092,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.8841757625341415,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 14
+        },
+        {
+          "ticker": "LTIM",
+          "n": 30,
+          "mean": 0.000546458928560055,
+          "median": 0.0017615778833629013,
+          "sd": 0.029844191283004775,
+          "reference_interval": [
+            -0.010597545243096524,
+            0.011690463100216633
+          ],
+          "bootstrap_mean_interval": [
+            -0.009712707795951547,
+            0.011117698094918296
+          ],
+          "reference_t_p": 0.9208041018695934,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 1.0,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 15
+        },
+        {
+          "ticker": "MPHASIS",
+          "n": 30,
+          "mean": 0.001361966337961027,
+          "median": 0.0017615778833629013,
+          "sd": 0.029225441604108674,
+          "reference_interval": [
+            -0.009550992906478645,
+            0.012274925582400698
+          ],
+          "bootstrap_mean_interval": [
+            -0.008509345699623907,
+            0.01173048771914153
+          ],
+          "reference_t_p": 0.8003315719628268,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.8235769439488649,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 15
+        },
+        {
+          "ticker": "PERSISTENT",
+          "n": 29,
+          "mean": 0.0024247529052950976,
+          "median": 0.0057277644542781305,
+          "sd": 0.028629094239855376,
+          "reference_interval": [
+            -0.008465172139590187,
+            0.013314677950180383
+          ],
+          "bootstrap_mean_interval": [
+            -0.007768199894704754,
+            0.012785031084319875
+          ],
+          "reference_t_p": 0.6518369838824188,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.7493221610784531,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 15
+        },
+        {
+          "ticker": "RELIANCE",
+          "n": 30,
+          "mean": 0.0005817456819021892,
+          "median": 0.0017615778833629013,
+          "sd": 0.029832485330031695,
+          "reference_interval": [
+            -0.010557887415077639,
+            0.011721378778882017
+          ],
+          "bootstrap_mean_interval": [
+            -0.009962445683391967,
+            0.01125766926992098
+          ],
+          "reference_t_p": 0.9156766589016065,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.9838335812091827,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 15
+        },
+        {
+          "ticker": "TATACOMM",
+          "n": 30,
+          "mean": 7.30283321999541e-05,
+          "median": -0.0023530710956496293,
+          "sd": 0.029871804439447168,
+          "reference_interval": [
+            -0.011081286761527476,
+            0.011227343425927384
+          ],
+          "bootstrap_mean_interval": [
+            -0.010187260463997564,
+            0.01055716857971092
+          ],
+          "reference_t_p": 0.9894080965992741,
+          "reference_sign_p": 0.8555355519056321,
+          "reference_wilcoxon_p": 0.9515264742076397,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 14
+        },
+        {
+          "ticker": "TCS",
+          "n": 28,
+          "mean": -0.0005117877551423139,
+          "median": -0.005339881062038615,
+          "sd": 0.03077866024439961,
+          "reference_interval": [
+            -0.012446506275687332,
+            0.011422930765402703
+          ],
+          "bootstrap_mean_interval": [
+            -0.011542536170113837,
+            0.01084199077675884
+          ],
+          "reference_t_p": 0.9305362587851159,
+          "reference_sign_p": 0.8505540192127228,
+          "reference_wilcoxon_p": 0.813923291862011,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 13
+        },
+        {
+          "ticker": "TECHM",
+          "n": 27,
+          "mean": 0.0007953687409803284,
+          "median": -0.002204608687552328,
+          "sd": 0.024903471385313,
+          "reference_interval": [
+            -0.009056116433553283,
+            0.01064685391551394
+          ],
+          "bootstrap_mean_interval": [
+            -0.008104237612738137,
+            0.01020592221196066
+          ],
+          "reference_t_p": 0.8694760744072438,
+          "reference_sign_p": 1.0,
+          "reference_wilcoxon_p": 0.9717257022857666,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 13
+        },
+        {
+          "ticker": "WIPRO",
+          "n": 24,
+          "mean": 9.190279794904961e-05,
+          "median": -0.0023530710956496293,
+          "sd": 0.03091332539351371,
+          "reference_interval": [
+            -0.012961649687229322,
+            0.013145455283127423
+          ],
+          "bootstrap_mean_interval": [
+            -0.011739007456496165,
+            0.01233528380762217
+          ],
+          "reference_t_p": 0.9885054079785288,
+          "reference_sign_p": 0.8388197422027588,
+          "reference_wilcoxon_p": 0.944107174873352,
+          "bmp_p": null,
+          "kp_adjusted_p": null,
+          "holm_adjusted_p": null,
+          "wins": 11
+        }
+      ]
+    },
+    "eligible_n": 31,
+    "firms": 12,
+    "dates": 29,
+    "clean_n": 0,
+    "estimand": "descriptive average over eligible convenience-sampled events",
+    "inference": "t, BMP, Kolari-Pynnonen, Corrado, Holm, sign, Wilcoxon and bootstrap summaries are descriptive reference diagnostics; repeated firms and dates limit interpretation",
+    "volume": {
+      "day_zero_ratio": {
+        "n": 31,
+        "mean": 2.8216770303098833,
+        "median": 0.8542960012851909,
+        "sd": 9.787727800677963,
+        "reference_interval": [
+          -0.7684905117191843,
+          6.411844572338951
+        ],
+        "bootstrap_mean_interval": [
+          0.8552909092564551,
+          6.478588906626907
+        ],
+        "reference_t_p": 0.11894533263929179,
+        "reference_sign_p": 9.313225746154785e-10,
+        "reference_wilcoxon_p": 9.313225746154785e-10,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 31
+      },
+      "day_zero_std_log": {
+        "n": 31,
+        "mean": 0.24335731584849146,
+        "median": 0.06671303894585842,
+        "sd": 1.6546752060716954,
+        "reference_interval": [
+          -0.3635824497861206,
+          0.8502970814831035
+        ],
+        "bootstrap_mean_interval": [
+          -0.270669231285478,
+          0.8680713103483059
+        ],
+        "reference_t_p": 0.41932084090984456,
+        "reference_sign_p": 1.0,
+        "reference_wilcoxon_p": 0.7498410120606422,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 16
+      },
+      "event_day_relative_volume": {
+        "n": 31,
+        "mean": 2.8216770303098833,
+        "median": 0.8542960012851909,
+        "sd": 9.787727800677963,
+        "reference_interval": [
+          -0.7684905117191843,
+          6.411844572338951
+        ],
+        "bootstrap_mean_interval": [
+          0.8598504834297931,
+          6.531476816346718
+        ],
+        "reference_t_p": 0.11894533263929179,
+        "reference_sign_p": 9.313225746154785e-10,
+        "reference_wilcoxon_p": 9.313225746154785e-10,
+        "bmp_p": null,
+        "kp_adjusted_p": null,
+        "holm_adjusted_p": null,
+        "wins": 31
+      }
+    },
+    "dependence": {
+      "unique_firms": 12,
+      "unique_event_dates": 29,
+      "shared_date_events": 3,
+      "same_issuer_overlaps": 0,
+      "clean_events": 0
+    },
+    "regression": {
+      "status": "exploratory_underpowered",
+      "models": [
+        {
+          "model": "Model 1: Firm & market controls",
+          "status": "exploratory_underpowered",
+          "n": 31,
+          "r2": 0.0032,
+          "adj_r2": -0.1076,
+          "f_p": 0.9746,
+          "coefficients": [
+            {
+              "term": "const",
+              "estimate": 0.00697,
+              "se_hc3": 0.03992,
+              "t": 0.174,
+              "p": 0.8615,
+              "ci_low": -0.07128,
+              "ci_high": 0.08521,
+              "vif": null
+            },
+            {
+              "term": "is_it",
+              "estimate": 0.00298,
+              "se_hc3": 0.00917,
+              "t": 0.325,
+              "p": 0.7451,
+              "ci_low": -0.01499,
+              "ci_high": 0.02094,
+              "vif": 1.019
+            },
+            {
+              "term": "beta",
+              "estimate": -0.00172,
+              "se_hc3": 0.01539,
+              "t": -0.112,
+              "p": 0.9108,
+              "ci_low": -0.03188,
+              "ci_high": 0.02843,
+              "vif": 1.145
+            },
+            {
+              "term": "volatility",
+              "estimate": -0.47409,
+              "se_hc3": 2.96993,
+              "t": -0.16,
+              "p": 0.8732,
+              "ci_low": -6.29504,
+              "ci_high": 5.34686,
+              "vif": 1.162
+            }
+          ]
+        },
+        {
+          "model": "Model 2: + Baseline category",
+          "status": "exploratory_underpowered",
+          "n": 31,
+          "r2": 0.0039,
+          "adj_r2": -0.1494,
+          "f_p": 0.987,
+          "coefficients": [
+            {
+              "term": "const",
+              "estimate": 0.00947,
+              "se_hc3": 0.04416,
+              "t": 0.214,
+              "p": 0.8302,
+              "ci_low": -0.07708,
+              "ci_high": 0.09603,
+              "vif": null
+            },
+            {
+              "term": "is_it",
+              "estimate": 0.00317,
+              "se_hc3": 0.01014,
+              "t": 0.313,
+              "p": 0.7542,
+              "ci_low": -0.0167,
+              "ci_high": 0.02305,
+              "vif": 1.025
+            },
+            {
+              "term": "beta",
+              "estimate": -0.00153,
+              "se_hc3": 0.01554,
+              "t": -0.099,
+              "p": 0.9214,
+              "ci_low": -0.03199,
+              "ci_high": 0.02892,
+              "vif": 1.151
+            },
+            {
+              "term": "volatility",
+              "estimate": -0.46674,
+              "se_hc3": 3.00723,
+              "t": -0.155,
+              "p": 0.8767,
+              "ci_low": -6.36081,
+              "ci_high": 5.42733,
+              "vif": 1.163
+            },
+            {
+              "term": "category",
+              "estimate": -0.00106,
+              "se_hc3": 0.00368,
+              "t": -0.287,
+              "p": 0.7741,
+              "ci_low": -0.00827,
+              "ci_high": 0.00616,
+              "vif": 1.015
+            }
+          ]
+        },
+        {
+          "model": "Model 3: + Composite DQI",
+          "status": "exploratory_underpowered",
+          "n": 31,
+          "r2": 0.0444,
+          "adj_r2": -0.1026,
+          "f_p": 0.896,
+          "coefficients": [
+            {
+              "term": "const",
+              "estimate": 0.03879,
+              "se_hc3": 0.0633,
+              "t": 0.613,
+              "p": 0.54,
+              "ci_low": -0.08527,
+              "ci_high": 0.16285,
+              "vif": null
+            },
+            {
+              "term": "is_it",
+              "estimate": 0.00062,
+              "se_hc3": 0.02009,
+              "t": 0.031,
+              "p": 0.9756,
+              "ci_low": -0.03877,
+              "ci_high": 0.04,
+              "vif": 1.033
+            },
+            {
+              "term": "beta",
+              "estimate": -0.00085,
+              "se_hc3": 0.01798,
+              "t": -0.047,
+              "p": 0.9625,
+              "ci_low": -0.03609,
+              "ci_high": 0.0344,
+              "vif": 1.147
+            },
+            {
+              "term": "volatility",
+              "estimate": -0.96056,
+              "se_hc3": 3.28575,
+              "t": -0.292,
+              "p": 0.77,
+              "ci_low": -7.40052,
+              "ci_high": 5.47939,
+              "vif": 1.204
+            },
+            {
+              "term": "dqi",
+              "estimate": -0.00065,
+              "se_hc3": 0.00071,
+              "t": -0.909,
+              "p": 0.3633,
+              "ci_low": -0.00205,
+              "ci_high": 0.00075,
+              "vif": 1.058
+            }
+          ]
+        },
+        {
+          "model": "Model 4: + Quality dimensions",
+          "status": "exploratory_underpowered",
+          "n": 31,
+          "r2": 0.1792,
+          "adj_r2": 0.0151,
+          "f_p": 0.4122,
+          "coefficients": [
+            {
+              "term": "const",
+              "estimate": 0.02292,
+              "se_hc3": 0.04474,
+              "t": 0.512,
+              "p": 0.6084,
+              "ci_low": -0.06477,
+              "ci_high": 0.11062,
+              "vif": null
+            },
+            {
+              "term": "is_it",
+              "estimate": 0.00743,
+              "se_hc3": 0.01448,
+              "t": 0.513,
+              "p": 0.6081,
+              "ci_low": -0.02096,
+              "ci_high": 0.03581,
+              "vif": 1.038
+            },
+            {
+              "term": "beta",
+              "estimate": -0.00902,
+              "se_hc3": 0.01752,
+              "t": -0.515,
+              "p": 0.6065,
+              "ci_low": -0.04336,
+              "ci_high": 0.02531,
+              "vif": 1.235
+            },
+            {
+              "term": "volatility",
+              "estimate": -0.01784,
+              "se_hc3": 2.79196,
+              "t": -0.006,
+              "p": 0.9949,
+              "ci_low": -5.48998,
+              "ci_high": 5.45431,
+              "vif": 1.203
+            },
+            {
+              "term": "fin_spec",
+              "estimate": 0.00386,
+              "se_hc3": 0.0069,
+              "t": 0.56,
+              "p": 0.5758,
+              "ci_low": -0.00966,
+              "ci_high": 0.01738,
+              "vif": 1.102
+            },
+            {
+              "term": "impl_mat",
+              "estimate": -0.01066,
+              "se_hc3": 0.00487,
+              "t": -2.191,
+              "p": 0.0285,
+              "ci_low": -0.02021,
+              "ci_high": -0.00112,
+              "vif": 1.053
+            }
+          ]
+        },
+        {
+          "model": "Model 5: + DQI & PII",
+          "status": "exploratory_underpowered",
+          "n": 31,
+          "r2": 0.0978,
+          "adj_r2": -0.0826,
+          "f_p": 0.9716,
+          "coefficients": [
+            {
+              "term": "const",
+              "estimate": 0.02624,
+              "se_hc3": 0.062,
+              "t": 0.423,
+              "p": 0.6721,
+              "ci_low": -0.09527,
+              "ci_high": 0.14775,
+              "vif": null
+            },
+            {
+              "term": "is_it",
+              "estimate": 0.00239,
+              "se_hc3": 0.01703,
+              "t": 0.14,
+              "p": 0.8885,
+              "ci_low": -0.03098,
+              "ci_high": 0.03576,
+              "vif": 1.039
+            },
+            {
+              "term": "beta",
+              "estimate": -0.00054,
+              "se_hc3": 0.01721,
+              "t": -0.032,
+              "p": 0.9749,
+              "ci_low": -0.03427,
+              "ci_high": 0.03319,
+              "vif": 1.147
+            },
+            {
+              "term": "volatility",
+              "estimate": -0.5929,
+              "se_hc3": 3.39938,
+              "t": -0.174,
+              "p": 0.8615,
+              "ci_low": -7.25555,
+              "ci_high": 6.06975,
+              "vif": 1.223
+            },
+            {
+              "term": "dqi",
+              "estimate": -0.00048,
+              "se_hc3": 0.00066,
+              "t": -0.723,
+              "p": 0.4699,
+              "ci_low": -0.00177,
+              "ci_high": 0.00082,
+              "vif": 1.114
+            },
+            {
+              "term": "pii",
+              "estimate": -0.00313,
+              "se_hc3": 0.0106,
+              "t": -0.295,
+              "p": 0.7681,
+              "ci_low": -0.0239,
+              "ci_high": 0.01765,
+              "vif": 1.067
+            }
+          ]
+        }
+      ],
+      "reason": "Protocol gate: 50 eligible events and 15 firms, then dependence diagnostics."
+    }
+  },
+  "benchmark": {
+    "status": "provisional case study",
+    "independent_annotations": 0,
+    "limitations": "Hand-selected source-link probes overlap the corpus curation and initiative mappings. Metrics diagnose this implementation on these probes only.",
+    "results": [
+      {
+        "model": "Unfiltered BM25",
+        "n": 10,
+        "recall_at_1": 0.5,
+        "recall_at_3": 0.9,
+        "mrr_at_8": 0.7166666666666667
+      },
+      {
+        "model": "As-of BM25",
+        "n": 10,
+        "recall_at_1": 0.8,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.9
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "n": 10,
+        "recall_at_1": 0.8,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.9
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "n": 10,
+        "recall_at_1": 0.8,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.9
+      },
+      {
+        "model": "As-of RRF fusion",
+        "n": 10,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 1.0
+      },
+      {
+        "model": "Temporal hybrid",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95
+      }
+    ],
+    "cases": [
+      {
+        "model": "Unfiltered BM25",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft",
+          "ltim-canvas",
+          "tatacomm-nvidia",
+          "coforge-quasar",
+          "hdfc-microsoft",
+          "wipro-ai360",
+          "jio-nvidia",
+          "tcs-nvidia"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 2,
+        "results": [
+          "techm-ibm",
+          "infy-msft-expand",
+          "infy-topaz",
+          "hdfc-microsoft",
+          "hcl-foundry",
+          "mphasis-doc",
+          "ltim-canvas",
+          "jio-nvidia"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 6,
+        "results": [
+          "hcl-foundry",
+          "wipro-lab45",
+          "wipro-ibm",
+          "mphasis-doc",
+          "persistent-sasva",
+          "hcl-gemini",
+          "wipro-ai360",
+          "techm-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 2,
+        "results": [
+          "wipro-ibm",
+          "wipro-lab45",
+          "persistent-sasva",
+          "persistent-sasva2",
+          "hcl-force",
+          "hcl-foundry",
+          "mphasis-doc",
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "jio-nvidia",
+          "tatacomm-nvidia",
+          "hdfc-microsoft",
+          "infy-topaz",
+          "infy-msft-expand",
+          "tcs-wisdomnext",
+          "techm-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2",
+          "wipro-ai360",
+          "wipro-lab45",
+          "wipro-ibm",
+          "hcl-force",
+          "hcl-foundry",
+          "mphasis-doc",
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report",
+          "hdfc-microsoft",
+          "infy-topaz",
+          "mphasis-doc",
+          "jio-nvidia",
+          "tatacomm-nvidia",
+          "ltim-canvas",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "techm-orion",
+        "positive": "techm-orion-marketplace",
+        "cutoff": "2025-12-31",
+        "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.",
+        "rank": 2,
+        "results": [
+          "mphasis-doc",
+          "techm-orion-marketplace",
+          "techm-ai-right",
+          "persistent-sasva2",
+          "wipro-lab45",
+          "wipro-ibm",
+          "coforge-quasar-2025",
+          "hcl-force"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "coforge-quasar",
+        "positive": "coforge-quasar-2025",
+        "cutoff": "2025-12-31",
+        "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.",
+        "rank": 1,
+        "results": [
+          "coforge-quasar-2025",
+          "tcs-wisdomnext",
+          "ltim-canvas",
+          "coforge-data-cosmos",
+          "hdfc-microsoft",
+          "jio-nvidia",
+          "wipro-ai360",
+          "hcl-foundry"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Unfiltered BM25",
+        "event": "wipro-gcloud-2025",
+        "positive": "wipro-gcloud-2026",
+        "cutoff": "2026-09-30",
+        "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.",
+        "rank": 2,
+        "results": [
+          "techm-orion",
+          "wipro-gcloud-2026",
+          "wipro-servicenow-2026",
+          "wipro-ibm",
+          "coforge-quasar-2025",
+          "techm-ai-right",
+          "ltim-canvas",
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 1,
+        "results": [
+          "wipro-lab45",
+          "wipro-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "techm-orion",
+        "positive": "techm-orion-marketplace",
+        "cutoff": "2025-12-31",
+        "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.",
+        "rank": 1,
+        "results": [
+          "techm-orion-marketplace"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "coforge-quasar",
+        "positive": "coforge-quasar-2025",
+        "cutoff": "2025-12-31",
+        "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.",
+        "rank": 1,
+        "results": [
+          "coforge-quasar-2025",
+          "coforge-data-cosmos"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of BM25",
+        "event": "wipro-gcloud-2025",
+        "positive": "wipro-gcloud-2026",
+        "cutoff": "2026-09-30",
+        "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.",
+        "rank": 2,
+        "results": [
+          "wipro-servicenow-2026",
+          "wipro-gcloud-2026"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 2,
+        "results": [
+          "wipro-ibm",
+          "wipro-lab45"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "techm-orion",
+        "positive": "techm-orion-marketplace",
+        "cutoff": "2025-12-31",
+        "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.",
+        "rank": 1,
+        "results": [
+          "techm-orion-marketplace"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "coforge-quasar",
+        "positive": "coforge-quasar-2025",
+        "cutoff": "2025-12-31",
+        "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.",
+        "rank": 1,
+        "results": [
+          "coforge-quasar-2025",
+          "coforge-data-cosmos"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of char TF-IDF",
+        "event": "wipro-gcloud-2025",
+        "positive": "wipro-gcloud-2026",
+        "cutoff": "2026-09-30",
+        "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.",
+        "rank": 1,
+        "results": [
+          "wipro-gcloud-2026",
+          "wipro-servicenow-2026"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 2,
+        "results": [
+          "wipro-ibm",
+          "wipro-lab45"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "techm-orion",
+        "positive": "techm-orion-marketplace",
+        "cutoff": "2025-12-31",
+        "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.",
+        "rank": 1,
+        "results": [
+          "techm-orion-marketplace"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "coforge-quasar",
+        "positive": "coforge-quasar-2025",
+        "cutoff": "2025-12-31",
+        "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.",
+        "rank": 1,
+        "results": [
+          "coforge-quasar-2025",
+          "coforge-data-cosmos"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of dense LSA (RAG)",
+        "event": "wipro-gcloud-2025",
+        "positive": "wipro-gcloud-2026",
+        "cutoff": "2026-09-30",
+        "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.",
+        "rank": 1,
+        "results": [
+          "wipro-gcloud-2026",
+          "wipro-servicenow-2026"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 1,
+        "results": [
+          "hcl-gemini",
+          "hcl-foundry"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 1,
+        "results": [
+          "wipro-lab45",
+          "wipro-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "techm-orion",
+        "positive": "techm-orion-marketplace",
+        "cutoff": "2025-12-31",
+        "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.",
+        "rank": 1,
+        "results": [
+          "techm-orion-marketplace"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "coforge-quasar",
+        "positive": "coforge-quasar-2025",
+        "cutoff": "2025-12-31",
+        "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.",
+        "rank": 1,
+        "results": [
+          "coforge-quasar-2025",
+          "coforge-data-cosmos"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "As-of RRF fusion",
+        "event": "wipro-gcloud-2025",
+        "positive": "wipro-gcloud-2026",
+        "cutoff": "2026-09-30",
+        "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.",
+        "rank": 1,
+        "results": [
+          "wipro-gcloud-2026",
+          "wipro-servicenow-2026"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "infy-topaz",
+        "positive": "infy-msft",
+        "cutoff": "2023-12-31",
+        "reason": "Topaz uses Microsoft's OpenAI and Cognitive Services.",
+        "rank": 1,
+        "results": [
+          "infy-msft"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "infy-msft",
+        "positive": "infy-msft-expand",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies a later expansion and a supplier role.",
+        "rank": 1,
+        "results": [
+          "infy-msft-expand"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "hcl-force",
+        "positive": "hcl-gemini",
+        "cutoff": "2024-12-31",
+        "reason": "Issuer identifies AI Force integration with Gemini.",
+        "rank": 2,
+        "results": [
+          "hcl-foundry",
+          "hcl-gemini"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "wipro-ai360",
+        "positive": "wipro-lab45",
+        "cutoff": "2024-12-31",
+        "reason": "The original release identifies Lab45 as part of ai360. Later release reports a Lab45 platform launch.",
+        "rank": 1,
+        "results": [
+          "wipro-lab45",
+          "wipro-ibm"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "tcs-nvidia",
+        "positive": "tcs-nvidia-unit",
+        "cutoff": "2024-12-31",
+        "reason": "TCS reports a related business-unit development. This does not substantiate the original upskilling target.",
+        "rank": 1,
+        "results": [
+          "tcs-nvidia-unit",
+          "tcs-wisdomnext"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "persistent-sasva",
+        "positive": "persistent-sasva2",
+        "cutoff": "2024-12-31",
+        "reason": "The issuer reports the named platform version 2.0.",
+        "rank": 1,
+        "results": [
+          "persistent-sasva2"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "airtel-spam",
+        "positive": "airtel-report",
+        "cutoff": "2025-08-01",
+        "reason": "The annual report supplies an elapsed-period count for the named spam detection system.",
+        "rank": 1,
+        "results": [
+          "airtel-report"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "techm-orion",
+        "positive": "techm-orion-marketplace",
+        "cutoff": "2025-12-31",
+        "reason": "Tech Mahindra launches the TechM Orion Marketplace as a follow-up expansion to TechM Orion.",
+        "rank": 1,
+        "results": [
+          "techm-orion-marketplace"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "coforge-quasar",
+        "positive": "coforge-quasar-2025",
+        "cutoff": "2025-12-31",
+        "reason": "Coforge expands Quasar AI and reports 300+ paid AI deployments over two years since launch.",
+        "rank": 1,
+        "results": [
+          "coforge-quasar-2025",
+          "coforge-data-cosmos"
+        ],
+        "status": "evaluated"
+      },
+      {
+        "model": "Temporal hybrid",
+        "event": "wipro-gcloud-2025",
+        "positive": "wipro-gcloud-2026",
+        "cutoff": "2026-09-30",
+        "reason": "Wipro expands its Google Cloud agentic AI partnership with the LIFT framework and specialist scaling.",
+        "rank": 1,
+        "results": [
+          "wipro-gcloud-2026",
+          "wipro-servicenow-2026"
+        ],
+        "status": "evaluated"
+      }
+    ],
+    "ablations": [
+      {
+        "variant": "Full proposed system",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 156.65
+      },
+      {
+        "variant": "Without temporal filtering",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 70.88
+      },
+      {
+        "variant": "Without entity matching",
+        "n": 10,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 1.0,
+        "latency_ms": 125.6
+      },
+      {
+        "variant": "Without numerical checking",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 57.45
+      },
+      {
+        "variant": "Without metric checking",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 53.3
+      },
+      {
+        "variant": "Without BM25 lexical",
+        "n": 10,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 1.0,
+        "latency_ms": 48.78
+      },
+      {
+        "variant": "Without dense LSA semantic",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 24.69
+      },
+      {
+        "variant": "Without cross-feature reranker",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 47.99
+      },
+      {
+        "variant": "Without abstention guard",
+        "n": 10,
+        "recall_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "mrr_at_8": 0.95,
+        "latency_ms": 49.76
+      }
+    ],
+    "challenge_cases": [
+      {
+        "id": "SYN_TCV_VS_REV",
+        "category": "Revenue vs TCV",
+        "decision": "related_activity",
+        "stance": "insufficient_evidence",
+        "numerical": "incomparable_or_missing",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_PLAN_VS_ACTUAL",
+        "category": "Planned vs Completed Investment",
+        "decision": "insufficient_evidence",
+        "stance": "insufficient_evidence",
+        "numerical": "matching_value",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_WRONG_COMPANY",
+        "category": "Wrong Entity / Subsidiary",
+        "decision": "insufficient_evidence",
+        "stance": "irrelevant",
+        "numerical": "not_applicable",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_NON_BINDING_MOU",
+        "category": "Non-binding MoU",
+        "decision": "insufficient_evidence",
+        "stance": "insufficient_evidence",
+        "numerical": "not_applicable",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_NEGATED_PROGRESS",
+        "category": "Negated Launch",
+        "decision": "contradicted",
+        "stance": "contradicts",
+        "numerical": "not_applicable",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_REVISION",
+        "category": "Project Revision",
+        "decision": "revised",
+        "stance": "revises",
+        "numerical": "not_applicable",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_CURRENCY_MISMATCH",
+        "category": "Currency Unit Mismatch",
+        "decision": "insufficient_evidence",
+        "stance": "insufficient_evidence",
+        "numerical": "incomparable_or_missing",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      },
+      {
+        "id": "SYN_TRUE_PROGRESS",
+        "category": "Valid Follow-up Progress",
+        "decision": "documented_progress",
+        "stance": "provides_progress_update",
+        "numerical": "not_applicable",
+        "passed": true,
+        "provenance": "synthetic_challenge_case"
+      }
+    ],
+    "challenge_pass_rate": 1.0,
+    "supervised_baseline": {
+      "status": "evaluated_on_provisional_machine_labels",
+      "provenance": "machine_generated_provisional_splits",
+      "note": "Evaluates how closely TF-IDF+LogReg reproduces rule-derived claim types under leakage-resistant splits; not independent human accuracy.",
+      "issuer_grouped_cv": {
+        "folds": 3,
+        "n": 53,
+        "accuracy": 0.434,
+        "macro_f1": 0.1021
+      },
+      "chronological_split": {
+        "status": "evaluated",
+        "train_n": 33,
+        "test_n": 20,
+        "accuracy": 0.4,
+        "macro_f1": 0.0952
+      }
+    },
+    "skipped": {
+      "encoder": "No frozen FinBERT/transformer checkpoint downloaded in offline CPU runtime",
+      "human_eval": "Independent human annotations and adjudication remain 0"
+    }
+  },
+  "credibility": {
+    "snapshots": [
+      {
+        "ticker": "BHARTIARTL",
+        "as_of": "2026-12-01",
+        "assessable_claims": 3,
+        "progress_count": 2,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.5,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "COFORGE",
+        "as_of": "2026-12-01",
+        "assessable_claims": 4,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.1429,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "HCLTECH",
+        "as_of": "2026-12-01",
+        "assessable_claims": 6,
+        "progress_count": 4,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.5556,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "HDFCBANK",
+        "as_of": "2026-12-01",
+        "assessable_claims": 2,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.2,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "INFY",
+        "as_of": "2026-12-01",
+        "assessable_claims": 6,
+        "progress_count": 1,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.2222,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "LTIM",
+        "as_of": "2026-12-01",
+        "assessable_claims": 1,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": null,
+        "status": "insufficient_prior_history"
+      },
+      {
+        "ticker": "MPHASIS",
+        "as_of": "2026-12-01",
+        "assessable_claims": 1,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": null,
+        "status": "insufficient_prior_history"
+      },
+      {
+        "ticker": "PERSISTENT",
+        "as_of": "2026-12-01",
+        "assessable_claims": 2,
+        "progress_count": 1,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.4,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "RELIANCE",
+        "as_of": "2026-12-01",
+        "assessable_claims": 2,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.2,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "TATACOMM",
+        "as_of": "2026-12-01",
+        "assessable_claims": 1,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": null,
+        "status": "insufficient_prior_history"
+      },
+      {
+        "ticker": "TCS",
+        "as_of": "2026-12-01",
+        "assessable_claims": 4,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.1429,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "TECHM",
+        "as_of": "2026-12-01",
+        "assessable_claims": 8,
+        "progress_count": 2,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.2727,
+        "status": "sufficient_history_exploratory"
+      },
+      {
+        "ticker": "WIPRO",
+        "as_of": "2026-12-01",
+        "assessable_claims": 13,
+        "progress_count": 0,
+        "contradiction_count": 0,
+        "revision_count": 0,
+        "shrunk_credibility_score": 0.0625,
+        "status": "sufficient_history_exploratory"
+      }
+    ],
+    "by_announcement": {
+      "infy-topaz": null,
+      "ltim-canvas": null,
+      "wipro-ai360": null,
+      "coforge-quasar": null,
+      "jio-nvidia": null,
+      "tatacomm-nvidia": null,
+      "tcs-nvidia": null,
+      "infy-msft": 0.2,
+      "wipro-ibm": 0.2,
+      "mphasis-doc": null,
+      "hcl-force": null,
+      "persistent-sasva": null,
+      "techm-ibm": null,
+      "hcl-gemini": 0.6,
+      "tcs-wisdomnext": null,
+      "hcl-foundry": 0.7143,
+      "wipro-lab45": 0.1667,
+      "airtel-spam": null,
+      "infy-msft-expand": 0.2857,
+      "persistent-sasva2": null,
+      "tcs-nvidia-unit": 0.2,
+      "hcl-force2": 0.625,
+      "hdfc-microsoft": null,
+      "wipro-nvidia-2025": 0.125,
+      "techm-ai-right": 0.2,
+      "techm-orion": 0.1429,
+      "wipro-gcloud-2025": 0.0909,
+      "techm-orion-marketplace": 0.3333,
+      "coforge-quasar-2025": null,
+      "coforge-data-cosmos": 0.1667,
+      "wipro-servicenow-2026": 0.0833,
+      "wipro-gcloud-2026": 0.0769
+    },
+    "note": "Bayesian-shrunk exploratory credibility requires >= 2 prior assessable claims; insufficient evidence does not imply deception."
+  },
+  "reality_gap": [
+    {
+      "id": "infy-topaz",
+      "ticker": "INFY",
+      "date": "2023-05-23",
+      "dqi": 45.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.465
+    },
+    {
+      "id": "ltim-canvas",
+      "ticker": "LTIM",
+      "date": "2023-06-21",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "wipro-ai360",
+      "ticker": "WIPRO",
+      "date": "2023-07-12",
+      "dqi": 50.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.45
+    },
+    {
+      "id": "coforge-quasar",
+      "ticker": "COFORGE",
+      "date": "2023-08-24",
+      "dqi": 25.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.525
+    },
+    {
+      "id": "jio-nvidia",
+      "ticker": "RELIANCE",
+      "date": "2023-09-08",
+      "dqi": 25.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "tatacomm-nvidia",
+      "ticker": "TATACOMM",
+      "date": "2023-09-08",
+      "dqi": 30.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "tcs-nvidia",
+      "ticker": "TCS",
+      "date": "2023-09-08",
+      "dqi": 40.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.48
+    },
+    {
+      "id": "infy-msft",
+      "ticker": "INFY",
+      "date": "2023-09-26",
+      "dqi": 30.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 1,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.36
+    },
+    {
+      "id": "wipro-ibm",
+      "ticker": "WIPRO",
+      "date": "2024-02-20",
+      "dqi": 40.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.48
+    },
+    {
+      "id": "mphasis-doc",
+      "ticker": "MPHASIS",
+      "date": "2024-02-29",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "hcl-force",
+      "ticker": "HCLTECH",
+      "date": "2024-03-05",
+      "dqi": 27.5,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 2,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.2175
+    },
+    {
+      "id": "persistent-sasva",
+      "ticker": "PERSISTENT",
+      "date": "2024-03-07",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 1,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.195
+    },
+    {
+      "id": "techm-ibm",
+      "ticker": "TECHM",
+      "date": "2024-05-16",
+      "dqi": 22.5,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.5325
+    },
+    {
+      "id": "hcl-gemini",
+      "ticker": "HCLTECH",
+      "date": "2024-05-30",
+      "dqi": 40.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 2,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.18
+    },
+    {
+      "id": "tcs-wisdomnext",
+      "ticker": "TCS",
+      "date": "2024-06-07",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.495
+    },
+    {
+      "id": "hcl-foundry",
+      "ticker": "HCLTECH",
+      "date": "2024-06-10",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.495
+    },
+    {
+      "id": "wipro-lab45",
+      "ticker": "WIPRO",
+      "date": "2024-06-11",
+      "dqi": 40.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.48
+    },
+    {
+      "id": "airtel-spam",
+      "ticker": "BHARTIARTL",
+      "date": "2024-09-25",
+      "dqi": 62.5,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 2,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.1125
+    },
+    {
+      "id": "infy-msft-expand",
+      "ticker": "INFY",
+      "date": "2024-10-09",
+      "dqi": 22.5,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "persistent-sasva2",
+      "ticker": "PERSISTENT",
+      "date": "2024-10-18",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "tcs-nvidia-unit",
+      "ticker": "TCS",
+      "date": "2024-10-24",
+      "dqi": 40.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.48
+    },
+    {
+      "id": "hcl-force2",
+      "ticker": "HCLTECH",
+      "date": "2026-04-01",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "hdfc-microsoft",
+      "ticker": "HDFCBANK",
+      "date": "2023-01-03",
+      "dqi": 22.5,
+      "pii": 12.5,
+      "claim_count": 2,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "wipro-nvidia-2025",
+      "ticker": "WIPRO",
+      "date": "2025-03-19",
+      "dqi": 21.67,
+      "pii": 0.0,
+      "claim_count": 3,
+      "evidence_coverage": 3,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.535
+    },
+    {
+      "id": "techm-ai-right",
+      "ticker": "TECHM",
+      "date": "2025-04-24",
+      "dqi": 30.0,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.51
+    },
+    {
+      "id": "techm-orion",
+      "ticker": "TECHM",
+      "date": "2025-07-24",
+      "dqi": 45.0,
+      "pii": 12.5,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 2,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.215
+    },
+    {
+      "id": "wipro-gcloud-2025",
+      "ticker": "WIPRO",
+      "date": "2025-08-13",
+      "dqi": 50.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.45
+    },
+    {
+      "id": "techm-orion-marketplace",
+      "ticker": "TECHM",
+      "date": "2025-09-23",
+      "dqi": 42.5,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "coforge-quasar-2025",
+      "ticker": "COFORGE",
+      "date": "2025-12-01",
+      "dqi": 32.5,
+      "pii": 0.0,
+      "claim_count": 2,
+      "evidence_coverage": 2,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.5025
+    },
+    {
+      "id": "coforge-data-cosmos",
+      "ticker": "COFORGE",
+      "date": "2025-12-16",
+      "dqi": 35.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    },
+    {
+      "id": "wipro-servicenow-2026",
+      "ticker": "WIPRO",
+      "date": "2026-05-28",
+      "dqi": 20.0,
+      "pii": 0.0,
+      "claim_count": 1,
+      "evidence_coverage": 1,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "exploratory_measured",
+      "exploratory_gap_index": 0.54
+    },
+    {
+      "id": "wipro-gcloud-2026",
+      "ticker": "WIPRO",
+      "date": "2026-08-27",
+      "dqi": 28.33,
+      "pii": 0.0,
+      "claim_count": 3,
+      "evidence_coverage": 0,
+      "documented_progress": 0,
+      "commercial_outcomes": 0,
+      "contradictions": 0,
+      "not_yet_assessable": 0,
+      "gap_status": "unverified_insufficient_evidence",
+      "exploratory_gap_index": null
+    }
+  ],
+  "generated_figures": [
+    "disclosure_scores",
+    "market_path",
+    "aar_daily",
+    "primary_event_cars",
+    "retrieval_probe",
+    "ablation_study",
+    "announcement_categories",
+    "sector_coverage",
+    "annual_frequency",
+    "caar_by_category",
+    "evidence_coverage"
+  ],
+  "synthetic_in_empirical_corpus": 0
+}

@@ -1,0 +1,7 @@
+model,n,recall_at_1,recall_at_3,mrr_at_8
+Unfiltered BM25,10,0.5,0.9,0.7166666666666667
+As-of BM25,10,0.8,1.0,0.9
+As-of char TF-IDF,10,0.8,1.0,0.9
+As-of dense LSA (RAG),10,0.8,1.0,0.9
+As-of RRF fusion,10,1.0,1.0,1.0
+Temporal hybrid,10,0.9,1.0,0.95
